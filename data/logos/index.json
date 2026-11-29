@@ -215,6 +215,11 @@
   "source": "website https://www.aus.edu",
   "v": 6
  },
+ "Amrita Vishwa Vidyapeetham": {
+  "checked": "2026-11-29",
+  "qid": "Q4748684",
+  "v": 6
+ },
  "Anhui University": {
   "checked": "2026-11-25",
   "qid": "Q545540",
@@ -1029,6 +1034,11 @@
   "qid": "",
   "v": 6
  },
+ "Euro-Mediterranean University of Fes": {
+  "checked": "2026-11-29",
+  "qid": "Q5411489",
+  "v": 6
+ },
  "Everywhere Safety": {
   "checked": "2026-11-12",
   "file": "everywhere-safety.png",
@@ -1112,6 +1122,11 @@
   "file": "fraunhofer-institute-for-intelligent-analysis-and-informatio.png",
   "qid": "",
   "source": "website https://www.iais.fraunhofer.de",
+  "v": 6
+ },
+ "Fraunhofer Institute for Telecommunications, Heinrich Hertz Institute": {
+  "checked": "2026-11-29",
+  "qid": "Q1452019",
   "v": 6
  },
  "Fraunhofer Institute of Optronics, System Technologies and Image Exploitation": {
@@ -1834,6 +1849,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Jožef Stefan Institute": {
+  "checked": "2026-11-29",
+  "file": "jo-ef-stefan-institute.png",
+  "qid": "Q5918873",
+  "source": "website https://ijs.si/ijsw",
+  "v": 6
+ },
  "KAIST": {
   "checked": "2026-11-07",
   "file": "kaist.png",
@@ -2057,6 +2079,13 @@
   "source": "website http://www.leiden.edu/",
   "v": 6
  },
+ "Leipzig University of Applied Sciences": {
+  "checked": "2026-11-29",
+  "file": "leipzig-university-of-applied-sciences.png",
+  "qid": "Q1622216",
+  "source": "website https://www.htwk-leipzig.de",
+  "v": 6
+ },
  "Lernex": {
   "checked": "2026-11-05",
   "file": "lernex.png",
@@ -2219,6 +2248,7 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "Max Planck Institute for Human Development": {},
  "Mayo Clinic": {},
  "McGill NLP Group": {
   "checked": "2026-11-17",
@@ -2617,6 +2647,11 @@
   "qid": "Q43401",
   "v": 6
  },
+ "National and Kapodistrian University of Athens": {
+  "checked": "2026-11-29",
+  "qid": "Q547867",
+  "v": 6
+ },
  "Nebius": {
   "checked": "2026-11-11",
   "file": "nebius.png",
@@ -2894,6 +2929,11 @@
   "qid": "Q273619",
   "v": 6
  },
+ "Pontifícia Universidade Católica do Rio de Janeiro": {
+  "checked": "2026-11-29",
+  "qid": "Q1857293",
+  "v": 6
+ },
  "Prince Mohammad bin Fahd University": {
   "checked": "2026-11-19",
   "qid": "Q7244166",
@@ -2961,6 +3001,13 @@
   "file": "riken.png",
   "qid": "Q1153275",
   "source": "website https://www.riken.jp",
+  "v": 6
+ },
+ "RISE Research Institutes of Sweden": {
+  "checked": "2026-11-29",
+  "file": "rise-research-institutes-of-sweden.png",
+  "qid": "Q7315107",
+  "source": "website https://www.ri.se",
   "v": 6
  },
  "RUC-AIBOX": {
@@ -3674,6 +3721,13 @@
   "source": "website https://www.tcu.edu",
   "v": 6
  },
+ "Texas State University": {
+  "checked": "2026-11-29",
+  "file": "texas-state-university.png",
+  "qid": "Q1495387",
+  "source": "website https://www.txst.edu",
+  "v": 6
+ },
  "The Alan Turing Institute": {},
  "The Chinese University of Hong Kong - Database Group": {
   "checked": "2026-11-12",
@@ -3743,6 +3797,11 @@
   "file": "the-university-of-sydney.png",
   "qid": "Q487556",
   "source": "website https://www.sydney.edu.au",
+  "v": 6
+ },
+ "The University of Texas Rio Grande Valley": {
+  "checked": "2026-11-29",
+  "qid": "Q17028121",
   "v": 6
  },
  "The University of Texas at Austin": {
@@ -3920,6 +3979,13 @@
   "file": "ucsb-ai-group.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "UNSW Sydney": {
+  "checked": "2026-11-29",
+  "file": "unsw-sydney.png",
+  "qid": "Q734764",
+  "source": "website https://www.unsw.edu.au/",
   "v": 6
  },
  "USTC": {
@@ -4229,6 +4295,11 @@
   "v": 6
  },
  "University of Cyprus": {},
+ "University of Dhaka": {
+  "checked": "2026-11-29",
+  "qid": "Q1480421",
+  "v": 6
+ },
  "University of Edinburgh": {
   "checked": "2026-11-18",
   "file": "university-of-edinburgh.png",
@@ -4574,6 +4645,13 @@
   "file": "university-of-sheffield.png",
   "qid": "Q823917",
   "source": "website https://www.sheffield.ac.uk",
+  "v": 6
+ },
+ "University of South Carolina": {
+  "checked": "2026-11-29",
+  "file": "university-of-south-carolina.png",
+  "qid": "Q1024426",
+  "source": "website https://sc.edu/",
   "v": 6
  },
  "University of South Florida": {
@@ -4951,6 +5029,13 @@
   "file": "wellcome-sanger-institute.png",
   "qid": "Q1142544",
   "source": "website https://www.sanger.ac.uk",
+  "v": 6
+ },
+ "Western University": {
+  "checked": "2026-11-29",
+  "file": "western-university.png",
+  "qid": "Q30294451",
+  "source": "website http://westernuniversity.edu.kh/",
   "v": 6
  },
  "Westlake University": {

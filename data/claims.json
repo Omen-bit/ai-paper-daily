@@ -1401,6 +1401,11 @@
   "date": "2026-11-27",
   "proposed": 0
  },
+ "2611.32993": {
+  "claims": [],
+  "date": "2026-11-29",
+  "proposed": 0
+ },
  "2611.33010": {
   "claims": [
    {
@@ -1486,6 +1491,43 @@
   "date": "2026-11-28",
   "proposed": 1
  },
+ "2611.34232": {
+  "claims": [
+   {
+    "benchmark": "OS-Omni tasks",
+    "metric": "steps",
+    "quote": "Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps.",
+    "result": "67.54",
+    "task": "interaction steps"
+   },
+   {
+    "benchmark": "OSWorld references",
+    "metric": "steps",
+    "quote": "Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps.",
+    "result": "15.0",
+    "task": "interaction steps"
+   },
+   {
+    "benchmark": "Claude Opus 5.5",
+    "metric": "%",
+    "quote": "On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points;",
+    "result": "68.5%",
+    "task": "average success"
+   }
+  ],
+  "date": "2026-11-29",
+  "proposed": 3
+ },
+ "2611.34290": {
+  "claims": [],
+  "date": "2026-11-29",
+  "proposed": 0
+ },
+ "2611.34457": {
+  "claims": [],
+  "date": "2026-11-29",
+  "proposed": 0
+ },
  "2611.34693": {
   "claims": [
    {
@@ -1553,6 +1595,40 @@
   ],
   "date": "2026-11-28",
   "proposed": 5
+ },
+ "2611.34852": {
+  "claims": [
+   {
+    "benchmark": "DRBench Pro",
+    "metric": "cases",
+    "quote": "The benchmark includes 144 cases across 24 domains and 44,102 rubrics.",
+    "result": "144",
+    "task": "dataset size"
+   },
+   {
+    "benchmark": "DRBench Pro",
+    "metric": "domains",
+    "quote": "The benchmark includes 144 cases across 24 domains and 44,102 rubrics.",
+    "result": "24",
+    "task": "dataset size"
+   },
+   {
+    "benchmark": "DRBench Pro",
+    "metric": "rubrics",
+    "quote": "The benchmark includes 144 cases across 24 domains and 44,102 rubrics.",
+    "result": "44,102",
+    "task": "dataset size"
+   },
+   {
+    "benchmark": "DRBench Pro",
+    "metric": "overall coverage",
+    "quote": "Evaluating 16 deep research agents reveals different strengths in breadth and depth, with the best-performing agent reaching 57.04% overall coverage.",
+    "result": "57.04%",
+    "task": "overall coverage"
+   }
+  ],
+  "date": "2026-11-29",
+  "proposed": 4
  },
  "2611.34923": {
   "claims": [
