@@ -1016,7 +1016,11 @@
   "source": "Hugging Face",
   "v": 3
  },
- "Embrapa": {},
+ "Embrapa": {
+  "checked": "2026-11-30",
+  "qid": "Q1339456",
+  "v": 6
+ },
  "Embry–Riddle Aeronautical University": {
   "checked": "2026-11-25",
   "qid": "Q3052113",
@@ -3900,7 +3904,11 @@
   "source": "website https://global.toyota/en/",
   "v": 6
  },
- "Toyota Research Institute": {},
+ "Toyota Research Institute": {
+  "checked": "2026-11-30",
+  "qid": "Q24874330",
+  "v": 6
+ },
  "Toyota Technological Institute at Chicago": {
   "checked": "2026-11-12",
   "file": "toyota-technological-institute-at-chicago.png",
