@@ -1555,6 +1555,24 @@
   "date": "2026-11-28",
   "proposed": 3
  },
+ "2611.34719": {
+  "claims": [
+   {
+    "benchmark": "eight benchmark groups",
+    "metric": "average accuracy",
+    "quote": "ReMoT achieves 91.2% average accuracy across eight benchmark groups with 3,074 trainable parameters, attaining the highest overall average among the evaluated methods.",
+    "result": "91.2%",
+    "task": "object detection"
+   }
+  ],
+  "date": "2026-12-01",
+  "proposed": 1
+ },
+ "2611.34782": {
+  "claims": [],
+  "date": "2026-12-01",
+  "proposed": 2
+ },
  "2611.34811": {
   "claims": [
    {
