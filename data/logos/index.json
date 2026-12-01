@@ -6,6 +6,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "3Shape": {
+  "checked": "2026-12-02",
+  "file": "3shape.png",
+  "qid": "Q30642404",
+  "source": "website https://www.3shape.com/",
+  "v": 6
+ },
  "AAIRE - Agents, AI and Retrieval Lab": {
   "checked": "2026-11-18",
   "file": "aaire-agents-ai-and-retrieval-lab.png",
@@ -55,6 +62,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "ATH-MaaS": {
+  "checked": "2026-12-02",
+  "file": "ath-maas.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "AXA": {
   "checked": "2026-11-18",
   "qid": "",
@@ -91,6 +105,13 @@
   "file": "abel-ai.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Accenture": {
+  "checked": "2026-12-02",
+  "file": "accenture.png",
+  "qid": "Q338825",
+  "source": "website https://www.accenture.com/",
   "v": 6
  },
  "Accio": {
@@ -134,6 +155,25 @@
   "file": "african-leadership-university.png",
   "qid": "Q25104613",
   "source": "website https://www.alueducation.com",
+  "v": 6
+ },
+ "Agency for Science, Technology and Research": {
+  "checked": "2026-12-02",
+  "file": "agency-for-science-technology-and-research.png",
+  "qid": "Q1101188",
+  "source": "website https://www.a-star.edu.sg",
+  "v": 6
+ },
+ "AgroParisTech": {
+  "checked": "2026-12-02",
+  "qid": "Q1637105",
+  "v": 6
+ },
+ "Ai2": {
+  "checked": "2026-12-02",
+  "file": "ai2.png",
+  "qid": "Q16002567",
+  "source": "Lobe Icons",
   "v": 6
  },
  "Airbnb": {
@@ -288,6 +328,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Argonne National Laboratory": {},
  "Arizona State University": {
   "checked": "2026-11-07",
   "file": "arizona-state-university.png",
@@ -367,7 +408,13 @@
   "qid": "Q506330",
   "v": 6
  },
- "Bar-Ilan University": {},
+ "Bar-Ilan University": {
+  "checked": "2026-12-02",
+  "file": "bar-ilan-university.png",
+  "qid": "Q1124657",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Bathys": {
   "checked": "2026-12-01",
   "file": "bathys.png",
@@ -753,6 +800,11 @@
   "qid": "Q834857",
   "v": 6
  },
+ "Chongqing University of Technology": {
+  "checked": "2026-12-02",
+  "qid": "Q15913567",
+  "v": 6
+ },
  "Chulalongkorn University": {
   "checked": "2026-11-12",
   "qid": "Q855730",
@@ -985,6 +1037,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Docling": {
+  "checked": "2026-12-02",
+  "file": "docling.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Dolby": {
   "checked": "2026-11-26",
   "file": "dolby.png",
@@ -1036,6 +1095,13 @@
  "East China Normal University": {
   "checked": "2026-11-07",
   "qid": "Q2034790",
+  "v": 6
+ },
+ "Ecole des Ponts ParisTech": {
+  "checked": "2026-12-02",
+  "file": "ecole-des-ponts-paristech.png",
+  "qid": "Q273523",
+  "source": "Hugging Face",
   "v": 6
  },
  "Edge Hill University": {
@@ -1226,6 +1292,13 @@
   "v": 6
  },
  "Fundação Getulio Vargas": {},
+ "Furman University": {
+  "checked": "2026-12-02",
+  "file": "furman-university.png",
+  "qid": "Q1475020",
+  "source": "website https://www.furman.edu",
+  "v": 6
+ },
  "Futurewei Technologies": {
   "checked": "2026-11-12",
   "qid": "",
@@ -1977,6 +2050,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "KAUST Center of Excellence in Generative AI": {
+  "checked": "2026-12-02",
+  "file": "kaust-center-of-excellence-in-generative-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "KIOXIA Corporation": {
   "checked": "2026-11-18",
   "file": "kioxia-corporation.png",
@@ -2050,6 +2130,7 @@
   "source": "website https://www.kimiatx.com",
   "v": 6
  },
+ "King Abdulaziz Medical City": {},
  "King Abdullah University of Science and Technology": {
   "checked": "2026-11-11",
   "file": "king-abdullah-university-of-science-and-technology.png",
@@ -2098,6 +2179,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Knowledge Engineer Group @ Tsinghua University": {
+  "checked": "2026-12-02",
+  "file": "knowledge-engineer-group-tsinghua-university.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Korea University": {
   "checked": "2026-11-14",
   "qid": "Q840647",
@@ -2111,7 +2199,13 @@
   "source": "Hugging Face",
   "v": 6
  },
- "Kuopio University Hospital": {},
+ "Kuopio University Hospital": {
+  "checked": "2026-12-02",
+  "file": "kuopio-university-hospital.png",
+  "qid": "",
+  "source": "website https://www.psshp.fi/web/en/",
+  "v": 6
+ },
  "Kyoto University": {
   "checked": "2026-11-18",
   "file": "kyoto-university.png",
@@ -2256,12 +2350,23 @@
   "source": "website https://www.lse.ac.uk/",
   "v": 6
  },
+ "Los Alamos National Laboratory": {
+  "checked": "2026-12-02",
+  "file": "los-alamos-national-laboratory.png",
+  "qid": "Q379848",
+  "source": "website http://lanl.gov/",
+  "v": 6
+ },
  "Lufthansa": {
   "checked": "2026-11-19",
   "qid": "",
   "v": 6
  },
- "Lund University": {},
+ "Lund University": {
+  "checked": "2026-12-02",
+  "qid": "Q218506",
+  "v": 6
+ },
  "MARS Lab": {
   "checked": "2026-11-10",
   "file": "mars-lab.png",
@@ -2365,6 +2470,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Manipal University Jaipur": {
+  "checked": "2026-12-02",
+  "file": "manipal-university-jaipur.png",
+  "qid": "Q17071873",
+  "source": "website https://jaipur.manipal.edu",
+  "v": 6
+ },
  "Marquette University": {
   "checked": "2026-11-21",
   "qid": "Q188370",
@@ -2399,6 +2511,11 @@
  "McMaster University": {
   "checked": "2026-11-21",
   "qid": "Q632891",
+  "v": 6
+ },
+ "Medical University of Graz": {
+  "checked": "2026-12-02",
+  "qid": "Q872543",
   "v": 6
  },
  "Meijo University": {
@@ -2464,6 +2581,13 @@
   "source": "website https://mila.quebec",
   "v": 6
  },
+ "Mila – Quebec Artificial Intelligence Institute": {
+  "checked": "2026-12-02",
+  "file": "mila-quebec-artificial-intelligence-institute.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Mind2Act-World": {
   "checked": "2026-11-21",
   "file": "mind2act-world.png",
@@ -2495,6 +2619,13 @@
   "file": "missouri-university-of-science-and-technology.png",
   "qid": "Q4380853",
   "source": "website https://www.mst.edu/",
+  "v": 6
+ },
+ "Mistral AI": {
+  "checked": "2026-12-02",
+  "file": "mistral-ai.png",
+  "qid": "Q119718658",
+  "source": "Lobe Icons",
   "v": 6
  },
  "ModalityDance": {
@@ -2573,6 +2704,13 @@
  "N. I. Lobachevsky State University of Nizhny Novgorod": {
   "checked": "2026-11-26",
   "qid": "Q492766",
+  "v": 6
+ },
+ "NAIST NLP": {
+  "checked": "2026-12-02",
+  "file": "naist-nlp.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "NAVER": {
@@ -2923,6 +3061,11 @@
   "source": "website https://www.ouc.edu.cn",
   "v": 6
  },
+ "Okayama Prefectural University": {
+  "checked": "2026-12-02",
+  "qid": "Q3551841",
+  "v": 6
+ },
  "Oklahoma State University": {},
  "OpenAI": {
   "checked": "2026-11-19",
@@ -2979,6 +3122,11 @@
   "file": "pku-value-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "PLA Army Engineering University": {
+  "checked": "2026-12-02",
+  "qid": "Q10873019",
   "v": 6
  },
  "POSTECH Computer Vision Lab": {
@@ -3071,6 +3219,13 @@
   "file": "politecnico-di-milano.png",
   "qid": "Q392904",
   "source": "website https://polimi.it",
+  "v": 6
+ },
+ "Politecnico di Torino": {
+  "checked": "2026-12-02",
+  "file": "politecnico-di-torino.png",
+  "qid": "Q392897",
+  "source": "website https://www.polito.it",
   "v": 6
  },
  "Polytechnique Montréal": {
@@ -3179,6 +3334,13 @@
   "source": "website https://www.rwth-aachen.de/",
   "v": 6
  },
+ "Radboud University Nijmegen": {
+  "checked": "2026-12-02",
+  "file": "radboud-university-nijmegen.png",
+  "qid": "Q632004",
+  "source": "website https://www.ru.nl",
+  "v": 6
+ },
  "ReDiverse": {
   "checked": "2026-11-17",
   "file": "rediverse.png",
@@ -3242,6 +3404,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "RoboAgentLab": {
+  "checked": "2026-12-02",
+  "file": "roboagentlab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Rochester Institute of Technology": {
   "checked": "2026-11-25",
   "file": "rochester-institute-of-technology.png",
@@ -3275,6 +3444,13 @@
   "file": "sib-swiss-institute-of-bioinformatics.png",
   "qid": "Q3152521",
   "source": "website https://www.sib.swiss",
+  "v": 6
+ },
+ "SIGMA Lab": {
+  "checked": "2026-12-02",
+  "file": "sigma-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "SJTU Cross Media Language Intelligence Lab": {
@@ -3399,6 +3575,20 @@
   "file": "setloop.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Shaanxi Normal University": {
+  "checked": "2026-12-02",
+  "file": "shaanxi-normal-university.png",
+  "qid": "Q5932856",
+  "source": "website https://www.snnu.edu.cn",
+  "v": 6
+ },
+ "Shandong Normal University": {
+  "checked": "2026-12-02",
+  "file": "shandong-normal-university.png",
+  "qid": "Q4570128",
+  "source": "website https://www.sdnu.edu.cn",
   "v": 6
  },
  "Shandong University": {
@@ -3590,6 +3780,13 @@
   "qid": "Q835366",
   "v": 6
  },
+ "South Dakota State University": {
+  "checked": "2026-12-02",
+  "file": "south-dakota-state-university.png",
+  "qid": "Q2302260",
+  "source": "website https://www.sdstate.edu",
+  "v": 6
+ },
  "Southeast University": {
   "checked": "2026-11-12",
   "qid": "Q3551770",
@@ -3704,6 +3901,13 @@
   "file": "stevens-institute-of-technology.png",
   "qid": "Q657222",
   "source": "website https://www.stevens.edu",
+  "v": 6
+ },
+ "Stockholm University": {
+  "checked": "2026-12-02",
+  "file": "stockholm-university.png",
+  "qid": "Q221645",
+  "source": "website https://www.su.se",
   "v": 6
  },
  "Stony Brook University": {
@@ -4187,6 +4391,11 @@
   "source": "website https://www.unsw.edu.au/",
   "v": 6
  },
+ "USC Institute for Creative Technologies": {
+  "checked": "2026-12-02",
+  "qid": "Q6039265",
+  "v": 6
+ },
  "USTC": {
   "checked": "2026-11-07",
   "file": "ustc.png",
@@ -4257,6 +4466,13 @@
   "file": "universidade-federal-rural-de-pernambuco.png",
   "qid": "Q7894368",
   "source": "website https://www.ufrpe.br",
+  "v": 6
+ },
+ "Universidade Federal de Pelotas": {
+  "checked": "2026-12-02",
+  "file": "universidade-federal-de-pelotas.png",
+  "qid": "Q7894376",
+  "source": "website https://portal.ufpel.edu.br",
   "v": 6
  },
  "Universidade Federal de Santa Catarina": {
@@ -4332,6 +4548,7 @@
   "source": "website https://www.ua.edu/",
   "v": 6
  },
+ "University of Alberta": {},
  "University of Alicante": {
   "checked": "2026-11-12",
   "qid": "Q2037040",
@@ -4506,11 +4723,25 @@
   "source": "website https://www.uccs.edu/",
   "v": 6
  },
+ "University of Connecticut": {
+  "checked": "2026-12-02",
+  "file": "university-of-connecticut.png",
+  "qid": "Q49206",
+  "source": "website https://uconn.edu",
+  "v": 6
+ },
  "University of Copenhagen": {
   "checked": "2026-11-12",
   "file": "university-of-copenhagen.png",
   "qid": "Q186285",
   "source": "website https://www.ku.dk",
+  "v": 6
+ },
+ "University of Crete": {
+  "checked": "2026-12-02",
+  "file": "university-of-crete.png",
+  "qid": "Q2302473",
+  "source": "website https://www.uoc.gr",
   "v": 6
  },
  "University of Cyprus": {},
@@ -4599,6 +4830,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "University of Houston": {
+  "checked": "2026-12-02",
+  "file": "university-of-houston.png",
+  "qid": "Q1472358",
+  "source": "website https://uh.edu",
+  "v": 6
+ },
  "University of Illinois Chicago": {},
  "University of Illinois Urbana-Champaign": {
   "checked": "2026-11-07",
@@ -4613,6 +4851,13 @@
   "qid": "Q457281",
   "source": "Hugging Face",
   "v": 3
+ },
+ "University of Insubria": {
+  "checked": "2026-12-02",
+  "file": "university-of-insubria.png",
+  "qid": "Q1309998",
+  "source": "website https://www.uninsubria.eu/",
+  "v": 6
  },
  "University of Iowa": {
   "checked": "2026-11-07",
@@ -5082,6 +5327,11 @@
   "v": 6
  },
  "Università della Svizzera italiana": {},
+ "Universität Innsbruck": {
+  "checked": "2026-12-02",
+  "qid": "Q875788",
+  "v": 6
+ },
  "Universität Paderborn": {
   "checked": "2026-11-12",
   "file": "universit-t-paderborn.png",
@@ -5201,6 +5451,13 @@
   "file": "vietnam-national-university-ho-chi-minh-city.png",
   "qid": "Q943759",
   "source": "website https://vnuhcm.edu.vn",
+  "v": 6
+ },
+ "Vilnius University": {
+  "checked": "2026-12-02",
+  "file": "vilnius-university.png",
+  "qid": "Q658192",
+  "source": "website https://vu.lt",
   "v": 6
  },
  "VinMotion": {
@@ -5396,6 +5653,13 @@
   "file": "xingchen-agi.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Xinjiang University": {
+  "checked": "2026-12-02",
+  "file": "xinjiang-university.png",
+  "qid": "Q985578",
+  "source": "website https://www.xju.edu.cn",
   "v": 6
  },
  "Yale University": {

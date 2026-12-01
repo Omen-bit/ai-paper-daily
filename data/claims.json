@@ -1188,6 +1188,11 @@
   "date": "2026-11-22",
   "proposed": 0
  },
+ "2611.26835": {
+  "claims": [],
+  "date": "2026-12-02",
+  "proposed": 0
+ },
  "2611.26954": {
   "claims": [],
   "date": "2026-11-25",
@@ -1688,5 +1693,99 @@
   ],
   "date": "2026-11-28",
   "proposed": 5
+ },
+ "2611.36048": {
+  "claims": [
+   {
+    "benchmark": "Paper2Poster evaluation set",
+    "metric": "score",
+    "quote": "On the 100-paper Paper2Poster evaluation set, VASP achieves the highest visual-presentation score (94.3 vs. 88.1 for the strongest existing approach) and Paper2Poster VLM-judge score (3.71 vs. 3.52).",
+    "result": "94.3",
+    "task": "visual-presentation score"
+   },
+   {
+    "benchmark": "Paper2Poster evaluation set",
+    "metric": "score",
+    "quote": "On the 100-paper Paper2Poster evaluation set, VASP achieves the highest visual-presentation score (94.3 vs. 88.1 for the strongest existing approach) and Paper2Poster VLM-judge score (3.71 vs. 3.52).",
+    "result": "3.71",
+    "task": "Paper2Poster VLM-judge score"
+   }
+  ],
+  "date": "2026-12-02",
+  "proposed": 3
+ },
+ "2611.36545": {
+  "claims": [],
+  "date": "2026-12-02",
+  "proposed": 1
+ },
+ "2611.36935": {
+  "claims": [],
+  "date": "2026-12-02",
+  "proposed": 0
+ },
+ "2611.37268": {
+  "claims": [],
+  "date": "2026-12-02",
+  "proposed": 0
+ },
+ "2611.37640": {
+  "claims": [
+   {
+    "benchmark": "300 test crops",
+    "metric": "canvas mIoU",
+    "quote": "On 300 test crops, it reaches a canvas mIoU of 0.797, against 0.748 for the strongest closed-source frontier VLM with in-context examples and 0.691 for a constant expansion; its numbers-only variant reaches 0.789.",
+    "result": "0.797",
+    "task": "outpainting"
+   },
+   {
+    "benchmark": "300 test crops",
+    "metric": "canvas mIoU",
+    "quote": "On 300 test crops, it reaches a canvas mIoU of 0.797, against 0.748 for the strongest closed-source frontier VLM with in-context examples and 0.691 for a constant expansion; its numbers-only variant reaches 0.789.",
+    "result": "0.748",
+    "task": "outpainting"
+   },
+   {
+    "benchmark": "300 test crops",
+    "metric": "canvas mIoU",
+    "quote": "On 300 test crops, it reaches a canvas mIoU of 0.797, against 0.748 for the strongest closed-source frontier VLM with in-context examples and 0.691 for a constant expansion; its numbers-only variant reaches 0.789.",
+    "result": "0.691",
+    "task": "outpainting"
+   },
+   {
+    "benchmark": "numbers-only variant",
+    "metric": "canvas mIoU",
+    "quote": "On 300 test crops, it reaches a canvas mIoU of 0.797, against 0.748 for the strongest closed-source frontier VLM with in-context examples and 0.691 for a constant expansion; its numbers-only variant reaches 0.789.",
+    "result": "0.789",
+    "task": "outpainting"
+   },
+   {
+    "benchmark": "74 participants",
+    "metric": "preference rate",
+    "quote": "In a user study, 74 participants prefer its frames to the frontier VLM's in 59% of trials.",
+    "result": "59%",
+    "task": "user study"
+   }
+  ],
+  "date": "2026-12-02",
+  "proposed": 7
+ },
+ "2611.37932": {
+  "claims": [],
+  "date": "2026-12-02",
+  "proposed": 0
+ },
+ "2611.37952": {
+  "claims": [
+   {
+    "benchmark": "RULER",
+    "metric": "points",
+    "quote": "Native training also outperforms inference-only switching by 21.24 RULER points at 256K.",
+    "result": "21.24",
+    "task": "long-context modeling"
+   }
+  ],
+  "date": "2026-12-02",
+  "proposed": 3
  }
 }
