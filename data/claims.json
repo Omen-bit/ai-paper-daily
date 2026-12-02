@@ -1188,6 +1188,19 @@
   "date": "2026-11-22",
   "proposed": 0
  },
+ "2611.26722": {
+  "claims": [
+   {
+    "benchmark": "TOUMAII",
+    "metric": "validated preference pairs",
+    "quote": "TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M validated preference pairs",
+    "result": "~4.5M",
+    "task": "tool-calling preference dataset"
+   }
+  ],
+  "date": "2026-12-02",
+  "proposed": 1
+ },
  "2611.26835": {
   "claims": [],
   "date": "2026-12-02",

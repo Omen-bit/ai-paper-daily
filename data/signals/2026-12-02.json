@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-01T19:49:53.741165+00:00",
+ "generated_at": "2026-12-02T01:30:58.476468+00:00",
  "papers": {
   "2611.03850": {
    "authors_found": 11,
@@ -81,6 +81,22 @@
    "stars": null,
    "stars_gain": null,
    "upvotes": 12
+  },
+  "2611.33474": {
+   "authors_found": null,
+   "fetched": true,
+   "h_index": null,
+   "hf_datasets": 0,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": null,
+   "repo": null,
+   "stars": null,
+   "stars_gain": null,
+   "upvotes": 1
   },
   "2611.34529": {
    "authors_found": 36,
@@ -433,6 +449,22 @@
    "stars": null,
    "stars_gain": null,
    "upvotes": 32
+  },
+  "2611.36829": {
+   "authors_found": null,
+   "fetched": true,
+   "h_index": null,
+   "hf_datasets": 0,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": null,
+   "repo": null,
+   "stars": null,
+   "stars_gain": null,
+   "upvotes": 0
   },
   "2611.36853": {
    "authors_found": 7,
