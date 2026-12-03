@@ -1727,6 +1727,26 @@
   "date": "2026-12-02",
   "proposed": 3
  },
+ "2611.36487": {
+  "claims": [
+   {
+    "benchmark": "IdeaRewardBench",
+    "metric": "instances",
+    "quote": "IdeaRewardBench contains 3,056 idea preference instances grounded in complementary signals of idea quality",
+    "result": "3,056",
+    "task": "number of idea preference instances"
+   },
+   {
+    "benchmark": "IdeaReward",
+    "metric": "pairs",
+    "quote": "trained on 19,670 high-quality idea preference pairs constructed by a fully automated pipeline",
+    "result": "19,670",
+    "task": "number of high-quality idea preference pairs"
+   }
+  ],
+  "date": "2026-12-03",
+  "proposed": 5
+ },
  "2611.36545": {
   "claims": [],
   "date": "2026-12-02",
@@ -1741,6 +1761,19 @@
   "claims": [],
   "date": "2026-12-02",
   "proposed": 0
+ },
+ "2611.37452": {
+  "claims": [
+   {
+    "benchmark": "ReGAP",
+    "metric": "reliance",
+    "quote": "training on just 20k such samples more than doubles ReGAP.",
+    "result": "20k",
+    "task": "training on ReliaNeedle samples"
+   }
+  ],
+  "date": "2026-12-03",
+  "proposed": 1
  },
  "2611.37640": {
   "claims": [
@@ -1783,6 +1816,11 @@
   "date": "2026-12-02",
   "proposed": 7
  },
+ "2611.37727": {
+  "claims": [],
+  "date": "2026-12-03",
+  "proposed": 0
+ },
  "2611.37932": {
   "claims": [],
   "date": "2026-12-02",
@@ -1800,5 +1838,61 @@
   ],
   "date": "2026-12-02",
   "proposed": 3
+ },
+ "2611.38972": {
+  "claims": [],
+  "date": "2026-12-03",
+  "proposed": 0
+ },
+ "2611.39519": {
+  "claims": [
+   {
+    "benchmark": "LongShOT",
+    "metric": "speedup",
+    "quote": "achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention",
+    "result": "1.66x",
+    "task": "inference speedup"
+   }
+  ],
+  "date": "2026-12-03",
+  "proposed": 1
+ },
+ "2611.40240": {
+  "claims": [
+   {
+    "benchmark": "37 image and video benchmarks",
+    "metric": "count",
+    "quote": "under one zero-shot protocol covering 37 image and video benchmarks at four resolutions",
+    "result": "37",
+    "task": "retrieval"
+   },
+   {
+    "benchmark": "V*-classification",
+    "metric": "accuracy difference",
+    "quote": "On full images, every evaluated model scores within 10 points of chance on this benchmark",
+    "result": "10",
+    "task": "classification"
+   }
+  ],
+  "date": "2026-12-03",
+  "proposed": 2
+ },
+ "2611.40949": {
+  "claims": [
+   {
+    "benchmark": "LTX-2",
+    "metric": "accuracy",
+    "quote": "AttnSteer improves all-object accuracy over the strongest baseline from 51.1% to 75.5% on LTX-2",
+    "result": "75.5%",
+    "task": "all-object accuracy"
+   }
+  ],
+  "date": "2026-12-03",
+  "proposed": 3
+ },
+ "2611.41909": {
+  "claims": [],
+  "date": "2026-12-03",
+  "proposed": 0
  }
 }
