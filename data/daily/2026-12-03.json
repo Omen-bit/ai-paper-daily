@@ -1,98 +1,68 @@
 {
  "schema_version": 2,
  "date": "2026-12-03",
- "generated_at": "2026-12-03T00:58:29.547864+00:00",
+ "generated_at": "2026-12-03T01:33:20.443641+00:00",
  "featured": [
-  "2611.38972",
-  "2611.37452"
+  "2611.39519",
+  "2611.41909"
  ],
- "scanned": 2032,
- "new_count": 1998,
+ "scanned": 2021,
+ "new_count": 1989,
  "papers": [
   {
-   "id": "2611.38972",
-   "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+   "id": "2611.39519",
+   "title": "Omni-modal Compression can be Surprisingly Simple",
    "authors": [
-    "Yu Liu",
-    "Yuedong Tan",
-    "Zhilin Liu",
-    "Zhiwei Yang",
-    "Zheyuan Deng",
-    "Hanqi Feng",
-    "Wenxiao Zhang",
-    "Kunyu Peng",
-    "Radu Timofte",
-    "Youxing LI",
-    "Zixiang Peng",
-    "Di Wen",
-    "Junwei Zheng",
-    "Ruiping Liu",
-    "Yufan Chen",
-    "Guobin Zhao",
-    "Minheng Wu",
-    "Wenhao Guo",
-    "Zhiyuan Ma",
-    "Weitong Kong",
-    "Ruodi Zhang",
-    "Haiwen Sun",
-    "Jiazhen Meng",
-    "Qingshuo Lyu",
-    "Yanjing Li",
-    "Tingli Qian",
-    "Xuan Qi",
-    "Chenhao Zhang",
-    "Xiuwen Xi",
-    "Shaojie Zhang",
-    "Pei Fu",
-    "Jin B. Hong",
-    "Yanbing Liu",
-    "Jian Luan",
-    "Barnabas Poczos",
-    "Li Erran Li"
+    "Zhiyuan Liang",
+    "Pengcheng Wang",
+    "Jianyu Zhang",
+    "Jiashu Yang",
+    "Wangbo Zhao",
+    "Yang You"
    ],
-   "abstract": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing different ways of organizing external work. Understanding tool agents requires relating these behaviors to what their interactions accomplish. We introduce TAE-Bench, a multimodal benchmark with 191 tasks for evaluating final correctness alongside evidence acquisition in long-horizon tasks. Models operate through a shared base harness and tool environment, controlling variation across agent frameworks. Each task has an evidence graph linking facts, intermediate results, and required states, with executable predicates recognizing evidence across alternative tool sequences. Our evaluation of 27 frontier models separates capability, family-associated tool preferences, and execution organization. Models from the same company use more similar tool combinations on jointly solved tasks, while variants within a family can organize calls very differently. Higher-performing variants usually reduce calls and unmatched intermediate work without adopting a universal batching strategy. TAE-Bench reveals how models acquire evidence and sustain external action beyond final success, supporting further study of tool choice, operation scope, and feedback organization. Constructing TAE-Bench cost approximately USD 12,000, covering task design, evidence-graph annotation, and evaluation. The benchmark tasks and execution environment are publicly available. Code: https://github.com/SeerRay-Lab/TAE-Bench",
-   "url": "https://arxiv.org/abs/2611.38972",
-   "pdf_url": "https://arxiv.org/pdf/2611.38972",
-   "submitted": "2026-11-27",
+   "abstract": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also introduce non-negligible bottlenecks that can hinder or even erase acceleration. We revisit if these techniques are necessary through a series of controlled experiments, finding that handcrafted metrics offer no consistent advantage over simple selection guided by the model's intrinsic attention saliency. These observations motivate Simple Omni Compression (SOC), a training-free framework that allocates token budgets uniformly across time, retains salient and diverse tokens within each frame, and uses attention from question tokens to refine the visual context at the middle layer. We implement SOC with custom Triton kernels and integrate it with vLLM. Across audio-visual question answering, long-form generation, and multi-turn dialogue, SOC outperforms or matches six state-of-the-art compression methods across token retention ratios from 15% to 45%, with particularly strong performance under aggressive compression. SOC also translates reduced computation into practical acceleration, achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention, while more elaborate methods can run slower than the uncompressed model. Our code is available at https://github.com/jerryliang24/Simple-Omni-Compression.",
+   "url": "https://arxiv.org/abs/2611.39519",
+   "pdf_url": "https://arxiv.org/pdf/2611.39519",
+   "submitted": "2026-11-28",
    "arxiv_categories": [],
    "categories": [
-    "reasoning-agents"
+    "llms"
    ],
    "source": "HuggingFace",
-   "hf_upvotes": 6,
-   "score": 45,
+   "hf_upvotes": 4,
+   "score": 44,
    "score_parts": {
     "code": 8,
-    "stars": 8.8,
-    "stars_gain": 6.6,
-    "artifacts": 3,
-    "upvotes": 8.4,
-    "h_index": 4.0,
-    "lab": 2.5,
-    "novelty": 3.9
+    "stars": 10.1,
+    "stars_gain": 7.6,
+    "upvotes": 7.0,
+    "h_index": 5.2,
+    "claims": 4,
+    "novelty": 1.9
    },
    "evidence": {
     "code": true,
-    "stars": 20,
-    "stars_gain": 20,
-    "hf_datasets": 1,
-    "hf_spaces": 1,
-    "upvotes": 6,
+    "stars": 32,
+    "stars_gain": 32,
+    "upvotes": 4,
     "hn_points": 0,
-    "h_index": 3.0,
-    "lab": "Xiaomi Research",
-    "novelty": 0.866,
-    "novelty_pct": 0.771
+    "h_index": 5.0,
+    "claims": 1,
+    "novelty": 0.807,
+    "novelty_pct": 0.37
    },
-   "claims": null,
+   "claims": [
+    {
+     "benchmark": "LongShOT",
+     "metric": "speedup",
+     "quote": "achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention",
+     "result": "1.66x",
+     "task": "inference speedup"
+    }
+   ],
    "rank": 1,
-   "of": 49,
-   "judge": {
-    "wins": 1,
-    "of": 1,
-    "reason": "Introduces a novel benchmark for tool-use efficiency with extensive evaluation, offering clear evidence and immediate utility for building and assessing tool agents.",
-    "tie_break": true
-   },
+   "of": 47,
+   "judge": null,
    "badges": [
     "Top Pick",
     "Code released",
@@ -101,136 +71,141 @@
    "featured": true,
    "slot": "pick",
    "summary": {
-    "text": "You can see how efficiently a model gathers evidence and uses tools, not just whether it gets the right answer.",
+    "text": "You can cut inference cost for audio‑visual LLMs without losing accuracy, enabling faster apps on existing hardware.",
     "source": "groq:openai/gpt-oss-120b"
    },
    "curator": {
-    "tldr": "TAE-Bench evaluates 27 models on 191 multimodal tool-use tasks, measuring correctness and evidence acquisition efficiency.",
-    "whats_new": "Introduces a benchmark that tracks evidence graphs and tool call organization, not just final success, across many models.",
-    "key_result": "Higher-performing variants usually reduce calls and unmatched intermediate work without adopting a universal batching strategy.",
-    "why_it_matters": "You can see how efficiently a model gathers evidence and uses tools, not just whether it gets the right answer.",
-    "difficulty": "advanced",
-    "difficulty_reason": "requires handling multimodal data, evidence graphs, and custom tool environment",
-    "check_question": "What does TAE-Bench measure besides final correctness?",
-    "check_answer": "It measures evidence acquisition, tool call organization, and intermediate work through evidence graphs for each task.",
-    "tldr_simple": "A new test checks how AI agents use tools and gather evidence, not just if they get the right answer.",
-    "tldr_expert": "TAE-Bench provides 191 multimodal tasks with evidence graphs to evaluate 27 frontier models on tool-use efficiency and evidence acquisition.",
-    "headline": "New Benchmark Shows How AI Agents Use Tools Efficiently",
+    "tldr": "Simple Omni Compression (SOC) uses attention saliency to uniformly prune tokens, achieving up to 1.66x speedup on a 30B audio-visual model at 35% token retention.",
+    "whats_new": "SOC replaces heuristic token selection with a training‑free, attention‑guided uniform budget, and integrates custom Triton kernels for faster inference.",
+    "key_result": "SOC achieves a 1.66× inference speedup on LongShOT with a 30B‑A3B model at 35% token retention, matching or beating six SOTA methods.",
+    "why_it_matters": "You can cut inference cost for audio‑visual LLMs without losing accuracy, enabling faster apps on existing hardware.",
+    "difficulty": "intermediate",
+    "difficulty_reason": "Requires integrating Triton kernels and vLLM token handling.",
+    "check_question": "What metric does SOC use to decide which tokens to keep within each frame?",
+    "check_answer": "SOC uses the model's intrinsic attention saliency from question tokens to select salient and diverse tokens.",
+    "tldr_simple": "A new method picks important video and audio pieces using the model's own attention, making it run up to 1.6 times faster.",
+    "tldr_expert": "SOC leverages attention saliency for uniform token budgeting, achieving 1.66× speedup on a 30B‑A3B OLLM at 35% retention, surpassing six SOTA compressors.",
+    "headline": "Attention‑guided token pruning speeds up audio‑visual LLMs",
     "terms": [
      {
-      "term": "evidence graph",
-      "meaning": "A structure linking facts, intermediate results, and required states to track evidence across tool sequences."
+      "term": "attention saliency",
+      "meaning": "A measure of how much the model focuses on each token, derived from attention weights."
      },
      {
-      "term": "multimodal benchmark",
-      "meaning": "A test suite that includes multiple input types, such as text and images, for evaluating models."
+      "term": "token retention ratio",
+      "meaning": "The percentage of original tokens kept after compression."
      },
      {
-      "term": "tool environment",
-      "meaning": "A shared interface that lets models invoke external tools during task execution."
+      "term": "Triton kernels",
+      "meaning": "Custom GPU kernels written in the Triton language for high‑performance operations."
      }
     ],
     "build_ideas": [
-     "Create a visualizer for tool call sequences using TAE-Bench evidence graphs",
-     "Develop a model fine‑tuning pipeline that minimizes tool calls on TAE-Bench tasks",
-     "Build a comparative dashboard of tool preferences across model families"
+     "Implement real‑time video QA using SOC to reduce latency.",
+     "Create a multi‑turn audio‑visual chatbot that runs on consumer GPUs.",
+     "Build a long‑form video summarizer that processes clips with 30% token retention."
     ]
    },
-   "code_url": "https://github.com/SeerRay-Lab/TAE-Bench",
-   "org": "Xiaomi Research",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/673735e4373ad40af7f81ea1/DR4m0bz2Du1l0Z8Txg351.png",
+   "code_url": "https://github.com/jerryliang24/Simple-Omni-Compression",
+   "org": null,
+   "org_avatar": null,
    "first_seen": "2026-12-03"
   },
   {
-   "id": "2611.37452",
-   "title": "When Does Temporal Grounding Help Video Reasoning?",
+   "id": "2611.41909",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
    "authors": [
-    "Yan Shu",
-    "Thomas De Min",
-    "Moreno D'Incà",
-    "Massimiliano Mancini",
-    "Paolo Rota"
+    "Xu He",
+    "Runqi Wang",
+    "Hejia Chen",
+    "Jiaming Zhang",
+    "Haoxian Zhang",
+    "Songlin Tang",
+    "Changyuan Zheng",
+    "Yifan Xu",
+    "Minghong Cai",
+    "Liyang Chen",
+    "Yiran Qiao",
+    "Pengfei Wan",
+    "Zhiyong Wu"
    ],
-   "abstract": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.",
-   "url": "https://arxiv.org/abs/2611.37452",
-   "pdf_url": "https://arxiv.org/pdf/2611.37452",
-   "submitted": "2026-11-26",
+   "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+   "url": "https://arxiv.org/abs/2611.41909",
+   "pdf_url": "https://arxiv.org/pdf/2611.41909",
+   "submitted": "2026-11-29",
    "arxiv_categories": [],
    "categories": [
-    "other-ml"
+    "generative-ai",
+    "reasoning-agents",
+    "llms"
    ],
    "source": "HuggingFace",
-   "hf_upvotes": 69,
-   "score": 35,
+   "hf_upvotes": 53,
+   "score": 28,
    "score_parts": {
-    "upvotes": 18.4,
-    "h_index": 5.6,
+    "upvotes": 17.3,
+    "h_index": 5.2,
     "lab": 2.5,
-    "claims": 4,
-    "novelty": 4.8
+    "novelty": 3.1
    },
    "evidence": {
     "code": false,
-    "upvotes": 69,
+    "upvotes": 53,
     "hn_points": 0,
-    "h_index": 6,
-    "lab": "Multimedia and Human Understanding Group",
-    "claims": 1,
-    "novelty": 0.895,
-    "novelty_pct": 0.958
+    "h_index": 5,
+    "lab": "KlingAI Research",
+    "novelty": 0.84,
+    "novelty_pct": 0.63
    },
-   "claims": [
-    {
-     "task": "training on ReliaNeedle samples",
-     "benchmark": "ReGAP",
-     "metric": "reliance",
-     "result": "20k",
-     "quote": "training on just 20k such samples more than doubles ReGAP."
-    }
-   ],
-   "rank": 4,
-   "of": 49,
+   "claims": null,
+   "rank": 7,
+   "of": 47,
    "judge": null,
    "badges": [
-    "Trending"
+    "Trending",
+    "Interdisciplinary"
    ],
    "featured": true,
    "slot": "trending",
    "summary": {
-    "text": "You can get more trustworthy video QA models by ensuring they actually use the visual evidence they locate.",
+    "text": "You can build interactive video tools that keep narratives consistent across long sequences while following user prompts.",
     "source": "groq:openai/gpt-oss-120b"
    },
    "curator": {
-    "tldr": "The paper shows TGR models often ignore predicted spans, but training on 20k annotated samples and grounding-only RL doubles reliance and improves accuracy on high-reliance models.",
-    "whats_new": "Introduces ReliaNeedle benchmark and ReGAP metric to assess grounding reliance, plus RelyGen data and grounding-only RL to boost reliance.",
-    "key_result": "Training on 20k annotated samples more than doubles ReGAP, and grounding-only reinforcement learning improves both reliance and accuracy.",
-    "why_it_matters": "You can get more trustworthy video QA models by ensuring they actually use the visual evidence they locate.",
+    "tldr": "Semantic Forcing adds a language model planner and diffusion renderer to improve coherence and instruction following in streaming video generation, tested on the EventVid dataset.",
+    "whats_new": "It introduces an autoregressive planner that predicts visual semantic tokens with chain‑of‑thought reasoning, and a diffusion transformer that uses semantic‑guided memory for long‑range consistency.",
+    "key_result": "Experiments show superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+    "why_it_matters": "You can build interactive video tools that keep narratives consistent across long sequences while following user prompts.",
     "difficulty": "advanced",
-    "difficulty_reason": "Requires custom dataset creation, metric implementation, and reinforcement learning setup.",
-    "check_question": "What metric does the paper propose to measure grounding reliance without ground‑truth spans?",
-    "check_answer": "The paper proposes ReGAP, which compares confidence change after deleting the predicted span versus random segments.",
-    "tldr_simple": "Video QA models often ignore the parts they find; training on specially labeled data and rewarding correct grounding makes them rely on those parts.",
-    "tldr_expert": "ReGAP metric reveals low grounding reliance in TGR models; RelyGen (20k samples) and grounding‑only RL double ReGAP and boost accuracy for high‑reliance models.",
-    "headline": null,
+    "difficulty_reason": "requires training large diffusion and language models with custom dataset",
+    "check_question": "What two main components does Semantic Forcing combine to improve streaming video generation?",
+    "check_answer": "It combines an autoregressive language model planner that predicts visual semantic tokens and a causal diffusion transformer renderer that synthesizes video chunks.",
+    "tldr_simple": "A new system uses a text planner and video model to make longer, more consistent interactive videos, tested on a big video dataset.",
+    "tldr_expert": "Semantic Forcing integrates an autoregressive LM planner with a causal diffusion transformer renderer, using semantic token prediction and memory retrieval, evaluated on EventVid.",
+    "headline": "Semantic Forcing Improves Interactive Video Consistency",
     "terms": [
      {
-      "term": "Temporal Grounding",
-      "meaning": "Identifying the time segment in a video that contains evidence needed to answer a question."
+      "term": "autoregressive language model planner",
+      "meaning": "A model that generates each token based on previously generated tokens, used here to predict visual semantics."
      },
      {
-      "term": "ReGAP",
-      "meaning": "A metric that measures reliance by comparing confidence changes after deleting predicted versus random video spans."
+      "term": "causal diffusion transformer renderer",
+      "meaning": "A diffusion model that generates video frames sequentially, respecting temporal causality."
+     },
+     {
+      "term": "semantic-guided memory retrieval",
+      "meaning": "Fetching past visual information guided by semantic tokens to maintain long‑range consistency."
      }
     ],
     "build_ideas": [
-     "Create a video QA system that verifies answers using ReGAP confidence checks.",
-     "Fine‑tune a TGR model on RelyGen data to improve grounding reliance.",
-     "Develop an RL loop that rewards only correct temporal grounding for video reasoning."
+     "Create a live storytelling app that updates video as users type new plot points.",
+     "Develop a game cutscene generator that adapts scenes to player choices in real time.",
+     "Build an educational video editor that refines lecture visuals from sequential text instructions."
     ]
    },
    "code_url": null,
-   "org": "Multimedia and Human Understanding Group",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/647ef81a45baf21ad707bfb1/VfcRM08QNOTXAqIUcf-WO.png",
+   "org": "KlingAI Research",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/60e272ca6c78a8c122b12127/ZQV1aKLUDPf2rUcxxAqj6.jpeg",
    "first_seen": "2026-12-03"
   },
   {
@@ -262,7 +237,7 @@
     "reasoning-agents"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 141,
+   "hf_upvotes": 143,
    "score": 33,
    "score_parts": {
     "code": 8,
@@ -271,12 +246,12 @@
    },
    "evidence": {
     "code": true,
-    "upvotes": 141,
+    "upvotes": 143,
     "lab": "Microsoft"
    },
    "claims": null,
    "rank": 1,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -324,21 +299,21 @@
     "alignment"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 63,
+   "hf_upvotes": 64,
    "score": 31,
    "score_parts": {
     "code": 8,
-    "upvotes": 18.0,
+    "upvotes": 18.1,
     "lab": 5
    },
    "evidence": {
     "code": true,
-    "upvotes": 63,
+    "upvotes": 64,
     "lab": "Microsoft"
    },
    "claims": null,
    "rank": 2,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -406,7 +381,7 @@
     "safety-privacy"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 57,
+   "hf_upvotes": 58,
    "score": 31,
    "score_parts": {
     "code": 8,
@@ -415,12 +390,12 @@
    },
    "evidence": {
     "code": true,
-    "upvotes": 57,
+    "upvotes": 58,
     "lab": "Shanghai AI Lab"
    },
    "claims": null,
    "rank": 3,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -471,8 +446,8 @@
     "lab": "NTU Singapore"
    },
    "claims": null,
-   "rank": 6,
-   "of": 2030,
+   "rank": 8,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -522,8 +497,8 @@
     "lab": "Peking University"
    },
    "claims": null,
-   "rank": 5,
-   "of": 2030,
+   "rank": 7,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -577,7 +552,7 @@
    },
    "claims": null,
    "rank": 4,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -591,6 +566,114 @@
    "code_url": null,
    "org": "Nanjing University",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1662276136108-6314518e5f47a1896274d080.jpeg",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "2611.40699",
+   "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+   "authors": [
+    "Guanzhou Lan",
+    "Xukun Qin",
+    "Pingrui Zhang",
+    "Yuqi Yang",
+    "Zhigang Wang",
+    "Bin Zhao"
+   ],
+   "abstract": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion Transformer with an aesthetic-pretrained encoder and score conditioning that predicts 32-step 6-DoF action chunks for closed-loop control with dynamic onboard top-K shutter selection. Its design reflects two insights: (i) intermediate transitions have locally non-monotonic aesthetics, making long-horizon chunk prediction essential; and (ii) aesthetic pretraining and score features supply compositional priors absent in navigation backbones. EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.",
+   "url": "https://arxiv.org/abs/2611.40699",
+   "pdf_url": "https://arxiv.org/pdf/2611.40699",
+   "submitted": "2026-11-30",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "categories": [
+    "llms",
+    "generative-ai",
+    "alignment"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 12,
+   "score": 22,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 11.1,
+    "lab": 2.5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 12,
+    "lab": "IPEC at Shanghai AI Laboratory"
+   },
+   "claims": null,
+   "rank": 6,
+   "of": 2021,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF",
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "IPEC at Shanghai AI Laboratory",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66bad9725b3a757a7414fb83/m9eXMGXJj7VwhQYGJUmYb.png",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "2611.24892",
+   "title": "On Evaluating User Simulators for Interactive Agents",
+   "authors": [
+    "Hengguang Zhou",
+    "I-Hung Hsu",
+    "Li Chen",
+    "Priyanshi Shrivastava",
+    "Anastasios Angelopoulos",
+    "Wei-Lin Chiang",
+    "Ion Stoica",
+    "Cho-Jui Hsieh"
+   ],
+   "abstract": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these failures. Evaluation methods from three prior studies detect only 5-6 of the 10 perturbations; their combined scores even favor populations instructed to accept broken work over unmodified controls. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users' goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. Evaluating six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows, we find that population-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities.",
+   "url": "https://arxiv.org/abs/2611.24892",
+   "pdf_url": "https://arxiv.org/pdf/2611.24892",
+   "submitted": "2026-11-17",
+   "arxiv_categories": [
+    "cs.LG"
+   ],
+   "categories": [
+    "reasoning-agents"
+   ],
+   "source": "HuggingFace",
+   "hf_upvotes": 12,
+   "score": 22,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 11.1,
+    "lab": 2.5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 12,
+    "lab": "Arena"
+   },
+   "claims": null,
+   "rank": 5,
+   "of": 2021,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "Arena",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6889593b8899f3948aea982a/qrVfJiXdvF-d0xjotiZYK.jpeg",
    "first_seen": "2026-12-03"
   },
   {
@@ -628,8 +711,8 @@
     "lab": "University of Notre Dame"
    },
    "claims": null,
-   "rank": 10,
-   "of": 2030,
+   "rank": 12,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -684,8 +767,8 @@
     "lab": "KAUST Center of Excellence in Generative AI"
    },
    "claims": null,
-   "rank": 9,
-   "of": 2030,
+   "rank": 11,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -735,8 +818,8 @@
     "upvotes": 20
    },
    "claims": null,
-   "rank": 7,
-   "of": 2030,
+   "rank": 9,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -787,8 +870,8 @@
     "lab": "HUAWEI Computing Systems Lab"
    },
    "claims": null,
-   "rank": 8,
-   "of": 2030,
+   "rank": 10,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -836,8 +919,8 @@
     "lab": "Show Lab"
    },
    "claims": null,
-   "rank": 13,
-   "of": 2030,
+   "rank": 14,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -851,6 +934,61 @@
    "code_url": null,
    "org": "Show Lab",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1671779505215-63a55320ce5763e06f78519c.png",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "2612.02432",
+   "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+   "authors": [
+    "Yanqing Liu",
+    "Letian Zhang",
+    "Huaxiu Yao",
+    "Zeyu Zheng",
+    "Yuyin Zhou",
+    "Cihang Xie"
+   ],
+   "abstract": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
+   "url": "https://arxiv.org/abs/2612.02432",
+   "pdf_url": "https://arxiv.org/pdf/2612.02432",
+   "submitted": "2026-12-01",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.CL",
+    "cs.IR"
+   ],
+   "categories": [
+    "computer-vision",
+    "multimodal"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 7,
+   "score": 20,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 9.0,
+    "lab": 2.5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 7,
+    "lab": "UCSC-VLAA"
+   },
+   "claims": null,
+   "rank": 18,
+   "of": 2021,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF",
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "UCSC-VLAA",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/645eb61da3c5cd8a16efffff/E7m3g_fFhz32pGsnK0eqX.png",
    "first_seen": "2026-12-03"
   },
   {
@@ -887,7 +1025,7 @@
    },
    "claims": null,
    "rank": 17,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -940,8 +1078,8 @@
     "upvotes": 16
    },
    "claims": null,
-   "rank": 11,
-   "of": 2030,
+   "rank": 13,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1007,7 +1145,7 @@
    },
    "claims": null,
    "rank": 16,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1020,114 +1158,6 @@
    "code_url": null,
    "org": "Case Western Reserve University",
    "org_avatar": "https://www.gravatar.com/avatar/58b20177ec314fd6bb62f27c71067384?d=retro&size=100",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "2611.40699",
-   "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
-   "authors": [
-    "Guanzhou Lan",
-    "Xukun Qin",
-    "Pingrui Zhang",
-    "Yuqi Yang",
-    "Zhigang Wang",
-    "Bin Zhao"
-   ],
-   "abstract": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion Transformer with an aesthetic-pretrained encoder and score conditioning that predicts 32-step 6-DoF action chunks for closed-loop control with dynamic onboard top-K shutter selection. Its design reflects two insights: (i) intermediate transitions have locally non-monotonic aesthetics, making long-horizon chunk prediction essential; and (ii) aesthetic pretraining and score features supply compositional priors absent in navigation backbones. EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.",
-   "url": "https://arxiv.org/abs/2611.40699",
-   "pdf_url": "https://arxiv.org/pdf/2611.40699",
-   "submitted": "2026-11-30",
-   "arxiv_categories": [
-    "cs.CV",
-    "cs.AI"
-   ],
-   "categories": [
-    "llms",
-    "generative-ai",
-    "alignment"
-   ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 8,
-   "score": 20,
-   "score_parts": {
-    "code": 8,
-    "upvotes": 9.5,
-    "lab": 2.5
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 8,
-    "lab": "IPEC at Shanghai AI Laboratory"
-   },
-   "claims": null,
-   "rank": 14,
-   "of": 2030,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Trending on HF",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "IPEC at Shanghai AI Laboratory",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66bad9725b3a757a7414fb83/m9eXMGXJj7VwhQYGJUmYb.png",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "2611.24892",
-   "title": "On Evaluating User Simulators for Interactive Agents",
-   "authors": [
-    "Hengguang Zhou",
-    "I-Hung Hsu",
-    "Li Chen",
-    "Priyanshi Shrivastava",
-    "Anastasios Angelopoulos",
-    "Wei-Lin Chiang",
-    "Ion Stoica",
-    "Cho-Jui Hsieh"
-   ],
-   "abstract": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these failures. Evaluation methods from three prior studies detect only 5-6 of the 10 perturbations; their combined scores even favor populations instructed to accept broken work over unmodified controls. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users' goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. Evaluating six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows, we find that population-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities.",
-   "url": "https://arxiv.org/abs/2611.24892",
-   "pdf_url": "https://arxiv.org/pdf/2611.24892",
-   "submitted": "2026-11-17",
-   "arxiv_categories": [
-    "cs.LG"
-   ],
-   "categories": [
-    "reasoning-agents"
-   ],
-   "source": "HuggingFace",
-   "hf_upvotes": 9,
-   "score": 20,
-   "score_parts": {
-    "code": 8,
-    "upvotes": 10.0,
-    "lab": 2.5
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 9,
-    "lab": "Arena"
-   },
-   "claims": null,
-   "rank": 12,
-   "of": 2030,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Trending on HF"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "Arena",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6889593b8899f3948aea982a/qrVfJiXdvF-d0xjotiZYK.jpeg",
    "first_seen": "2026-12-03"
   },
   {
@@ -1167,7 +1197,7 @@
    },
    "claims": null,
    "rank": 15,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1180,61 +1210,6 @@
    "code_url": null,
    "org": "Visionary-Laboratoary",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6938f4de790b5cd0f6df6462/e5oOSNUpzMTOQislDkn9n.png",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "2612.02432",
-   "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-   "authors": [
-    "Yanqing Liu",
-    "Letian Zhang",
-    "Huaxiu Yao",
-    "Zeyu Zheng",
-    "Yuyin Zhou",
-    "Cihang Xie"
-   ],
-   "abstract": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
-   "url": "https://arxiv.org/abs/2612.02432",
-   "pdf_url": "https://arxiv.org/pdf/2612.02432",
-   "submitted": "2026-12-01",
-   "arxiv_categories": [
-    "cs.CV",
-    "cs.CL",
-    "cs.IR"
-   ],
-   "categories": [
-    "computer-vision",
-    "multimodal"
-   ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 6,
-   "score": 19,
-   "score_parts": {
-    "code": 8,
-    "upvotes": 8.4,
-    "lab": 2.5
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 6,
-    "lab": "UCSC-VLAA"
-   },
-   "claims": null,
-   "rank": 18,
-   "of": 2030,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Trending on HF",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "UCSC-VLAA",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/645eb61da3c5cd8a16efffff/E7m3g_fFhz32pGsnK0eqX.png",
    "first_seen": "2026-12-03"
   },
   {
@@ -1270,7 +1245,7 @@
    },
    "claims": null,
    "rank": 19,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1320,7 +1295,7 @@
    },
    "claims": null,
    "rank": 23,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1368,7 +1343,7 @@
    },
    "claims": null,
    "rank": 20,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1429,7 +1404,7 @@
    },
    "claims": null,
    "rank": 21,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1480,7 +1455,7 @@
    },
    "claims": null,
    "rank": 22,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1538,7 +1513,7 @@
    },
    "claims": null,
    "rank": 26,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1597,7 +1572,7 @@
    },
    "claims": null,
    "rank": 25,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1649,7 +1624,7 @@
    },
    "claims": null,
    "rank": 24,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1702,7 +1677,7 @@
    },
    "claims": null,
    "rank": 30,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1752,7 +1727,7 @@
    },
    "claims": null,
    "rank": 28,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1805,7 +1780,7 @@
    },
    "claims": null,
    "rank": 29,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1857,7 +1832,7 @@
    },
    "claims": null,
    "rank": 27,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1910,7 +1885,7 @@
    },
    "claims": null,
    "rank": 33,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -1959,7 +1934,7 @@
    },
    "claims": null,
    "rank": 31,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF"
@@ -2009,7 +1984,7 @@
    },
    "claims": null,
    "rank": 32,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2061,7 +2036,7 @@
    },
    "claims": null,
    "rank": 38,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2115,7 +2090,7 @@
    },
    "claims": null,
    "rank": 37,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2172,7 +2147,7 @@
    },
    "claims": null,
    "rank": 35,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2229,7 +2204,7 @@
    },
    "claims": null,
    "rank": 34,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2279,7 +2254,7 @@
    },
    "claims": null,
    "rank": 36,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2325,7 +2300,7 @@
    },
    "claims": null,
    "rank": 183,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2372,7 +2347,7 @@
    },
    "claims": null,
    "rank": 182,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2421,7 +2396,7 @@
    },
    "claims": null,
    "rank": 181,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2476,7 +2451,7 @@
    },
    "claims": null,
    "rank": 180,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2524,7 +2499,7 @@
    },
    "claims": null,
    "rank": 179,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -2570,7 +2545,7 @@
    },
    "claims": null,
    "rank": 178,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2617,7 +2592,7 @@
    },
    "claims": null,
    "rank": 177,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -2665,7 +2640,7 @@
    },
    "claims": null,
    "rank": 176,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2712,7 +2687,7 @@
    },
    "claims": null,
    "rank": 175,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2757,7 +2732,7 @@
    },
    "claims": null,
    "rank": 174,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -2807,7 +2782,7 @@
    },
    "claims": null,
    "rank": 173,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2859,7 +2834,7 @@
    },
    "claims": null,
    "rank": 172,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2906,7 +2881,7 @@
    },
    "claims": null,
    "rank": 171,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -2954,7 +2929,7 @@
    },
    "claims": null,
    "rank": 170,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3003,7 +2978,7 @@
    },
    "claims": null,
    "rank": 169,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3057,7 +3032,7 @@
    },
    "claims": null,
    "rank": 168,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3108,7 +3083,7 @@
    },
    "claims": null,
    "rank": 167,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3155,7 +3130,7 @@
    },
    "claims": null,
    "rank": 166,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3204,7 +3179,7 @@
    },
    "claims": null,
    "rank": 165,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3250,7 +3225,7 @@
    },
    "claims": null,
    "rank": 164,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3295,7 +3270,7 @@
    },
    "claims": null,
    "rank": 163,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3340,7 +3315,7 @@
    },
    "claims": null,
    "rank": 162,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3386,7 +3361,7 @@
    },
    "claims": null,
    "rank": 161,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3443,7 +3418,7 @@
    },
    "claims": null,
    "rank": 160,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3493,7 +3468,7 @@
    },
    "claims": null,
    "rank": 159,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3541,7 +3516,7 @@
    },
    "claims": null,
    "rank": 158,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3594,7 +3569,7 @@
    },
    "claims": null,
    "rank": 157,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -3643,7 +3618,7 @@
    },
    "claims": null,
    "rank": 156,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3690,7 +3665,7 @@
    },
    "claims": null,
    "rank": 155,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3733,7 +3708,7 @@
    },
    "claims": null,
    "rank": 154,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3781,7 +3756,7 @@
    },
    "claims": null,
    "rank": 153,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3826,7 +3801,7 @@
    },
    "claims": null,
    "rank": 152,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3877,7 +3852,7 @@
    },
    "claims": null,
    "rank": 151,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3928,7 +3903,7 @@
    },
    "claims": null,
    "rank": 150,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -3973,7 +3948,7 @@
    },
    "claims": null,
    "rank": 149,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4023,7 +3998,7 @@
    },
    "claims": null,
    "rank": 148,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4068,7 +4043,7 @@
    },
    "claims": null,
    "rank": 147,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4123,7 +4098,7 @@
    },
    "claims": null,
    "rank": 146,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4177,7 +4152,7 @@
    },
    "claims": null,
    "rank": 145,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4223,7 +4198,7 @@
    },
    "claims": null,
    "rank": 144,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4285,7 +4260,7 @@
    },
    "claims": null,
    "rank": 40,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -4334,7 +4309,7 @@
    },
    "claims": null,
    "rank": 143,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4382,7 +4357,7 @@
    },
    "claims": null,
    "rank": 142,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4430,7 +4405,7 @@
    },
    "claims": null,
    "rank": 141,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4474,7 +4449,7 @@
    },
    "claims": null,
    "rank": 140,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4520,7 +4495,7 @@
    },
    "claims": null,
    "rank": 139,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4566,7 +4541,7 @@
    },
    "claims": null,
    "rank": 138,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4616,7 +4591,7 @@
    },
    "claims": null,
    "rank": 137,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4661,7 +4636,7 @@
    },
    "claims": null,
    "rank": 136,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4707,7 +4682,7 @@
    },
    "claims": null,
    "rank": 135,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4757,7 +4732,7 @@
    },
    "claims": null,
    "rank": 134,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4811,7 +4786,7 @@
    },
    "claims": null,
    "rank": 133,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -4858,7 +4833,7 @@
    },
    "claims": null,
    "rank": 132,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4904,7 +4879,7 @@
    },
    "claims": null,
    "rank": 131,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4953,7 +4928,7 @@
    },
    "claims": null,
    "rank": 130,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -4997,7 +4972,7 @@
    },
    "claims": null,
    "rank": 129,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5048,7 +5023,7 @@
    },
    "claims": null,
    "rank": 128,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5095,7 +5070,7 @@
    },
    "claims": null,
    "rank": 127,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5145,7 +5120,7 @@
    },
    "claims": null,
    "rank": 126,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5190,7 +5165,7 @@
    },
    "claims": null,
    "rank": 125,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5246,7 +5221,7 @@
    },
    "claims": null,
    "rank": 124,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5296,7 +5271,7 @@
    },
    "claims": null,
    "rank": 123,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5343,7 +5318,7 @@
    },
    "claims": null,
    "rank": 122,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5390,7 +5365,7 @@
    },
    "claims": null,
    "rank": 121,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5436,7 +5411,7 @@
    },
    "claims": null,
    "rank": 120,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5481,7 +5456,7 @@
    },
    "claims": null,
    "rank": 119,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5526,7 +5501,7 @@
    },
    "claims": null,
    "rank": 118,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5569,7 +5544,7 @@
    },
    "claims": null,
    "rank": 117,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5617,7 +5592,7 @@
    },
    "claims": null,
    "rank": 116,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5664,7 +5639,7 @@
    },
    "claims": null,
    "rank": 115,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5713,7 +5688,7 @@
    },
    "claims": null,
    "rank": 114,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5764,7 +5739,7 @@
    },
    "claims": null,
    "rank": 113,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5814,7 +5789,7 @@
    },
    "claims": null,
    "rank": 112,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5859,7 +5834,7 @@
    },
    "claims": null,
    "rank": 111,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -5905,7 +5880,7 @@
    },
    "claims": null,
    "rank": 110,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -5953,7 +5928,7 @@
    },
    "claims": null,
    "rank": 109,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6008,7 +5983,7 @@
    },
    "claims": null,
    "rank": 108,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6066,7 +6041,7 @@
    },
    "claims": null,
    "rank": 107,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6111,7 +6086,7 @@
    },
    "claims": null,
    "rank": 106,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6157,7 +6132,7 @@
    },
    "claims": null,
    "rank": 105,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6208,7 +6183,7 @@
    },
    "claims": null,
    "rank": 104,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6253,7 +6228,7 @@
    },
    "claims": null,
    "rank": 103,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6305,7 +6280,7 @@
    },
    "claims": null,
    "rank": 102,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6352,7 +6327,7 @@
    },
    "claims": null,
    "rank": 101,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6398,7 +6373,7 @@
    },
    "claims": null,
    "rank": 100,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6444,7 +6419,7 @@
    },
    "claims": null,
    "rank": 99,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6491,7 +6466,7 @@
    },
    "claims": null,
    "rank": 98,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6537,7 +6512,7 @@
    },
    "claims": null,
    "rank": 97,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6590,7 +6565,7 @@
    },
    "claims": null,
    "rank": 96,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6641,7 +6616,7 @@
    },
    "claims": null,
    "rank": 95,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6688,7 +6663,7 @@
    },
    "claims": null,
    "rank": 94,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6732,7 +6707,7 @@
    },
    "claims": null,
    "rank": 93,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -6779,7 +6754,7 @@
    },
    "claims": null,
    "rank": 92,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6833,7 +6808,7 @@
    },
    "claims": null,
    "rank": 91,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6879,7 +6854,7 @@
    },
    "claims": null,
    "rank": 90,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6927,7 +6902,7 @@
    },
    "claims": null,
    "rank": 89,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -6979,7 +6954,7 @@
    },
    "claims": null,
    "rank": 88,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7028,7 +7003,7 @@
    },
    "claims": null,
    "rank": 87,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7073,7 +7048,7 @@
    },
    "claims": null,
    "rank": 86,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7116,7 +7091,7 @@
    },
    "claims": null,
    "rank": 85,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7164,7 +7139,7 @@
    },
    "claims": null,
    "rank": 84,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7221,7 +7196,7 @@
    },
    "claims": null,
    "rank": 83,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7278,7 +7253,7 @@
    },
    "claims": null,
    "rank": 39,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -7325,7 +7300,7 @@
    },
    "claims": null,
    "rank": 82,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7374,7 +7349,7 @@
    },
    "claims": null,
    "rank": 81,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7424,7 +7399,7 @@
    },
    "claims": null,
    "rank": 80,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7473,7 +7448,7 @@
    },
    "claims": null,
    "rank": 79,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7522,7 +7497,7 @@
    },
    "claims": null,
    "rank": 78,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7574,7 +7549,7 @@
    },
    "claims": null,
    "rank": 77,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7623,7 +7598,7 @@
    },
    "claims": null,
    "rank": 76,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7673,7 +7648,7 @@
    },
    "claims": null,
    "rank": 75,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7725,7 +7700,7 @@
    },
    "claims": null,
    "rank": 74,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7773,7 +7748,7 @@
    },
    "claims": null,
    "rank": 73,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7823,7 +7798,7 @@
    },
    "claims": null,
    "rank": 72,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -7872,7 +7847,7 @@
    },
    "claims": null,
    "rank": 71,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7921,7 +7896,7 @@
    },
    "claims": null,
    "rank": 70,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -7969,7 +7944,7 @@
    },
    "claims": null,
    "rank": 69,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8014,7 +7989,7 @@
    },
    "claims": null,
    "rank": 68,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8063,7 +8038,7 @@
    },
    "claims": null,
    "rank": 67,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8108,7 +8083,7 @@
    },
    "claims": null,
    "rank": 66,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8157,7 +8132,7 @@
    },
    "claims": null,
    "rank": 65,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8201,7 +8176,7 @@
    },
    "claims": null,
    "rank": 64,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8247,7 +8222,7 @@
    },
    "claims": null,
    "rank": 63,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8293,7 +8268,7 @@
    },
    "claims": null,
    "rank": 62,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8341,7 +8316,7 @@
    },
    "claims": null,
    "rank": 61,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8388,7 +8363,7 @@
    },
    "claims": null,
    "rank": 60,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8433,7 +8408,7 @@
    },
    "claims": null,
    "rank": 59,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8478,7 +8453,7 @@
    },
    "claims": null,
    "rank": 58,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8524,7 +8499,7 @@
    },
    "claims": null,
    "rank": 57,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8572,7 +8547,7 @@
    },
    "claims": null,
    "rank": 56,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8616,7 +8591,7 @@
    },
    "claims": null,
    "rank": 55,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8667,7 +8642,7 @@
    },
    "claims": null,
    "rank": 54,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8714,7 +8689,7 @@
    },
    "claims": null,
    "rank": 53,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8760,7 +8735,7 @@
    },
    "claims": null,
    "rank": 52,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8807,7 +8782,7 @@
    },
    "claims": null,
    "rank": 51,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8852,7 +8827,7 @@
    },
    "claims": null,
    "rank": 50,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -8898,7 +8873,7 @@
    },
    "claims": null,
    "rank": 49,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -8946,58 +8921,7 @@
    },
    "claims": null,
    "rank": 48,
-   "of": 2030,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "2611.39519",
-   "title": "Omni-modal Compression can be Surprisingly Simple",
-   "authors": [
-    "Zhiyuan Liang",
-    "Pengcheng Wang",
-    "Jianyu Zhang",
-    "Jiashu Yang",
-    "Wangbo Zhao",
-    "Yang You"
-   ],
-   "abstract": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also introduce non-negligible bottlenecks that can hinder or even erase acceleration. We revisit if these techniques are necessary through a series of controlled experiments, finding that handcrafted metrics offer no consistent advantage over simple selection guided by the model's intrinsic attention saliency. These observations motivate Simple Omni Compression (SOC), a training-free framework that allocates token budgets uniformly across time, retains salient and diverse tokens within each frame, and uses attention from question tokens to refine the visual context at the middle layer. We implement SOC with custom Triton kernels and integrate it with vLLM. Across audio-visual question answering, long-form generation, and multi-turn dialogue, SOC outperforms or matches six state-of-the-art compression methods across token retention ratios from 15% to 45%, with particularly strong performance under aggressive compression. SOC also translates reduced computation into practical acceleration, achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention, while more elaborate methods can run slower than the uncompressed model. Our code is available at https://github.com/jerryliang24/Simple-Omni-Compression.",
-   "url": "https://arxiv.org/abs/2611.39519",
-   "pdf_url": "https://arxiv.org/pdf/2611.39519",
-   "submitted": "2026-11-29",
-   "arxiv_categories": [
-    "cs.LG",
-    "cs.CV"
-   ],
-   "categories": [
-    "llms",
-    "computer-vision",
-    "multimodal"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
-   "rank": 47,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -9041,7 +8965,7 @@
    },
    "claims": null,
    "rank": 46,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -9086,7 +9010,7 @@
    },
    "claims": null,
    "rank": 45,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -9139,7 +9063,7 @@
    },
    "claims": null,
    "rank": 44,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -9187,7 +9111,7 @@
    },
    "claims": null,
    "rank": 43,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -9234,7 +9158,7 @@
    },
    "claims": null,
    "rank": 42,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released"
@@ -9282,7 +9206,7 @@
    },
    "claims": null,
    "rank": 41,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Code released",
@@ -9330,7 +9254,7 @@
    },
    "claims": null,
    "rank": 184,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF"
@@ -9382,7 +9306,7 @@
    },
    "claims": null,
    "rank": 186,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -9427,7 +9351,7 @@
    },
    "claims": null,
    "rank": 185,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -9478,7 +9402,7 @@
    },
    "claims": null,
    "rank": 219,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Cambridge"
@@ -9531,7 +9455,7 @@
    },
    "claims": null,
    "rank": 218,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9578,7 +9502,7 @@
    },
    "claims": null,
    "rank": 217,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9623,7 +9547,7 @@
    },
    "claims": null,
    "rank": 216,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9667,7 +9591,7 @@
    },
    "claims": null,
    "rank": 215,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9721,7 +9645,7 @@
    },
    "claims": null,
    "rank": 214,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9769,7 +9693,7 @@
    },
    "claims": null,
    "rank": 213,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9816,7 +9740,7 @@
    },
    "claims": null,
    "rank": 212,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9860,7 +9784,7 @@
    },
    "claims": null,
    "rank": 211,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "NUS"
@@ -9905,7 +9829,7 @@
    },
    "claims": null,
    "rank": 210,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9956,7 +9880,7 @@
    },
    "claims": null,
    "rank": 209,
-   "of": 2030,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Alibaba",
@@ -10003,7 +9927,56 @@
    },
    "claims": null,
    "rank": 208,
-   "of": 2030,
+   "of": 2021,
+   "judge": null,
+   "badges": [
+    "Hugging Face",
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "Hugging Face",
+   "org_avatar": null,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "2612.00597",
+   "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+   "authors": [
+    "Alexander Spangher",
+    "Daniel E. Ho",
+    "Sanmi Koyejo",
+    "Diyi Yang"
+   ],
+   "abstract": "LLM judges are often guided by prompts, constitutions and rubrics that verbalize normative criteria. Criteria can be coded in different dialects, formats and registers based on social group (Biber, 1988). Prior work tests LLM judges on paraphrased prompts and rubrics, but not on the different names communities use for the same criterion. We present the first large-scale analysis of evaluative lexicons across 11 creative domains (e.g., journalism, science, comedy, etc.): 53,413 criteria mined to saturation from online rubrics, professional guidance and community rules, drawn from texts spanning from ~350 BCE (in translation) to the present. We present three findings: (1) Register (i.e. formality of wording) differs by source: the rules communities write for themselves are worded less formally than criteria from institutional sources. (2) LLMs asked to name criteria speak at or above that institutional register, in every model tested; i.e. when one LLM writes a prompt for another, as in agentic pipelines, the criteria more often arrive in the formal register. (3) Naming choice (i.e. which of a construct's surface forms a rubric uses) changes what a judge measures: swapping only the name between register variants disrupts a judge's rankings while paraphrasing the entire surrounding prompt with the name held fixed does not. The register an agent chooses when it instructs another agent can therefore measurably change the agent's behavior. We release lexicon, source corpora, and silver labels as a dataset for studying coded evaluative knowledge across tasks.",
+   "url": "https://arxiv.org/abs/2612.00597",
+   "pdf_url": "https://arxiv.org/pdf/2612.00597",
+   "submitted": "2026-12-01",
+   "arxiv_categories": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "categories": [
+    "llms",
+    "reasoning-agents"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 5,
+   "score_parts": {
+    "lab": 5
+   },
+   "evidence": {
+    "code": false,
+    "upvotes": 0,
+    "lab": "Hugging Face"
+   },
+   "claims": null,
+   "rank": 207,
+   "of": 2021,
    "judge": null,
    "badges": [
     "Hugging Face",

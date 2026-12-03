@@ -1839,6 +1839,47 @@
   "date": "2026-12-02",
   "proposed": 3
  },
+ "2611.38050": {
+  "claims": [
+   {
+    "benchmark": "NL2Repo-Pro",
+    "metric": "Number of tasks",
+    "quote": "NL2Repo-Pro, a benchmark of 150 tasks built from real libraries",
+    "result": "150",
+    "task": "NL2Repo-Pro"
+   },
+   {
+    "benchmark": "NL2Repo-Pro",
+    "metric": "Median lines of code",
+    "quote": "a median of 74 thousand lines of code",
+    "result": "74 thousand",
+    "task": "NL2Repo-Pro"
+   },
+   {
+    "benchmark": "NL2Repo-Pro",
+    "metric": "Test pass rate",
+    "quote": "Claude Opus 5.5 is the strongest. It passes 87.2% of the tests",
+    "result": "87.2%",
+    "task": "Claude Opus 5.5"
+   },
+   {
+    "benchmark": "NL2Repo-Pro",
+    "metric": "Feature Acceptance Rate (FAR)",
+    "quote": "but has a FAR of 61.7%",
+    "result": "61.7%",
+    "task": "Claude Opus 5.5"
+   },
+   {
+    "benchmark": "NL2Repo-Pro",
+    "metric": "Libraries with all features accepted",
+    "quote": "only 7 of its 150 libraries have every feature accepted",
+    "result": "7",
+    "task": "Claude Opus 5.5"
+   }
+  ],
+  "date": "2026-12-03",
+  "proposed": 10
+ },
  "2611.38972": {
   "claims": [],
   "date": "2026-12-03",
@@ -1889,6 +1930,11 @@
   ],
   "date": "2026-12-03",
   "proposed": 3
+ },
+ "2611.41446": {
+  "claims": [],
+  "date": "2026-12-03",
+  "proposed": 0
  },
  "2611.41909": {
   "claims": [],
