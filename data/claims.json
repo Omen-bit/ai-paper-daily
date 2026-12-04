@@ -1727,6 +1727,33 @@
   "date": "2026-12-02",
   "proposed": 3
  },
+ "2611.36272": {
+  "claims": [
+   {
+    "benchmark": "LPIPS",
+    "metric": "reduction",
+    "quote": "reducing LPIPS by up to 11.3%, 29.6%, and 52.8% for images, videos, and rendered 3D surface normals, respectively.",
+    "result": "11.3%",
+    "task": "image generation"
+   },
+   {
+    "benchmark": "LPIPS",
+    "metric": "reduction",
+    "quote": "reducing LPIPS by up to 11.3%, 29.6%, and 52.8% for images, videos, and rendered 3D surface normals, respectively.",
+    "result": "29.6%",
+    "task": "video generation"
+   },
+   {
+    "benchmark": "LPIPS",
+    "metric": "reduction",
+    "quote": "reducing LPIPS by up to 11.3%, 29.6%, and 52.8% for images, videos, and rendered 3D surface normals, respectively.",
+    "result": "52.8%",
+    "task": "3D surface normal rendering"
+   }
+  ],
+  "date": "2026-12-04",
+  "proposed": 3
+ },
  "2611.36487": {
   "claims": [
    {
@@ -1880,6 +1907,19 @@
   "date": "2026-12-03",
   "proposed": 10
  },
+ "2611.38227": {
+  "claims": [
+   {
+    "benchmark": "HiRoom",
+    "metric": "F1",
+    "quote": "raising VGGT's HiRoom reconstruction F1 from 53.79 to 60.43",
+    "result": "60.43",
+    "task": "reconstruction"
+   }
+  ],
+  "date": "2026-12-04",
+  "proposed": 1
+ },
  "2611.38972": {
   "claims": [],
   "date": "2026-12-03",
@@ -1931,6 +1971,19 @@
   "date": "2026-12-03",
   "proposed": 3
  },
+ "2611.41412": {
+  "claims": [
+   {
+    "benchmark": "Sentinel-2 Major-TOM archive",
+    "metric": "mean performance",
+    "quote": "pretraining on only $1\\%$ of the data improves mean performance by $+2.4$ points in classification",
+    "result": "+2.4",
+    "task": "classification"
+   }
+  ],
+  "date": "2026-12-04",
+  "proposed": 2
+ },
  "2611.41446": {
   "claims": [],
   "date": "2026-12-03",
@@ -1940,5 +1993,88 @@
   "claims": [],
   "date": "2026-12-03",
   "proposed": 0
+ },
+ "2612.00173": {
+  "claims": [
+   {
+    "benchmark": "TerminalWorld Multimodal",
+    "metric": "success rate",
+    "quote": "the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall",
+    "result": "45.5%",
+    "task": "Overall success rate on TerminalWorld Multimodal hard subset"
+   },
+   {
+    "benchmark": "TerminalWorld Multimodal",
+    "metric": "success rate",
+    "quote": "open-weight models reach at most 12.0%",
+    "result": "12.0%",
+    "task": "Overall success rate on open-weight models"
+   },
+   {
+    "benchmark": "TerminalWorld Multimodal",
+    "metric": "success rate",
+    "quote": "most models already handle routine software and system tasks well (up to 70.0%)",
+    "result": "70.0%",
+    "task": "Success rate on routine software and system tasks"
+   },
+   {
+    "benchmark": "TerminalWorld Multimodal",
+    "metric": "success rate",
+    "quote": "even the best model solves fewer than half of the scientific tasks (47.8%)",
+    "result": "47.8%",
+    "task": "Success rate on scientific tasks"
+   },
+   {
+    "benchmark": "TerminalWorld Multimodal",
+    "metric": "success rate",
+    "quote": "its success rate drops further when tasks span multiple applications (31.8%)",
+    "result": "31.8%",
+    "task": "Success rate on tasks spanning multiple applications"
+   }
+  ],
+  "date": "2026-12-04",
+  "proposed": 6
+ },
+ "2612.00750": {
+  "claims": [],
+  "date": "2026-12-04",
+  "proposed": 0
+ },
+ "2612.01153": {
+  "claims": [],
+  "date": "2026-12-04",
+  "proposed": 0
+ },
+ "2612.01696": {
+  "claims": [],
+  "date": "2026-12-04",
+  "proposed": 1
+ },
+ "2612.02442": {
+  "claims": [
+   {
+    "benchmark": "first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings",
+    "metric": "points",
+    "quote": "outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average",
+    "result": "5.1",
+    "task": "performance comparison"
+   },
+   {
+    "benchmark": "first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings",
+    "metric": "cost",
+    "quote": "outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average",
+    "result": "49%",
+    "task": "cost comparison"
+   },
+   {
+    "benchmark": "first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings",
+    "metric": "time",
+    "quote": "runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer",
+    "result": "17-62%",
+    "task": "speed comparison"
+   }
+  ],
+  "date": "2026-12-04",
+  "proposed": 3
  }
 }

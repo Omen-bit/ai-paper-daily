@@ -41,6 +41,13 @@
   "source": "website https://air-institute.org/",
   "v": 6
  },
+ "AIRI - Artificial Intelligence Research Institute": {
+  "checked": "2026-12-04",
+  "file": "airi-artificial-intelligence-research-institute.png",
+  "qid": "Q124634977",
+  "source": "website https://airi.net",
+  "v": 6
+ },
  "AMAAI Lab": {
   "checked": "2026-11-05",
   "file": "amaai-lab.png",
@@ -458,6 +465,11 @@
   "file": "beijing-academy-of-artificial-intelligence.png",
   "qid": "Q107518033",
   "source": "website https://www.baai.ac.cn/",
+  "v": 6
+ },
+ "Beijing Foreign Studies University": {
+  "checked": "2026-12-04",
+  "qid": "Q1144682",
   "v": 6
  },
  "Beijing Information Science & Technology University": {},
@@ -1124,6 +1136,13 @@
   "source": "website https://ethz.ch",
   "v": 6
  },
+ "ETRI": {
+  "checked": "2026-12-04",
+  "file": "etri.png",
+  "qid": "Q623863",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "EURECAT Centre Tecnològic de Catalunya": {
   "checked": "2026-11-28",
   "qid": "Q66491039",
@@ -1250,6 +1269,13 @@
  "Florida International University": {
   "checked": "2026-11-12",
   "qid": "Q1065809",
+  "v": 6
+ },
+ "Florida State University": {
+  "checked": "2026-12-04",
+  "file": "florida-state-university.png",
+  "qid": "Q861548",
+  "source": "website https://www.fsu.edu/",
   "v": 6
  },
  "Fordham University": {
@@ -1545,6 +1571,13 @@
   "source": "website https://www.harvard.edu",
   "v": 6
  },
+ "Hasso Plattner Institute": {
+  "checked": "2026-12-04",
+  "file": "hasso-plattner-institute.png",
+  "qid": "Q884105",
+  "source": "website https://hpi.de/",
+  "v": 6
+ },
  "Hebrew University of Jerusalem": {
   "checked": "2026-11-07",
   "qid": "Q174158",
@@ -1755,6 +1788,13 @@
   "qid": "Q24035735",
   "source": "Hugging Face",
   "v": 4
+ },
+ "IST Austria Distributed Algorithms and Systems Lab": {
+  "checked": "2026-12-04",
+  "file": "ist-austria-distributed-algorithms-and-systems-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "ITMO University": {
   "checked": "2026-11-17",
@@ -2318,6 +2358,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "LLMs For All": {
+  "checked": "2026-12-04",
+  "file": "llms-for-all.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Lab of Efficient AI and Data": {
   "checked": "2026-11-19",
   "file": "lab-of-efficient-ai-and-data.png",
@@ -2686,6 +2733,13 @@
   "source": "website https://www.mininglamp.com",
   "v": 6
  },
+ "MirroS": {
+  "checked": "2026-12-04",
+  "file": "mirros.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Misraj Ai": {
   "checked": "2026-11-25",
   "file": "misraj-ai.png",
@@ -2931,6 +2985,13 @@
   "qid": "Q6964345",
   "v": 6
  },
+ "Nara Institute of Science and Technology": {
+  "checked": "2026-12-04",
+  "file": "nara-institute-of-science-and-technology.png",
+  "qid": "Q843253",
+  "source": "website https://www.naist.jp",
+  "v": 6
+ },
  "National Central University": {},
  "National Centre of Scientific Research \"Demokritos\"": {
   "checked": "2026-11-18",
@@ -2978,6 +3039,11 @@
   "qid": "Q6974841",
   "source": "Hugging Face",
   "v": 4
+ },
+ "National Research Council": {
+  "checked": "2026-12-04",
+  "qid": "",
+  "v": 6
  },
  "National Research Council Canada": {
   "checked": "2026-12-01",
@@ -3729,6 +3795,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "Shanghai Jiao Tong University SAI": {
+  "checked": "2026-12-04",
+  "file": "shanghai-jiao-tong-university-sai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Shanghai JiaoTong University": {
   "checked": "2026-11-07",
   "file": "shanghai-jiaotong-university.png",
@@ -3773,6 +3846,13 @@
   "file": "shenzhen-polytechnic-university.png",
   "qid": "Q7494381",
   "source": "website https://www.szpu.edu.cn",
+  "v": 6
+ },
+ "Shenzhen Research Institute of Big Data": {
+  "checked": "2026-12-04",
+  "file": "shenzhen-research-institute-of-big-data.png",
+  "qid": "Q107518999",
+  "source": "website http://www.sribd.cn/",
   "v": 6
  },
  "Shenzhen Technology University": {
@@ -4090,6 +4170,13 @@
   "source": "website https://www.tuwien.at",
   "v": 6
  },
+ "TUM - Professorship of Autonomous Vehicle Systems": {
+  "checked": "2026-12-04",
+  "file": "tum-professorship-of-autonomous-vehicle-systems.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "TUM.ai": {
   "checked": "2026-12-01",
   "file": "tum-ai.png",
@@ -4124,6 +4211,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Taylor Geospatial Institute": {
+  "checked": "2026-12-04",
+  "file": "taylor-geospatial-institute.png",
+  "qid": "",
+  "source": "website https://taylorgeospatial.org",
+  "v": 6
  },
  "Technical University of Denmark": {
   "checked": "2026-11-05",
@@ -4210,6 +4304,13 @@
   "qid": "Q860580",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Tencent Games Central Tech": {
+  "checked": "2026-12-04",
+  "file": "tencent-games-central-tech.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "Terminal World Labs": {
   "checked": "2026-12-03",
@@ -5581,6 +5682,13 @@
   "source": "website https://www.uu.se/en/",
   "v": 6
  },
+ "Utrecht University": {
+  "checked": "2026-12-04",
+  "file": "utrecht-university.png",
+  "qid": "Q221653",
+  "source": "website https://www.uu.nl",
+  "v": 6
+ },
  "Vanderbilt University": {
   "checked": "2026-11-07",
   "qid": "Q29052",
@@ -5638,6 +5746,13 @@
   "file": "vinmotion.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "VinUniversity": {
+  "checked": "2026-12-04",
+  "file": "vinuniversity.png",
+  "qid": "Q86012411",
+  "source": "website https://vinuni.edu.vn/",
   "v": 6
  },
  "Virginia Polytechnic Institute and State University": {
@@ -6107,6 +6222,13 @@
   "file": "zye-in-university.png",
   "qid": "Q8079161",
   "source": "website https://www.ozyegin.edu.tr/",
+  "v": 6
+ },
+ "昇腾": {
+  "checked": "2026-12-04",
+  "file": "lab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  }
 }
