@@ -269,6 +269,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "American University of Armenia": {
+  "checked": "2026-12-05",
+  "file": "american-university-of-armenia.png",
+  "qid": "Q467164",
+  "source": "website https://aua.am/",
+  "v": 6
+ },
  "American University of Sharjah": {
   "checked": "2026-11-12",
   "file": "american-university-of-sharjah.png",
@@ -525,6 +532,13 @@
   "file": "bineric-ai.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Black Forest Labs": {
+  "checked": "2026-12-05",
+  "file": "black-forest-labs.png",
+  "qid": "Q128801641",
+  "source": "Lobe Icons",
   "v": 6
  },
  "BlackRock": {
@@ -1129,6 +1143,13 @@
   "source": "website https://www.epfl.ch/",
   "v": 6
  },
+ "EPFL NeuroAI Lab": {
+  "checked": "2026-12-05",
+  "file": "epfl-neuroai-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "ETH Zurich": {
   "checked": "2026-11-07",
   "file": "eth-zurich.png",
@@ -1468,6 +1489,13 @@
   "source": "Lobe Icons",
   "v": 6
  },
+ "Graphcore": {
+  "checked": "2026-12-05",
+  "file": "graphcore.png",
+  "qid": "Q38251361",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Graz University of Technology": {
   "checked": "2026-11-12",
   "qid": "Q689775",
@@ -1735,6 +1763,13 @@
   "file": "hydro-qu-bec.png",
   "qid": "Q167840",
   "source": "website https://www.hydroquebec.com/",
+  "v": 6
+ },
+ "HyperCLOVA X": {
+  "checked": "2026-12-05",
+  "file": "hyperclova-x.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "IBM": {
@@ -2649,6 +2684,13 @@
   "source": "website https://www.meijo-u.ac.jp",
   "v": 6
  },
+ "MeissonFlow Research": {
+  "checked": "2026-12-05",
+  "file": "meissonflow-research.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Meituan": {
   "checked": "2026-11-06",
   "file": "meituan.png",
@@ -3357,6 +3399,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "Physical Automation Intelligence Lab": {
+  "checked": "2026-12-05",
+  "file": "physical-automation-intelligence-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Plaksha University": {
   "checked": "2026-11-26",
   "file": "plaksha-university.png",
@@ -3687,6 +3736,13 @@
  },
  "San Francisco State University": {},
  "Sandia National Laboratories California": {},
+ "Sapienza NLP, Sapienza University of Rome": {
+  "checked": "2026-12-05",
+  "file": "sapienza-nlp-sapienza-university-of-rome.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Sapienza University of Rome": {
   "checked": "2026-11-12",
   "qid": "Q209344",
@@ -3760,6 +3816,13 @@
   "file": "shaanxi-normal-university.png",
   "qid": "Q5932856",
   "source": "website https://www.snnu.edu.cn",
+  "v": 6
+ },
+ "Shadow Weave": {
+  "checked": "2026-12-05",
+  "file": "shadow-weave.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Shandong Normal University": {
@@ -4009,6 +4072,13 @@
  "Southwestern University of Finance and Economics": {
   "checked": "2026-11-14",
   "qid": "Q1107944",
+  "v": 6
+ },
+ "SparkShieldLab": {
+  "checked": "2026-12-05",
+  "file": "sparkshieldlab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "SpeedAI": {
@@ -5788,6 +5858,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Visual Analysis and Perception Lab, Aalborg University": {
+  "checked": "2026-12-05",
+  "file": "visual-analysis-and-perception-lab-aalborg-university.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Visual Cognitive Systems Laboratory": {
   "checked": "2026-12-01",
   "file": "visual-cognitive-systems-laboratory.png",
@@ -5909,6 +5986,13 @@
   "checked": "2026-11-14",
   "file": "xjtlu.png",
   "qid": "Q13562485",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "XPENG AI": {
+  "checked": "2026-12-05",
+  "file": "xpeng-ai.png",
+  "qid": "",
   "source": "Hugging Face",
   "v": 6
  },
@@ -6042,6 +6126,13 @@
   "file": "zhiman-ai.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Zyphra": {
+  "checked": "2026-12-05",
+  "file": "zyphra.png",
+  "qid": "Q18286826",
+  "source": "GitHub",
   "v": 6
  },
  "agentic learning ai lab": {

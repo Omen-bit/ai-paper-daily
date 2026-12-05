@@ -1707,6 +1707,33 @@
   "date": "2026-11-28",
   "proposed": 5
  },
+ "2611.35928": {
+  "claims": [
+   {
+    "benchmark": "ChatVE-Bench",
+    "metric": "accuracy",
+    "quote": "With the same editor, VideoBanana raises final-turn editing accuracy from 50.6 to 85.3 and content preservation from 60.3 to 76.2 over editing turn by turn.",
+    "result": "85.3",
+    "task": "final-turn editing accuracy"
+   },
+   {
+    "benchmark": "ChatVE-Bench",
+    "metric": "content preservation",
+    "quote": "With the same editor, VideoBanana raises final-turn editing accuracy from 50.6 to 85.3 and content preservation from 60.3 to 76.2 over editing turn by turn.",
+    "result": "76.2",
+    "task": "content preservation"
+   },
+   {
+    "benchmark": "ChatVE-Bench",
+    "metric": "sessions",
+    "quote": "Its 144 sessions of 5 to 8 turns add follow-up edits, revise earlier edits, undo any earlier step, and redo undone edits.",
+    "result": "144",
+    "task": "dataset size"
+   }
+  ],
+  "date": "2026-12-05",
+  "proposed": 3
+ },
  "2611.36048": {
   "claims": [
    {
@@ -1778,6 +1805,11 @@
   "claims": [],
   "date": "2026-12-02",
   "proposed": 1
+ },
+ "2611.36547": {
+  "claims": [],
+  "date": "2026-12-05",
+  "proposed": 0
  },
  "2611.36935": {
   "claims": [],
@@ -2045,6 +2077,19 @@
   "date": "2026-12-04",
   "proposed": 0
  },
+ "2612.01618": {
+  "claims": [
+   {
+    "benchmark": "generation/editing benchmarks",
+    "metric": "top-tier performance",
+    "quote": "With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks",
+    "result": "11",
+    "task": "generation/editing"
+   }
+  ],
+  "date": "2026-12-05",
+  "proposed": 1
+ },
  "2612.01696": {
   "claims": [],
   "date": "2026-12-04",
@@ -2076,5 +2121,43 @@
   ],
   "date": "2026-12-04",
   "proposed": 3
+ },
+ "2612.03790": {
+  "claims": [],
+  "date": "2026-12-05",
+  "proposed": 3
+ },
+ "2612.04123": {
+  "claims": [
+   {
+    "benchmark": "PAWS-Wiki and SNLI",
+    "metric": "model size relative to sentence encoders",
+    "quote": "matches or outperforms sentence encoders up to 15x its size on PAWS-Wiki and SNLI",
+    "result": "15x",
+    "task": "sentence encoding"
+   }
+  ],
+  "date": "2026-12-05",
+  "proposed": 1
+ },
+ "2612.04362": {
+  "claims": [
+   {
+    "benchmark": "EmbodiVerse",
+    "metric": "count",
+    "quote": "It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.",
+    "result": "1,000",
+    "task": "tasks"
+   },
+   {
+    "benchmark": "EmbodiVerse",
+    "metric": "count",
+    "quote": "It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.",
+    "result": "143",
+    "task": "embodiments"
+   }
+  ],
+  "date": "2026-12-05",
+  "proposed": 2
  }
 }
