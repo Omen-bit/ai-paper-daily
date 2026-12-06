@@ -1,0 +1,47 @@
+{
+ "days": 7,
+ "first": "2026-10-31",
+ "generated_at": "2026-12-06T03:05:39.667741+00:00",
+ "last": "2026-11-06",
+ "min_age": 30,
+ "rankers": {
+  "hf-upvotes": {
+   "days": 7,
+   "hit": 0.429,
+   "p10": 0.243,
+   "spearman": 0.058
+  },
+  "live": {
+   "days": 7,
+   "hit": 0.286,
+   "p10": 0.243,
+   "spearman": 0.09
+  },
+  "random": {
+   "days": 7,
+   "hit": 0.057,
+   "p10": 0.057,
+   "spearman": 0.0
+  },
+  "v1": {
+   "days": 7,
+   "hit": 0.286,
+   "p10": 0.243,
+   "spearman": 0.09
+  },
+  "v2": {
+   "days": 7,
+   "hit": 0.714,
+   "p10": 0.314,
+   "spearman": 0.29
+  },
+  "v3 on saved fields": {
+   "days": 7,
+   "hit": 1.0,
+   "p10": 0.457,
+   "spearman": 0.369
+  }
+ },
+ "target": "mean percentile of Semantic Scholar citations and GitHub stars, measured now",
+ "top_k": 10
+}
