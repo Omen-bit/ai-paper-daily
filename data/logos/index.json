@@ -479,7 +479,11 @@
   "qid": "Q1144682",
   "v": 6
  },
- "Beijing Information Science & Technology University": {},
+ "Beijing Information Science & Technology University": {
+  "checked": "2026-12-06",
+  "qid": "Q957715",
+  "v": 6
+ },
  "Beijing Institute of Technology": {
   "checked": "2026-11-14",
   "qid": "Q23101",
@@ -908,6 +912,11 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Collaborative Group": {
+  "checked": "2026-12-06",
+  "qid": "",
+  "v": 6
  },
  "Columbia University": {},
  "Columbia University Irving Medical Center": {
@@ -2502,6 +2511,13 @@
   "source": "website https://www.lse.ac.uk/",
   "v": 6
  },
+ "LoongForge": {
+  "checked": "2026-12-06",
+  "file": "loongforge.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Los Alamos National Laboratory": {
   "checked": "2026-12-02",
   "file": "los-alamos-national-laboratory.png",
@@ -3328,6 +3344,13 @@
   "qid": "Q10873019",
   "v": 6
  },
+ "PLAN Lab @University of Illinois Urbana-Champaign": {
+  "checked": "2026-12-06",
+  "file": "plan-lab-university-of-illinois-urbana-champaign.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "POSTECH Computer Vision Lab": {
   "checked": "2026-11-27",
   "file": "postech-computer-vision-lab.png",
@@ -4150,6 +4173,13 @@
   "source": "website https://www.suny.edu/",
   "v": 6
  },
+ "Statistics Austria": {
+  "checked": "2026-12-06",
+  "file": "statistics-austria.png",
+  "qid": "Q358870",
+  "source": "website http://www.statistik.at/web_en/statistics/index.html",
+  "v": 6
+ },
  "Stellenbosch University": {},
  "StepFun": {
   "checked": "2026-11-07",
@@ -4415,6 +4445,11 @@
   "file": "texas-state-university.png",
   "qid": "Q1495387",
   "source": "website https://www.txst.edu",
+  "v": 6
+ },
+ "Thales": {
+  "checked": "2026-12-06",
+  "qid": "",
   "v": 6
  },
  "The Alan Turing Institute": {},
@@ -5004,6 +5039,7 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "University of California, Santa Cruz": {},
  "University of Cape Town": {
   "checked": "2026-11-07",
   "file": "university-of-cape-town.png",
@@ -5158,6 +5194,11 @@
   "file": "university-of-haifa.png",
   "qid": "Q591115",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "University of Helsinki": {
+  "checked": "2026-12-06",
+  "qid": "Q28695",
   "v": 6
  },
  "University of Houston": {

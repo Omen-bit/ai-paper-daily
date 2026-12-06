@@ -1990,6 +1990,32 @@
   "date": "2026-12-03",
   "proposed": 2
  },
+ "2611.40816": {
+  "claims": [
+   {
+    "benchmark": "ZoomBench and V*Bench",
+    "metric": "scores above",
+    "quote": "On ZoomBench and V*Bench, the 4B GSPO model scores above GPT-5.5 and Gemini-3.1-pro in their direct-answer settings.",
+    "result": "4B GSPO model scores above GPT-5.5 and Gemini-3.1-pro",
+    "task": "visual reasoning"
+   }
+  ],
+  "date": "2026-12-06",
+  "proposed": 1
+ },
+ "2611.40817": {
+  "claims": [
+   {
+    "benchmark": "image-to-code and video-to-code benchmarks",
+    "metric": "headline metrics",
+    "quote": "Across six image-to-code and video-to-code benchmarks, CodingDINO rivals frontier LLMs such as Opus 5.5 and GPT-6 Astra, ranking first on 10 of 12 headline metrics and in the top three on 10.",
+    "result": "10 of 12",
+    "task": "image-to-code and video-to-code benchmarks"
+   }
+  ],
+  "date": "2026-12-06",
+  "proposed": 1
+ },
  "2611.40949": {
   "claims": [
    {
@@ -2002,6 +2028,19 @@
   ],
   "date": "2026-12-03",
   "proposed": 3
+ },
+ "2611.41408": {
+  "claims": [
+   {
+    "benchmark": "EgoLifeQA",
+    "metric": "points difference",
+    "quote": "beats standalone GPT-5 and Gemini 2.5 Pro on average, and by nearly 20 points on week-long EgoLifeQA.",
+    "result": "20",
+    "task": "performance comparison"
+   }
+  ],
+  "date": "2026-12-06",
+  "proposed": 1
  },
  "2611.41412": {
   "claims": [
@@ -2095,6 +2134,33 @@
   "date": "2026-12-04",
   "proposed": 1
  },
+ "2612.02332": {
+  "claims": [
+   {
+    "benchmark": "Cyberpunk 2077",
+    "metric": "hours",
+    "quote": "finishing Cyberpunk 2077 in 23.7 hours",
+    "result": "23.7",
+    "task": "complete main storyline"
+   },
+   {
+    "benchmark": "Marvel's Spider-Man 2",
+    "metric": "hours",
+    "quote": "Marvel's Spider-Man 2 in about 23 hours",
+    "result": "23",
+    "task": "complete main storyline"
+   },
+   {
+    "benchmark": "Genshin Impact",
+    "metric": "hours",
+    "quote": "Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours",
+    "result": "14.3",
+    "task": "complete Mondstadt storyline"
+   }
+  ],
+  "date": "2026-12-06",
+  "proposed": 3
+ },
  "2612.02442": {
   "claims": [
    {
@@ -2159,5 +2225,25 @@
   ],
   "date": "2026-12-05",
   "proposed": 2
+ },
+ "2612.04874": {
+  "claims": [],
+  "date": "2026-12-06",
+  "proposed": 0
+ },
+ "2612.05233": {
+  "claims": [],
+  "date": "2026-12-06",
+  "proposed": 0
+ },
+ "2612.06090": {
+  "claims": [],
+  "date": "2026-12-06",
+  "proposed": 0
+ },
+ "2612.06207": {
+  "claims": [],
+  "date": "2026-12-06",
+  "proposed": 0
  }
 }
