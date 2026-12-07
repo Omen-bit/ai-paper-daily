@@ -430,7 +430,7 @@
   "v": 6
  },
  "Bangladesh University of Engineering and Technology": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q506330",
   "v": 6
  },
@@ -463,8 +463,10 @@
   "v": 6
  },
  "Beihang University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
+  "file": "beihang-university.png",
   "qid": "Q2299797",
+  "source": "Hugging Face",
   "v": 6
  },
  "Beijing Academy of Artificial Intelligence": {
@@ -998,6 +1000,13 @@
   "qid": "",
   "v": 6
  },
+ "Cyprus Institute": {
+  "checked": "2026-12-07",
+  "file": "cyprus-institute.png",
+  "qid": "Q7728557",
+  "source": "website https://www.cyi.ac.cy/",
+  "v": 6
+ },
  "Czech Technical University in Prague": {
   "checked": "2026-11-19",
   "file": "czech-technical-university-in-prague.png",
@@ -1179,7 +1188,7 @@
   "v": 6
  },
  "East China Normal University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q2034790",
   "v": 6
  },
@@ -1249,7 +1258,7 @@
   "v": 6
  },
  "Ericsson": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "",
   "v": 6
  },
@@ -1711,8 +1720,10 @@
   "v": 5
  },
  "Huazhong University of Science and Technology": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
+  "file": "huazhong-university-of-science-and-technology.png",
   "qid": "Q1711196",
+  "source": "Hugging Face",
   "v": 6
  },
  "Hub": {
@@ -2948,8 +2959,10 @@
   "v": 6
  },
  "NTU Singapore": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
+  "file": "ntu-singapore.png",
   "qid": "Q721064",
+  "source": "Hugging Face",
   "v": 6
  },
  "NUS": {
@@ -3027,7 +3040,7 @@
   "v": 6
  },
  "Nanjing University of Science and Technology": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q3953805",
   "v": 6
  },
@@ -3525,7 +3538,7 @@
   "v": 6
  },
  "Qualcomm": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q544847",
   "v": 6
  },
@@ -3863,8 +3876,10 @@
   "v": 6
  },
  "Shanghai AI Lab": {
-  "checked": "2026-11-07",
-  "qid": "",
+  "checked": "2026-12-07",
+  "file": "shanghai-ai-lab.png",
+  "qid": "Q142337124",
+  "source": "Hugging Face",
   "v": 6
  },
  "Shanghai Innovation Institute": {
@@ -3947,7 +3962,7 @@
   "v": 6
  },
  "Shenzhen University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q1945756",
   "v": 6
  },
@@ -4224,7 +4239,7 @@
   "v": 3
  },
  "Sun Yat-sen University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q178972",
   "v": 6
  },
@@ -4382,8 +4397,10 @@
   "v": 6
  },
  "Tel Aviv University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
+  "file": "tel-aviv-university.png",
   "qid": "Q319239",
+  "source": "Hugging Face",
   "v": 6
  },
  "Telecom Paris": {
@@ -4599,7 +4616,7 @@
   "v": 6
  },
  "Tongji University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q16947",
   "v": 6
  },
@@ -5131,7 +5148,7 @@
   "v": 6
  },
  "University of Electronic Science and Technology of China": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q5971900",
   "v": 6
  },
@@ -5558,8 +5575,10 @@
   "v": 6
  },
  "University of Technology Sydney": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
+  "file": "university-of-technology-sydney.png",
   "qid": "Q1145731",
+  "source": "Hugging Face",
   "v": 6
  },
  "University of Tehran": {
@@ -5801,7 +5820,7 @@
   "v": 6
  },
  "Vanderbilt University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q29052",
   "v": 6
  },
@@ -6038,7 +6057,7 @@
   "v": 6
  },
  "Xi'an Jiaotong University": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-07",
   "qid": "Q981237",
   "v": 6
  },
