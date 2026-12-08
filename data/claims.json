@@ -1,4 +1,9 @@
 {
+ "2603.26738": {
+  "claims": [],
+  "date": "2026-12-08",
+  "proposed": 0
+ },
  "2608.22237": {
   "claims": [
    {
@@ -1952,6 +1957,11 @@
   "date": "2026-12-04",
   "proposed": 1
  },
+ "2611.38866": {
+  "claims": [],
+  "date": "2026-12-08",
+  "proposed": 0
+ },
  "2611.38972": {
   "claims": [],
   "date": "2026-12-03",
@@ -2231,6 +2241,19 @@
   "date": "2026-12-06",
   "proposed": 0
  },
+ "2612.05163": {
+  "claims": [
+   {
+    "benchmark": "visual benchmarks",
+    "metric": "results",
+    "quote": "Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness.",
+    "result": "12",
+    "task": "visual benchmarks"
+   }
+  ],
+  "date": "2026-12-08",
+  "proposed": 1
+ },
  "2612.05233": {
   "claims": [],
   "date": "2026-12-06",
@@ -2241,14 +2264,73 @@
   "date": "2026-12-07",
   "proposed": 0
  },
+ "2612.05986": {
+  "claims": [
+   {
+    "benchmark": "Halo",
+    "metric": "resolution and frame rate",
+    "quote": "FantasyDecoder stream Halo at 720p and 24 FPS with synchronized audio",
+    "result": "720p and 24 FPS",
+    "task": "video generation"
+   }
+  ],
+  "date": "2026-12-08",
+  "proposed": 1
+ },
  "2612.06090": {
   "claims": [],
   "date": "2026-12-06",
   "proposed": 0
  },
+ "2612.06137": {
+  "claims": [
+   {
+    "benchmark": "STAC",
+    "metric": "F1",
+    "quote": "PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks",
+    "result": "91.02%",
+    "task": "multi-step STAC attacks"
+   },
+   {
+    "benchmark": "STAC",
+    "metric": "F1 points",
+    "quote": "outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks",
+    "result": "10.60",
+    "task": "multi-step STAC attacks"
+   },
+   {
+    "benchmark": "every benchmark",
+    "metric": "FPR",
+    "quote": "generative state compression cuts false-positive rates (FPR) on every benchmark by up to 22.95 percentage points over fixed truncation",
+    "result": "22.95 percentage points",
+    "task": "false-positive rates"
+   },
+   {
+    "benchmark": "PrivacyLens",
+    "metric": "F1",
+    "quote": "appending three questions to the frozen TS-Bench Guard yields 75.13% F1 at 10.73% FPR",
+    "result": "75.13%",
+    "task": "PrivacyLens"
+   },
+   {
+    "benchmark": "PrivacyLens",
+    "metric": "FPR",
+    "quote": "appending three questions to the frozen TS-Bench Guard yields 75.13% F1 at 10.73% FPR",
+    "result": "10.73%",
+    "task": "PrivacyLens"
+   }
+  ],
+  "date": "2026-12-08",
+  "proposed": 10
+ },
  "2612.06207": {
   "claims": [],
   "date": "2026-12-06",
+  "proposed": 0
+ },
+ "2612.06310": {
+  "claims": [],
+  "date": "2026-12-08",
   "proposed": 0
  }
 }

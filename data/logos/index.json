@@ -481,6 +481,11 @@
   "qid": "Q1144682",
   "v": 6
  },
+ "Beijing Graphene Institute": {
+  "checked": "2026-12-08",
+  "qid": "",
+  "v": 6
+ },
  "Beijing Information Science & Technology University": {
   "checked": "2026-12-06",
   "qid": "Q957715",
@@ -595,6 +600,13 @@
  "Broad Institute": {
   "checked": "2026-11-13",
   "qid": "Q4971893",
+  "v": 6
+ },
+ "Brock University": {
+  "checked": "2026-12-08",
+  "file": "brock-university.png",
+  "qid": "Q923624",
+  "source": "website https://brocku.ca",
   "v": 6
  },
  "Brown University": {
@@ -713,6 +725,11 @@
  "Central University of Finance and Economics": {
   "checked": "2026-12-03",
   "qid": "Q5061957",
+  "v": 6
+ },
+ "Centre Hospitalier de l’Université de Montréal": {
+  "checked": "2026-12-08",
+  "qid": "Q1054216",
   "v": 6
  },
  "Centre Inria d'Université Côte d'Azur": {
@@ -859,6 +876,13 @@
   "qid": "Q834857",
   "v": 6
  },
+ "Chongqing University of Posts and Telecommunications": {
+  "checked": "2026-12-08",
+  "file": "chongqing-university-of-posts-and-telecommunications.png",
+  "qid": "Q5104676",
+  "source": "website https://www.cqupt.edu.cn",
+  "v": 6
+ },
  "Chongqing University of Technology": {
   "checked": "2026-12-02",
   "qid": "Q15913567",
@@ -960,6 +984,11 @@
   "file": "concordia-university.png",
   "qid": "Q5159001",
   "source": "website https://www.csp.edu/",
+  "v": 6
+ },
+ "Consejo Nacional de Investigaciones Científicas y Técnicas": {
+  "checked": "2026-12-08",
+  "qid": "Q6978293",
   "v": 6
  },
  "Copenhagen University Hospital": {
@@ -1111,6 +1140,13 @@
   "source": "website https://www.dlr.de/EN/Home/home_node.html",
   "v": 6
  },
+ "Dhirubhai Ambani University": {
+  "checked": "2026-12-08",
+  "file": "dhirubhai-ambani-university.png",
+  "qid": "Q5269618",
+  "source": "website https://www.daiict.ac.in",
+  "v": 6
+ },
  "Diffuspace": {
   "checked": "2026-11-24",
   "file": "diffuspace.png",
@@ -1173,6 +1209,13 @@
   "file": "eth-zurich.png",
   "qid": "Q11942",
   "source": "website https://ethz.ch",
+  "v": 6
+ },
+ "ETH Zurich - Computer Vision and Geometry Lab": {
+  "checked": "2026-12-08",
+  "file": "eth-zurich-computer-vision-and-geometry-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "ETRI": {
@@ -1280,6 +1323,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Featherless AI": {
+  "checked": "2026-12-08",
+  "file": "featherless-ai.png",
+  "qid": "",
+  "source": "Lobe Icons",
+  "v": 6
  },
  "Federal University of Technology Minna": {
   "checked": "2026-11-14",
@@ -1439,6 +1489,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Generative Intelligence Lab": {
+  "checked": "2026-12-08",
+  "file": "generative-intelligence-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Georg Simon Ohm University of Applied Sciences Nuremberg": {
   "checked": "2026-11-07",
   "file": "georg-simon-ohm-university-of-applied-sciences-nuremberg.png",
@@ -1477,6 +1534,13 @@
   "file": "ghent-university.png",
   "qid": "Q1137665",
   "source": "website https://www.ugent.be",
+  "v": 6
+ },
+ "GigaAI": {
+  "checked": "2026-12-08",
+  "file": "gigaai.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Goddard Space Flight Center": {
@@ -1527,6 +1591,13 @@
   "v": 6
  },
  "Griffith University": {},
+ "Guangdong Institute of Intelligence Science and Technology": {
+  "checked": "2026-12-08",
+  "file": "guangdong-institute-of-intelligence-science-and-technology.png",
+  "qid": "Q131921611",
+  "source": "website https://www.gdiist.cn",
+  "v": 6
+ },
  "Guangdong University of Technology": {
   "checked": "2026-11-07",
   "qid": "Q716822",
@@ -1588,7 +1659,13 @@
   "source": "website https://www.hdu.edu.cn",
   "v": 6
  },
- "Hanyang University": {},
+ "Hanyang University": {
+  "checked": "2026-12-08",
+  "file": "hanyang-university.png",
+  "qid": "Q40006",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Harbin Engineering University": {
   "checked": "2026-11-14",
   "file": "harbin-engineering-university.png",
@@ -1625,7 +1702,7 @@
   "v": 6
  },
  "Hebrew University of Jerusalem": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-08",
   "qid": "Q174158",
   "v": 6
  },
@@ -1655,6 +1732,13 @@
   "file": "helmholtz-munich.png",
   "qid": "Q878592",
   "source": "website http://www.helmholtz-muenchen.de",
+  "v": 6
+ },
+ "Helmholtz-Zentrum Dresden-Rossendorf": {
+  "checked": "2026-12-08",
+  "file": "helmholtz-zentrum-dresden-rossendorf.png",
+  "qid": "Q883545",
+  "source": "website https://www.hzdr.de/",
   "v": 6
  },
  "Heriot-Watt University": {
@@ -1733,6 +1817,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Hubei University": {},
  "Hugging Face": {
   "checked": "2026-11-07",
   "file": "hugging-face.png",
@@ -1816,6 +1901,11 @@
   "qid": "Q84026",
   "v": 6
  },
+ "IMEC": {
+  "checked": "2026-12-08",
+  "qid": "Q6051970",
+  "v": 6
+ },
  "INTOSYN AI Labs": {
   "checked": "2026-11-12",
   "file": "intosyn-ai-labs.png",
@@ -1870,6 +1960,11 @@
   "file": "insai-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Incheon National University": {
+  "checked": "2026-12-08",
+  "qid": "Q497488",
   "v": 6
  },
  "Indian Institute of Science Bangalore": {
@@ -2459,11 +2554,25 @@
   "qid": "Q519826",
   "v": 6
  },
+ "LegoX": {
+  "checked": "2026-12-08",
+  "file": "legox.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Leiden University": {
   "checked": "2026-11-19",
   "file": "leiden-university.png",
   "qid": "Q156598",
   "source": "website http://www.leiden.edu/",
+  "v": 6
+ },
+ "Leiden University Medical Center": {
+  "checked": "2026-12-08",
+  "file": "leiden-university-medical-center.png",
+  "qid": "Q2406409",
+  "source": "website https://www.lumc.nl",
   "v": 6
  },
  "Leipzig University of Applied Sciences": {
@@ -2536,6 +2645,18 @@
   "source": "website http://lanl.gov/",
   "v": 6
  },
+ "Louisiana State University": {
+  "checked": "2026-12-08",
+  "qid": "Q1521725",
+  "v": 6
+ },
+ "Ludwig-Maximilians-Universität München": {
+  "checked": "2026-12-08",
+  "file": "ludwig-maximilians-universit-t-m-nchen.png",
+  "qid": "Q55044",
+  "source": "website https://www.lmu.de",
+  "v": 6
+ },
  "Lufthansa": {
   "checked": "2026-11-19",
   "qid": "",
@@ -2602,6 +2723,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "MMLab@HKUST": {
+  "checked": "2026-12-08",
+  "file": "mmlab-hkust.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "MMLab@NTU": {
   "checked": "2026-11-05",
   "file": "mmlab-ntu.png",
@@ -2642,6 +2770,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Mahidol University": {},
  "Maincode": {
   "checked": "2026-11-21",
   "file": "maincode.png",
@@ -2675,7 +2804,14 @@
   "source": "Hugging Face",
   "v": 4
  },
- "Max Planck Institute for Human Development": {},
+ "Max Planck Institute for Human Development": {
+  "checked": "2026-12-08",
+  "file": "max-planck-institute-for-human-development.png",
+  "qid": "Q772059",
+  "source": "website https://www.mpib-berlin.mpg.de/en",
+  "v": 6
+ },
+ "Max Planck Institute for Software Systems": {},
  "Mayo Clinic": {},
  "McGill NLP Group": {
   "checked": "2026-11-17",
@@ -2795,6 +2931,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "MiniMax": {
+  "checked": "2026-12-08",
+  "file": "minimax.png",
+  "qid": "Q130263208",
+  "source": "Lobe Icons",
+  "v": 6
+ },
  "Mininglamp": {
   "checked": "2026-11-14",
   "file": "mininglamp.png",
@@ -2833,6 +2976,13 @@
   "file": "mistral-ai.png",
   "qid": "Q119718658",
   "source": "Lobe Icons",
+  "v": 6
+ },
+ "Miyang Technology (Shanghai) Co., Ltd.": {
+  "checked": "2026-12-08",
+  "file": "miyang-technology-shanghai-co-ltd.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "ModalityDance": {
@@ -3180,6 +3330,18 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Netherlands Forensic Institute": {
+  "checked": "2026-12-08",
+  "file": "netherlands-forensic-institute.png",
+  "qid": "Q2464882",
+  "source": "website https://www.forensicinstitute.nl/",
+  "v": 6
+ },
+ "New Jersey Institute of Technology": {
+  "checked": "2026-12-08",
+  "qid": "Q3272013",
+  "v": 6
+ },
  "New York University Abu Dhabi": {
   "checked": "2026-11-07",
   "file": "new-york-university-abu-dhabi.png",
@@ -3487,6 +3649,13 @@
   "qid": "Q1857293",
   "v": 6
  },
+ "Portuguese Air Force Academy": {
+  "checked": "2026-12-08",
+  "file": "portuguese-air-force-academy.png",
+  "qid": "Q7232604",
+  "source": "website http://www.academiafa.edu.pt",
+  "v": 6
+ },
  "Prince Mohammad bin Fahd University": {
   "checked": "2026-11-19",
   "qid": "Q7244166",
@@ -3554,6 +3723,7 @@
   "source": "website https://www.queensu.ca/",
   "v": 6
  },
+ "Queen's University Belfast": {},
  "Queensland University of Technology": {},
  "QwenBusinessUnit-Edu": {
   "checked": "2026-11-18",
@@ -3797,6 +3967,13 @@
   "qid": "Q112629176",
   "source": "Hugging Face",
   "v": 3
+ },
+ "SecondAct": {
+  "checked": "2026-12-08",
+  "file": "secondact.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "SeekMind Lab": {
   "checked": "2026-11-28",
@@ -4175,6 +4352,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Stanford Vision Lab": {
+  "checked": "2026-12-08",
+  "file": "stanford-vision-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "State Key Laboratory of Chemical Engineering": {},
  "State Key Laboratory of Tribology": {
   "checked": "2026-11-07",
@@ -4229,6 +4413,13 @@
   "file": "stony-brook-university.png",
   "qid": "Q969850",
   "source": "website https://www.stonybrook.edu",
+  "v": 6
+ },
+ "Stratosphere Research Laboratory, AIC, FEL, CTU": {
+  "checked": "2026-12-08",
+  "file": "stratosphere-research-laboratory-aic-fel-ctu.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Subconscious": {
@@ -4378,7 +4569,7 @@
   "v": 6
  },
  "Technische Universität Braunschweig": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-08",
   "qid": "Q734324",
   "v": 6
  },
@@ -4658,6 +4849,13 @@
   "file": "toyota-technological-institute-at-chicago.png",
   "qid": "Q7830888",
   "source": "website http://www.ttic.edu/",
+  "v": 6
+ },
+ "Toyota technological institute": {
+  "checked": "2026-12-08",
+  "file": "toyota-technological-institute.png",
+  "qid": "Q7830890",
+  "source": "Hugging Face",
   "v": 6
  },
  "Tribhuvan University": {
@@ -4955,6 +5153,11 @@
  "University of Auckland": {
   "checked": "2026-11-13",
   "qid": "Q492467",
+  "v": 6
+ },
+ "University of Basel": {
+  "checked": "2026-12-08",
+  "qid": "Q372608",
   "v": 6
  },
  "University of Bern": {
@@ -5287,6 +5490,13 @@
   "source": "website https://www.liverpool.ac.uk/",
   "v": 6
  },
+ "University of Liège": {
+  "checked": "2026-12-08",
+  "file": "university-of-li-ge.png",
+  "qid": "Q1334582",
+  "source": "website https://www.uliege.be",
+  "v": 6
+ },
  "University of Ljubljana": {
   "checked": "2026-11-19",
   "file": "university-of-ljubljana.png",
@@ -5304,6 +5514,13 @@
   "file": "university-of-l-beck.png",
   "qid": "Q317087",
   "source": "website https://www.uni-luebeck.de/",
+  "v": 6
+ },
+ "University of Macau": {
+  "checked": "2026-12-08",
+  "file": "university-of-macau.png",
+  "qid": "Q1563050",
+  "source": "website https://www.um.edu.mo",
   "v": 6
  },
  "University of Macedonia": {
@@ -5702,6 +5919,13 @@
   "source": "website https://www.uni-wuerzburg.de/",
   "v": 6
  },
+ "University of York": {
+  "checked": "2026-12-08",
+  "file": "university-of-york.png",
+  "qid": "Q967165",
+  "source": "website https://www.york.ac.uk",
+  "v": 6
+ },
  "University of Zurich": {
   "checked": "2026-11-07",
   "file": "university-of-zurich.png",
@@ -5819,6 +6043,12 @@
   "source": "website https://www.uu.nl",
   "v": 6
  },
+ "Valeo": {
+  "checked": "2026-12-08",
+  "qid": "",
+  "v": 6
+ },
+ "Van Yüzüncü Yıl Üniversitesi": {},
  "Vanderbilt University": {
   "checked": "2026-12-07",
   "qid": "Q29052",
@@ -5928,6 +6158,13 @@
  "Visual Cognitive Systems Laboratory": {
   "checked": "2026-12-01",
   "file": "visual-cognitive-systems-laboratory.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Visual Computing Group University Ulm": {
+  "checked": "2026-12-08",
+  "file": "visual-computing-group-university-ulm.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
