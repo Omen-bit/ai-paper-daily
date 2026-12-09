@@ -429,6 +429,13 @@
   "source": "Lobe Icons",
   "v": 6
  },
+ "Bangladesh Army University of Science and Technology": {
+  "checked": "2026-12-09",
+  "file": "bangladesh-army-university-of-science-and-technology.png",
+  "qid": "Q24949227",
+  "source": "website https://www.baust.edu.bd",
+  "v": 6
+ },
  "Bangladesh University of Engineering and Technology": {
   "checked": "2026-12-07",
   "qid": "Q506330",
@@ -537,6 +544,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Bielefeld University": {
+  "checked": "2026-12-09",
+  "file": "bielefeld-university.png",
+  "qid": "Q24382",
+  "source": "website https://www.uni-bielefeld.de",
+  "v": 6
  },
  "Bineric AI": {
   "checked": "2026-11-18",
@@ -1367,6 +1381,13 @@
   "source": "website https://www.fsu.edu/",
   "v": 6
  },
+ "FoAM": {
+  "checked": "2026-12-09",
+  "file": "foam.png",
+  "qid": "",
+  "source": "website https://fo.am",
+  "v": 6
+ },
  "Fordham University": {
   "checked": "2026-11-07",
   "file": "fordham-university.png",
@@ -1599,7 +1620,7 @@
   "v": 6
  },
  "Guangdong University of Technology": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-09",
   "qid": "Q716822",
   "v": 6
  },
@@ -2078,6 +2099,13 @@
   "source": "website https://ica.cnrs.fr",
   "v": 6
  },
+ "Institut National de Recherche en Informatique et en Automatique": {
+  "checked": "2026-12-09",
+  "file": "institut-national-de-recherche-en-informatique-et-en-automat.png",
+  "qid": "Q1146208",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Institut Polytechnique de Paris": {
   "checked": "2026-11-14",
   "file": "institut-polytechnique-de-paris.png",
@@ -2153,6 +2181,13 @@
   "file": "instituto-de-engenharia-de-sistemas-e-computadores-investiga.png",
   "qid": "Q16986195",
   "source": "website https://www.inesc-id.pt/",
+  "v": 6
+ },
+ "Intel": {
+  "checked": "2026-12-09",
+  "file": "intel.png",
+  "qid": "Q30260465",
+  "source": "website https://www.intel.com.tw/content/www/tw/zh/homepage.html",
   "v": 6
  },
  "InterDigital": {
@@ -2446,6 +2481,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Kobe Gakuin University": {
+  "checked": "2026-12-09",
+  "qid": "Q6424308",
+  "v": 6
+ },
  "Korea University": {
   "checked": "2026-11-14",
   "qid": "Q840647",
@@ -2483,6 +2523,13 @@
  "L3 Lab": {
   "checked": "2026-11-25",
   "file": "l3-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "LAMDA-Routing-Lab": {
+  "checked": "2026-12-09",
+  "file": "lamda-routing-lab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -2643,6 +2690,13 @@
   "file": "los-alamos-national-laboratory.png",
   "qid": "Q379848",
   "source": "website http://lanl.gov/",
+  "v": 6
+ },
+ "Loughborough University": {
+  "checked": "2026-12-09",
+  "file": "loughborough-university.png",
+  "qid": "Q1434547",
+  "source": "website https://www.lboro.ac.uk",
   "v": 6
  },
  "Louisiana State University": {
@@ -3858,6 +3912,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "Rutgers University": {
+  "checked": "2026-12-09",
+  "file": "rutgers-university.png",
+  "qid": "Q499451",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Rutgers, The State University of New Jersey": {
   "checked": "2026-11-19",
   "file": "rutgers-the-state-university-of-new-jersey.png",
@@ -4292,6 +4353,13 @@
  "SparkShieldLab": {
   "checked": "2026-12-05",
   "file": "sparkshieldlab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "SpeakLeash | Spichlerz": {
+  "checked": "2026-12-09",
+  "file": "speakleash-spichlerz.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -4934,6 +5002,13 @@
  "UCLA NLP": {
   "checked": "2026-11-25",
   "file": "ucla-nlp.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "UCPH DIKU Foundation Models for Brain MRI": {
+  "checked": "2026-12-09",
+  "file": "ucph-diku-foundation-models-for-brain-mri.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -6043,6 +6118,13 @@
   "source": "website https://www.uu.nl",
   "v": 6
  },
+ "VAST AI LAB": {
+  "checked": "2026-12-09",
+  "file": "vast-ai-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Valeo": {
   "checked": "2026-12-08",
   "qid": "",
@@ -6209,6 +6291,13 @@
   "file": "warsaw-university-of-life-sciences.png",
   "qid": "Q681",
   "source": "website https://www.sggw.edu.pl/",
+  "v": 6
+ },
+ "Warsaw University of Technology": {
+  "checked": "2026-12-09",
+  "file": "warsaw-university-of-technology.png",
+  "qid": "Q1718656",
+  "source": "website https://pw.edu.pl",
   "v": 6
  },
  "Waseda University": {

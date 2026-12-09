@@ -1455,6 +1455,26 @@
   "date": "2026-11-27",
   "proposed": 1
  },
+ "2611.33165": {
+  "claims": [
+   {
+    "benchmark": "AutoformBench",
+    "metric": "number of tasks",
+    "quote": "We introduce AutoformBench, a benchmark of 341 Lean 4 formalization tasks drawn from 24 advanced mathematical sources.",
+    "result": "341",
+    "task": "formalization tasks"
+   },
+   {
+    "benchmark": "AutoformBench",
+    "metric": "number of sources",
+    "quote": "We introduce AutoformBench, a benchmark of 341 Lean 4 formalization tasks drawn from 24 advanced mathematical sources.",
+    "result": "24",
+    "task": "advanced mathematical sources"
+   }
+  ],
+  "date": "2026-12-09",
+  "proposed": 2
+ },
  "2611.33457": {
   "claims": [
    {
@@ -2236,6 +2256,39 @@
   "date": "2026-12-05",
   "proposed": 2
  },
+ "2612.04464": {
+  "claims": [
+   {
+    "benchmark": "ORGWorld",
+    "metric": "solve rate",
+    "quote": "Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%.",
+    "result": "69.6%",
+    "task": "solve workdays"
+   },
+   {
+    "benchmark": "ORGWorld",
+    "metric": "solve rate",
+    "quote": "Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%.",
+    "result": "55.4%",
+    "task": "solve workdays"
+   }
+  ],
+  "date": "2026-12-09",
+  "proposed": 2
+ },
+ "2612.04855": {
+  "claims": [
+   {
+    "benchmark": "opposite-side similarity",
+    "metric": "opposite-side similarity",
+    "quote": "with four unposed views it raises opposite-side similarity from .804 to .858.",
+    "result": ".858",
+    "task": "four unposed views"
+   }
+  ],
+  "date": "2026-12-09",
+  "proposed": 8
+ },
  "2612.04874": {
   "claims": [],
   "date": "2026-12-06",
@@ -2332,5 +2385,38 @@
   "claims": [],
   "date": "2026-12-08",
   "proposed": 0
+ },
+ "2612.06330": {
+  "claims": [],
+  "date": "2026-12-09",
+  "proposed": 0
+ },
+ "2612.06392": {
+  "claims": [],
+  "date": "2026-12-09",
+  "proposed": 0
+ },
+ "2612.07153": {
+  "claims": [],
+  "date": "2026-12-09",
+  "proposed": 0
+ },
+ "2612.07585": {
+  "claims": [],
+  "date": "2026-12-09",
+  "proposed": 0
+ },
+ "2612.07983": {
+  "claims": [
+   {
+    "benchmark": "3D-FRONT",
+    "metric": "IoU",
+    "quote": "On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU",
+    "result": "97.31%",
+    "task": "source-view IoU"
+   }
+  ],
+  "date": "2026-12-09",
+  "proposed": 2
  }
 }
