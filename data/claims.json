@@ -2418,5 +2418,82 @@
   ],
   "date": "2026-12-09",
   "proposed": 2
+ },
+ "2612.08487": {
+  "claims": [
+   {
+    "benchmark": "Digital Persona",
+    "metric": "AUROC",
+    "quote": "0.993 on Digital Persona",
+    "result": "0.993",
+    "task": "few-shot biometric verification"
+   }
+  ],
+  "date": "2026-12-10",
+  "proposed": 2
+ },
+ "2612.09726": {
+  "claims": [],
+  "date": "2026-12-10",
+  "proposed": 0
+ },
+ "2612.10365": {
+  "claims": [],
+  "date": "2026-12-10",
+  "proposed": 0
+ },
+ "2612.11322": {
+  "claims": [],
+  "date": "2026-12-10",
+  "proposed": 0
+ },
+ "2612.11533": {
+  "claims": [
+   {
+    "benchmark": "LoopMax",
+    "metric": "speedup",
+    "quote": "LoopMax accelerates auto-regressive decoding by 9.9x on average",
+    "result": "9.9x",
+    "task": "auto-regressive decoding speed"
+   },
+   {
+    "benchmark": "DFlash",
+    "metric": "speedup",
+    "quote": "achieving 1.9x the speedup of DFlash",
+    "result": "1.9x",
+    "task": "auto-regressive decoding speed"
+   },
+   {
+    "benchmark": "LoopSpec",
+    "metric": "speedup",
+    "quote": "2.8x that of LoopSpec",
+    "result": "2.8x",
+    "task": "auto-regressive decoding speed"
+   },
+   {
+    "benchmark": "LoopMax",
+    "metric": "tokens",
+    "quote": "Its mean acceptance length exceeds 16 tokens",
+    "result": "16",
+    "task": "mean acceptance length"
+   }
+  ],
+  "date": "2026-12-10",
+  "proposed": 6
+ },
+ "2612.11698": {
+  "claims": [],
+  "date": "2026-12-10",
+  "proposed": 0
+ },
+ "2612.11712": {
+  "claims": [],
+  "date": "2026-12-10",
+  "proposed": 0
+ },
+ "2612.11717": {
+  "claims": [],
+  "date": "2026-12-10",
+  "proposed": 0
  }
 }

@@ -150,6 +150,13 @@
   "v": 5
  },
  "Advanced Micro Devices": {},
+ "Adventists.ai": {
+  "checked": "2026-12-10",
+  "file": "adventists-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "African Institute for Mathematical Sciences": {
   "checked": "2026-11-07",
   "file": "african-institute-for-mathematical-sciences.png",
@@ -169,6 +176,20 @@
   "file": "agency-for-science-technology-and-research.png",
   "qid": "Q1101188",
   "source": "website https://www.a-star.edu.sg",
+  "v": 6
+ },
+ "Agent Lab": {
+  "checked": "2026-12-10",
+  "file": "agent-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "AgiBot World": {
+  "checked": "2026-12-10",
+  "file": "agibot-world.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "AgroParisTech": {
@@ -281,6 +302,13 @@
   "file": "american-university-of-sharjah.png",
   "qid": "Q4115992",
   "source": "website https://www.aus.edu",
+  "v": 6
+ },
+ "AmphionLive": {
+  "checked": "2026-12-10",
+  "file": "amphionlive.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Amrita Vishwa Vidyapeetham": {
@@ -611,6 +639,13 @@
   "source": "website https://www.byu.edu",
   "v": 6
  },
+ "Brigham and Women's Hospital": {
+  "checked": "2026-12-10",
+  "file": "brigham-and-women-s-hospital.png",
+  "qid": "Q2900977",
+  "source": "website http://www.brighamandwomens.org/",
+  "v": 6
+ },
  "Broad Institute": {
   "checked": "2026-11-13",
   "qid": "Q4971893",
@@ -775,6 +810,13 @@
   "file": "centro-tecnol-gico-de-investigaci-n-desarrollo-e-innovaci-n-.png",
   "qid": "",
   "source": "website https://www.iti.es",
+  "v": 6
+ },
+ "Centrum Wiskunde & Informatica": {
+  "checked": "2026-12-10",
+  "file": "centrum-wiskunde-informatica.png",
+  "qid": "Q1054410",
+  "source": "website https://www.cwi.nl",
   "v": 6
  },
  "Cerebras": {
@@ -1182,6 +1224,11 @@
   "source": "website https://www.dolby.com/",
   "v": 6
  },
+ "Drexel University": {
+  "checked": "2026-12-10",
+  "qid": "Q603034",
+  "v": 6
+ },
  "Duke University": {
   "checked": "2026-11-07",
   "file": "duke-university.png",
@@ -1314,6 +1361,11 @@
   "source": "website https://www.emory.edu",
   "v": 6
  },
+ "Endress+Hauser": {
+  "checked": "2026-12-10",
+  "qid": "Q134645464",
+  "v": 6
+ },
  "Ericsson": {
   "checked": "2026-12-07",
   "qid": "",
@@ -1402,6 +1454,7 @@
   "source": "website https://www.fz-juelich.de/",
   "v": 6
  },
+ "Foshan University": {},
  "FrameX-AI": {
   "checked": "2026-11-05",
   "file": "framex-ai.png",
@@ -1480,6 +1533,11 @@
  "Futurewei Technologies": {
   "checked": "2026-11-12",
   "qid": "",
+  "v": 6
+ },
+ "Fırat University": {
+  "checked": "2026-12-10",
+  "qid": "Q1142874",
   "v": 6
  },
  "GVC Lab at Great Bay University": {
@@ -3511,6 +3569,13 @@
   "v": 6
  },
  "Oklahoma State University": {},
+ "OmAI Lab": {
+  "checked": "2026-12-10",
+  "file": "omai-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "OpenAI": {
   "checked": "2026-11-19",
   "file": "openai.png",
@@ -3560,6 +3625,13 @@
   "qid": "Q34433",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Oxford University": {
+  "checked": "2026-12-10",
+  "file": "oxford-university.png",
+  "qid": "Q34433",
+  "source": "Hugging Face",
+  "v": 6
  },
  "PKU-VaLuE-Lab": {
   "checked": "2026-11-25",
@@ -3729,6 +3801,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Proxima AI Company": {
+  "checked": "2026-12-10",
+  "file": "proxima-ai-company.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Pukyong National University": {
   "checked": "2026-11-12",
   "qid": "Q482730",
@@ -3763,6 +3842,13 @@
  "Qualcomm": {
   "checked": "2026-12-07",
   "qid": "Q544847",
+  "v": 6
+ },
+ "Qualcomm AI Research": {
+  "checked": "2026-12-10",
+  "file": "qualcomm-ai-research.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Queen Mary University of London": {
@@ -4335,6 +4421,13 @@
   "qid": "Q7568723",
   "v": 6
  },
+ "Southern university of science and technology": {
+  "checked": "2026-12-10",
+  "file": "southern-university-of-science-and-technology.png",
+  "qid": "Q7568723",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Southwest Jiaotong University": {
   "checked": "2026-11-19",
   "qid": "Q3551422",
@@ -4502,6 +4595,13 @@
   "qid": "Q178972",
   "v": 6
  },
+ "Sungkyunkwan University": {
+  "checked": "2026-12-10",
+  "file": "sungkyunkwan-university.png",
+  "qid": "Q41085",
+  "source": "website https://skku.edu",
+  "v": 6
+ },
  "Swedish University of Agricultural Sciences": {
   "checked": "2026-12-01",
   "file": "swedish-university-of-agricultural-sciences.png",
@@ -4627,6 +4727,13 @@
   "file": "technische-hochschule-ingolstadt.png",
   "qid": "Q1622111",
   "source": "website https://www.thi.de",
+  "v": 6
+ },
+ "Technische Hochschule Mannheim": {
+  "checked": "2026-12-10",
+  "file": "technische-hochschule-mannheim.png",
+  "qid": "Q321369",
+  "source": "website https://www.hs-mannheim.de",
   "v": 6
  },
  "Technische Universität Berlin": {
@@ -4799,6 +4906,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "The University of Osaka": {
+  "checked": "2026-12-10",
+  "file": "the-university-of-osaka.png",
+  "qid": "Q651233",
+  "source": "website https://www.osaka-u.ac.jp",
+  "v": 6
+ },
  "The University of Sydney": {
   "checked": "2026-11-07",
   "file": "the-university-of-sydney.png",
@@ -4969,6 +5083,13 @@
   "file": "tsinghua-nics-efc.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Tufts University": {
+  "checked": "2026-12-10",
+  "file": "tufts-university.png",
+  "qid": "Q49120",
+  "source": "website https://www.tufts.edu",
   "v": 6
  },
  "Tulane University": {
@@ -5163,6 +5284,7 @@
   "source": "website https://www.uab.cat",
   "v": 6
  },
+ "University College Dublin": {},
  "University College London": {
   "checked": "2026-11-05",
   "file": "university-college-london.png",
@@ -5913,6 +6035,11 @@
   "source": "website https://unitn.it",
   "v": 6
  },
+ "University of Tsukuba": {
+  "checked": "2026-12-10",
+  "qid": "Q743615",
+  "v": 6
+ },
  "University of Twente": {
   "checked": "2026-11-14",
   "file": "university-of-twente.png",
@@ -5937,6 +6064,13 @@
  "University of Verona": {
   "checked": "2026-11-14",
   "qid": "Q2531629",
+  "v": 6
+ },
+ "University of Vienna": {
+  "checked": "2026-12-10",
+  "file": "university-of-vienna.png",
+  "qid": "Q165980",
+  "source": "website https://www.univie.ac.at",
   "v": 6
  },
  "University of Virginia": {},
@@ -6111,6 +6245,13 @@
   "source": "website https://www.uu.se/en/",
   "v": 6
  },
+ "Utah State University": {
+  "checked": "2026-12-10",
+  "file": "utah-state-university.png",
+  "qid": "Q1052614",
+  "source": "website http://www.usu.edu/",
+  "v": 6
+ },
  "Utrecht University": {
   "checked": "2026-12-04",
   "file": "utrecht-university.png",
@@ -6121,6 +6262,13 @@
  "VAST AI LAB": {
   "checked": "2026-12-09",
   "file": "vast-ai-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "VAST-AI-Research": {
+  "checked": "2026-12-10",
+  "file": "vast-ai-research.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -6481,6 +6629,13 @@
   "file": "zhaw-zurich-university-of-applied-sciences.png",
   "qid": "Q2605554",
   "source": "website https://www.zhaw.ch",
+  "v": 6
+ },
+ "ZTE Coropration": {
+  "checked": "2026-12-10",
+  "file": "zte-coropration.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "ZYT AI Team": {
