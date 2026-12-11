@@ -2495,5 +2495,144 @@
   "claims": [],
   "date": "2026-12-10",
   "proposed": 0
+ },
+ "2612.12517": {
+  "claims": [
+   {
+    "benchmark": "Big Bench Audio",
+    "metric": "accuracy",
+    "quote": "the accuracy of the spoken answer from 83.1% to 97.6%",
+    "result": "83.1%",
+    "task": "spoken answer accuracy"
+   },
+   {
+    "benchmark": "Big Bench Audio",
+    "metric": "accuracy",
+    "quote": "the accuracy of the spoken answer from 83.1% to 97.6%",
+    "result": "97.6%",
+    "task": "spoken answer accuracy"
+   },
+   {
+    "benchmark": "Big Bench Audio",
+    "metric": "retractions",
+    "quote": "cuts retractions from 11.6% to 2.2%",
+    "result": "11.6%",
+    "task": "retractions"
+   },
+   {
+    "benchmark": "Big Bench Audio",
+    "metric": "retractions",
+    "quote": "cuts retractions from 11.6% to 2.2%",
+    "result": "2.2%",
+    "task": "retractions"
+   },
+   {
+    "benchmark": "Big Bench Audio",
+    "metric": "accuracy",
+    "quote": "raises Big Bench Audio from 52.7% to 97.6%",
+    "result": "52.7%",
+    "task": "Big Bench Audio overall"
+   }
+  ],
+  "date": "2026-12-11",
+  "proposed": 10
+ },
+ "2612.12549": {
+  "claims": [],
+  "date": "2026-12-11",
+  "proposed": 0
+ },
+ "2612.12838": {
+  "claims": [
+   {
+    "benchmark": "RSI-Exam 1.0",
+    "metric": "starter score",
+    "quote": "Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100.",
+    "result": "0",
+    "task": "RSI-Exam 1.0"
+   },
+   {
+    "benchmark": "RSI-Exam 1.0",
+    "metric": "reference solution score",
+    "quote": "Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100.",
+    "result": "60",
+    "task": "RSI-Exam 1.0"
+   },
+   {
+    "benchmark": "RSI-Exam 1.0",
+    "metric": "justified ceiling score",
+    "quote": "Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100.",
+    "result": "100",
+    "task": "RSI-Exam 1.0"
+   },
+   {
+    "benchmark": "RSI-Exam 1.0",
+    "metric": "mean score of GPT-6.2 Astra with Codex",
+    "quote": "the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100",
+    "result": "48.7 out of 100",
+    "task": "RSI-Exam 1.0"
+   }
+  ],
+  "date": "2026-12-11",
+  "proposed": 4
+ },
+ "2612.13684": {
+  "claims": [
+   {
+    "benchmark": "EmiliaDuplex",
+    "metric": "generated hours",
+    "quote": "EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue.",
+    "result": "55.8k",
+    "task": "dataset size"
+   }
+  ],
+  "date": "2026-12-11",
+  "proposed": 1
+ },
+ "2612.13699": {
+  "claims": [
+   {
+    "benchmark": "TWMI-Bench",
+    "metric": "count",
+    "quote": "It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies.",
+    "result": "1,349",
+    "task": "total tasks"
+   },
+   {
+    "benchmark": "TWMI-Bench",
+    "metric": "accuracy",
+    "quote": "the strongest model reaches only 62.86% accuracy",
+    "result": "62.86%",
+    "task": "final-answer accuracy"
+   },
+   {
+    "benchmark": "TWMI-Bench",
+    "metric": "accuracy",
+    "quote": "specialized TWI models remain below 29%",
+    "result": "below 29%",
+    "task": "final-answer accuracy"
+   },
+   {
+    "benchmark": "TWMI-Bench",
+    "metric": "percentage points",
+    "quote": "Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points",
+    "result": "11.16",
+    "task": "tool access improvement"
+   },
+   {
+    "benchmark": "TWMI-Bench",
+    "metric": "points",
+    "quote": "reducing Thyme by 4.92 points",
+    "result": "4.92",
+    "task": "tool access reduction"
+   }
+  ],
+  "date": "2026-12-11",
+  "proposed": 8
+ },
+ "2612.13700": {
+  "claims": [],
+  "date": "2026-12-11",
+  "proposed": 0
  }
 }

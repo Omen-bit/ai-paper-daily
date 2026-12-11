@@ -135,6 +135,13 @@
   "source": "website https://amu.edu.pl",
   "v": 6
  },
+ "Adaptive Tokenization and Memory": {
+  "checked": "2026-12-11",
+  "file": "adaptive-tokenization-and-memory.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Adelaide University": {
   "checked": "2026-11-19",
   "file": "adelaide-university.png",
@@ -314,6 +321,13 @@
  "Amrita Vishwa Vidyapeetham": {
   "checked": "2026-11-29",
   "qid": "Q4748684",
+  "v": 6
+ },
+ "Amsterdam Machine Learning Lab": {
+  "checked": "2026-12-11",
+  "file": "amsterdam-machine-learning-lab.png",
+  "qid": "Q110406878",
+  "source": "Hugging Face",
   "v": 6
  },
  "Anhui University": {
@@ -565,6 +579,11 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Benchmark Research": {
+  "checked": "2026-12-11",
+  "qid": "",
+  "v": 6
  },
  "Berkeley-NLP": {
   "checked": "2026-11-05",
@@ -957,6 +976,11 @@
  "Chungbuk National University": {
   "checked": "2026-11-12",
   "qid": "Q491714",
+  "v": 6
+ },
+ "Chuzhou University": {
+  "checked": "2026-12-11",
+  "qid": "Q19856020",
   "v": 6
  },
  "CincyNLP Lab @ University of Cincinnati": {
@@ -1454,7 +1478,13 @@
   "source": "website https://www.fz-juelich.de/",
   "v": 6
  },
- "Foshan University": {},
+ "Foshan University": {
+  "checked": "2026-12-11",
+  "file": "foshan-university.png",
+  "qid": "Q676139",
+  "source": "website https://www.fosu.edu.cn",
+  "v": 6
+ },
  "FrameX-AI": {
   "checked": "2026-11-05",
   "file": "framex-ai.png",
@@ -2027,6 +2057,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Illinois Institute of Technology": {
+  "checked": "2026-12-11",
+  "file": "illinois-institute-of-technology.png",
+  "qid": "Q659706",
+  "source": "website https://www.iit.edu",
+  "v": 6
+ },
  "Imperial College London": {
   "checked": "2026-11-06",
   "file": "imperial-college-london.png",
@@ -2380,6 +2417,13 @@
   "file": "jo-ef-stefan-institute.png",
   "qid": "Q5918873",
   "source": "website https://ijs.si/ijsw",
+  "v": 6
+ },
+ "Jungroo AI Labs": {
+  "checked": "2026-12-11",
+  "file": "jungroo-ai-labs.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "KAIST": {
@@ -3032,6 +3076,13 @@
  "Mila – Quebec Artificial Intelligence Institute": {
   "checked": "2026-12-02",
   "file": "mila-quebec-artificial-intelligence-institute.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Mind Lab": {
+  "checked": "2026-12-11",
+  "file": "mind-lab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -4352,6 +4403,13 @@
   "source": "Lobe Icons",
   "v": 5
  },
+ "Sofia University \"St. Kliment Ohridski\"": {
+  "checked": "2026-12-11",
+  "file": "sofia-university-st-kliment-ohridski.png",
+  "qid": "Q841581",
+  "source": "website https://www.uni-sofia.bg/",
+  "v": 6
+ },
  "Sogang University": {},
  "Sony": {
   "checked": "2026-11-12",
@@ -4397,6 +4455,13 @@
   "file": "south-asian-university.png",
   "qid": "Q7566050",
   "source": "website http://www.sau.int/",
+  "v": 6
+ },
+ "South China Normal University": {
+  "checked": "2026-12-11",
+  "file": "south-china-normal-university.png",
+  "qid": "Q3551815",
+  "source": "Hugging Face",
   "v": 6
  },
  "South China University of Technology": {
@@ -5362,6 +5427,13 @@
   "file": "university-of-bern.png",
   "qid": "Q659080",
   "source": "website https://www.unibe.ch",
+  "v": 6
+ },
+ "University of Birmingham": {
+  "checked": "2026-12-11",
+  "file": "university-of-birmingham.png",
+  "qid": "Q223429",
+  "source": "Hugging Face",
   "v": 6
  },
  "University of Bologna": {
