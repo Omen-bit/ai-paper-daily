@@ -2218,6 +2218,11 @@
   "date": "2026-12-04",
   "proposed": 3
  },
+ "2612.03679": {
+  "claims": [],
+  "date": "2026-12-12",
+  "proposed": 0
+ },
  "2612.03790": {
   "claims": [],
   "date": "2026-12-05",
@@ -2447,6 +2452,26 @@
   "date": "2026-12-10",
   "proposed": 0
  },
+ "2612.11463": {
+  "claims": [
+   {
+    "benchmark": "image understanding",
+    "metric": "average improvement",
+    "quote": "CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks",
+    "result": "+3.40",
+    "task": "image understanding"
+   },
+   {
+    "benchmark": "LLM prefill speedup",
+    "metric": "speedup factor",
+    "quote": "PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context",
+    "result": "2.23x",
+    "task": "LLM prefill speedup"
+   }
+  ],
+  "date": "2026-12-12",
+  "proposed": 3
+ },
  "2612.11533": {
   "claims": [
    {
@@ -2634,5 +2659,105 @@
   "claims": [],
   "date": "2026-12-11",
   "proposed": 0
+ },
+ "2612.14102": {
+  "claims": [],
+  "date": "2026-12-12",
+  "proposed": 2
+ },
+ "2612.14377": {
+  "claims": [
+   {
+    "benchmark": "BEHAVIOR-1K",
+    "metric": "Q-score",
+    "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+    "result": "0.5485",
+    "task": ""
+   },
+   {
+    "benchmark": "BEHAVIOR-1K",
+    "metric": "success rate",
+    "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+    "result": "42.00%",
+    "task": ""
+   },
+   {
+    "benchmark": "RoboHarness V2",
+    "metric": "Q-score",
+    "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+    "result": "0.4572",
+    "task": ""
+   },
+   {
+    "benchmark": "RoboHarness V2",
+    "metric": "success rate",
+    "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+    "result": "26.00%",
+    "task": ""
+   },
+   {
+    "benchmark": "RobotAgentBench",
+    "metric": "five-dimension average",
+    "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+    "result": "70.5",
+    "task": ""
+   }
+  ],
+  "date": "2026-12-12",
+  "proposed": 6
+ },
+ "2612.14607": {
+  "claims": [
+   {
+    "benchmark": "worlds",
+    "metric": "concurrent worlds",
+    "quote": "65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators)",
+    "result": "65,535",
+    "task": "concurrency"
+   },
+   {
+    "benchmark": "FPS",
+    "metric": "frames per second",
+    "quote": "65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators)",
+    "result": "1.01M",
+    "task": "performance"
+   },
+   {
+    "benchmark": "complex-scene simulators",
+    "metric": "speedup factor",
+    "quote": "65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators)",
+    "result": "208x-2,466x",
+    "task": "scaling"
+   },
+   {
+    "benchmark": "indoor venues",
+    "metric": "count",
+    "quote": "SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench.",
+    "result": "17,288",
+    "task": "dataset"
+   },
+   {
+    "benchmark": "automatic doors",
+    "metric": "count",
+    "quote": "SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench.",
+    "result": "50,202",
+    "task": "dataset"
+   }
+  ],
+  "date": "2026-12-12",
+  "proposed": 12
+ },
+ "2612.15097": {
+  "claims": [
+   {
+    "benchmark": "MMEB-v3",
+    "metric": "score",
+    "quote": "Our 35B-A3B model reaches 65.4 on MMEB-v3",
+    "result": "65.4",
+    "task": "performance"
+   }
+  ],
+  "date": "2026-12-12",
+  "proposed": 1
  }
 }

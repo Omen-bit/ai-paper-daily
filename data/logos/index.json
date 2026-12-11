@@ -546,7 +546,7 @@
   "v": 6
  },
  "Beijing Jiaotong University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q4587760",
   "v": 6
  },
@@ -556,7 +556,7 @@
   "v": 6
  },
  "Beijing Normal University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q1604022",
   "v": 6
  },
@@ -757,6 +757,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Campus-Institut Data Science": {
+  "checked": "2026-12-12",
+  "file": "campus-institut-data-science.png",
+  "qid": "Q138100821",
+  "source": "website https://www.uni-goettingen.de/en/690135.html",
+  "v": 6
+ },
  "Capital Normal University": {
   "checked": "2026-11-12",
   "qid": "Q3551814",
@@ -789,6 +796,11 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Central South University": {
+  "checked": "2026-12-12",
+  "qid": "Q5061828",
+  "v": 6
  },
  "Central University of Finance and Economics": {
   "checked": "2026-12-03",
@@ -964,12 +976,12 @@
   "v": 6
  },
  "Chulalongkorn University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q855730",
   "v": 6
  },
  "Chung-Ang University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q41790",
   "v": 6
  },
@@ -1285,6 +1297,13 @@
  "EPFL NeuroAI Lab": {
   "checked": "2026-12-05",
   "file": "epfl-neuroai-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "EPFL VITA Lab": {
+  "checked": "2026-12-12",
+  "file": "epfl-vita-lab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -1605,6 +1624,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "GenuX": {
+  "checked": "2026-12-12",
+  "file": "genux.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Georg Simon Ohm University of Applied Sciences Nuremberg": {
   "checked": "2026-11-07",
   "file": "georg-simon-ohm-university-of-applied-sciences-nuremberg.png",
@@ -1692,6 +1718,11 @@
   "qid": "Q689775",
   "v": 6
  },
+ "Great Wall Motors": {
+  "checked": "2026-12-12",
+  "qid": "Q1117001",
+  "v": 6
+ },
  "Grid Robotics": {
   "checked": "2026-11-24",
   "file": "grid-robotics.png",
@@ -1743,6 +1774,13 @@
  "HUAWEI Computing Systems Lab": {
   "checked": "2026-11-12",
   "file": "huawei-computing-systems-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Halley-Lab": {
+  "checked": "2026-12-12",
+  "file": "halley-lab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -2213,6 +2251,13 @@
   "qid": "Q1146208",
   "v": 6
  },
+ "Institute for Computational Linguistics “A. Zampolli”": {
+  "checked": "2026-12-12",
+  "file": "institute-for-computational-linguistics-a-zampolli.png",
+  "qid": "",
+  "source": "website http://www.ilc.cnr.it/",
+  "v": 6
+ },
  "Institute for Computer Science, Artificial intelligence and Technology": {
   "checked": "2026-11-10",
   "file": "institute-for-computer-science-artificial-intelligence-and-t.png",
@@ -2247,7 +2292,7 @@
   "v": 6
  },
  "Institute of Information Science, Academia Sinica": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q20872470",
   "v": 6
  },
@@ -2283,6 +2328,13 @@
   "file": "intel.png",
   "qid": "Q30260465",
   "source": "website https://www.intel.com.tw/content/www/tw/zh/homepage.html",
+  "v": 6
+ },
+ "Intellindust": {
+  "checked": "2026-12-12",
+  "file": "intellindust.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "InterDigital": {
@@ -2466,6 +2518,13 @@
   "file": "ku-leuven.png",
   "qid": "Q833670",
   "source": "website https://www.kuleuven.be",
+  "v": 6
+ },
+ "KVCache.ai": {
+  "checked": "2026-12-12",
+  "file": "kvcache-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Kandinsky Lab": {
@@ -2908,7 +2967,7 @@
   "v": 6
  },
  "Macau University of Science and Technology": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q847993",
   "v": 6
  },
@@ -2960,6 +3019,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "MatrAIx": {
+  "checked": "2026-12-12",
+  "file": "matraix.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Max Planck Institute for Human Development": {
   "checked": "2026-12-08",
   "file": "max-planck-institute-for-human-development.png",
@@ -2969,6 +3035,13 @@
  },
  "Max Planck Institute for Software Systems": {},
  "Mayo Clinic": {},
+ "McAuley-Lab": {
+  "checked": "2026-12-12",
+  "file": "mcauley-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "McGill NLP Group": {
   "checked": "2026-11-17",
   "file": "mcgill-nlp-group.png",
@@ -3470,8 +3543,10 @@
   "v": 6
  },
  "National Yang Ming Chiao Tung University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
+  "file": "national-yang-ming-chiao-tung-university.png",
   "qid": "Q43401",
+  "source": "Hugging Face",
   "v": 6
  },
  "National and Kapodistrian University of Athens": {
@@ -3498,6 +3573,13 @@
   "file": "netherlands-forensic-institute.png",
   "qid": "Q2464882",
   "source": "website https://www.forensicinstitute.nl/",
+  "v": 6
+ },
+ "Netherlands Organisation for Applied Scientific Research": {
+  "checked": "2026-12-12",
+  "file": "netherlands-organisation-for-applied-scientific-research.png",
+  "qid": "Q1867222",
+  "source": "website https://www.tno.nl",
   "v": 6
  },
  "New Jersey Institute of Technology": {
@@ -3627,6 +3709,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Omron Sinic X Corporation": {},
  "OpenAI": {
   "checked": "2026-11-19",
   "file": "openai.png",
@@ -3886,7 +3969,7 @@
   "v": 6
  },
  "Qilu University of Technology": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q11180290",
   "v": 6
  },
@@ -4070,6 +4153,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "SHI Labs": {
+  "checked": "2026-12-12",
+  "file": "shi-labs.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "SIB Swiss Institute of Bioinformatics": {
   "checked": "2026-11-12",
   "file": "sib-swiss-institute-of-bioinformatics.png",
@@ -4091,6 +4181,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "SJTU VisionXLab": {
+  "checked": "2026-12-12",
+  "file": "sjtu-visionxlab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "SJTU X-LANCE Lab": {
   "checked": "2026-11-25",
   "file": "sjtu-x-lance-lab.png",
@@ -4101,6 +4198,13 @@
  "SLAI-AITP": {
   "checked": "2026-11-19",
   "file": "slai-aitp.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "SLAM3R": {
+  "checked": "2026-12-12",
+  "file": "slam3r.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -4148,8 +4252,10 @@
   "v": 6
  },
  "Sapienza University of Rome": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
+  "file": "sapienza-university-of-rome.png",
   "qid": "Q209344",
+  "source": "Hugging Face",
   "v": 6
  },
  "Sardar Vallabhbhai National Institute of Technology Surat": {
@@ -4295,14 +4401,21 @@
   "qid": "Q1343386",
   "v": 6
  },
+ "Shanghai University of Electric Power": {
+  "checked": "2026-12-12",
+  "qid": "Q7488528",
+  "v": 6
+ },
  "Shanghai University of Finance and Economics": {
   "checked": "2026-11-27",
   "qid": "Q6129947",
   "v": 6
  },
  "ShanghaiTech University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
+  "file": "shanghaitech-university.png",
   "qid": "Q3817847",
+  "source": "Hugging Face",
   "v": 6
  },
  "Shanxi University": {
@@ -4412,8 +4525,10 @@
  },
  "Sogang University": {},
  "Sony": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
+  "file": "sony.png",
   "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Sony Computer Science Laboratories": {
@@ -4465,7 +4580,7 @@
   "v": 6
  },
  "South China University of Technology": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q835366",
   "v": 6
  },
@@ -4842,7 +4957,7 @@
   "v": 6
  },
  "Temple University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q1420239",
   "v": 6
  },
@@ -5118,7 +5233,7 @@
   "v": 6
  },
  "Tsinghua Shenzhen International Graduate School": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q15908712",
   "v": 6
  },
@@ -5225,6 +5340,13 @@
   "qid": "Q6039265",
   "v": 6
  },
+ "USC Physical Superintelligence (PSI) Lab": {
+  "checked": "2026-12-12",
+  "file": "usc-physical-superintelligence-psi-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "USTC": {
   "checked": "2026-11-07",
   "file": "ustc.png",
@@ -5268,6 +5390,13 @@
  "Universidad Carlos III de Madrid": {
   "checked": "2026-11-25",
   "qid": "Q1247135",
+  "v": 6
+ },
+ "Universidad Nacional Experimental del Yaracuy": {
+  "checked": "2026-12-12",
+  "file": "universidad-nacional-experimental-del-yaracuy.png",
+  "qid": "Q29052455",
+  "source": "website https://uney.com.ve",
   "v": 6
  },
  "Universidad Nacional del Litoral": {
@@ -5387,7 +5516,7 @@
  },
  "University of Alberta": {},
  "University of Alicante": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q2037040",
   "v": 6
  },
@@ -5798,7 +5927,7 @@
   "v": 6
  },
  "University of Manchester": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q230899",
   "v": 6
  },
@@ -5864,6 +5993,11 @@
  "University of Missouri–Kansas City": {
   "checked": "2026-11-14",
   "qid": "Q940690",
+  "v": 6
+ },
+ "University of Modena and Reggio Emilia": {
+  "checked": "2026-12-12",
+  "qid": "Q1243705",
   "v": 6
  },
  "University of Mons": {},
@@ -6002,8 +6136,10 @@
   "v": 6
  },
  "University of Seoul": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
+  "file": "university-of-seoul.png",
   "qid": "Q488334",
+  "source": "Hugging Face",
   "v": 6
  },
  "University of Sheffield": {
@@ -6608,7 +6744,7 @@
   "v": 6
  },
  "Xiamen University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-12",
   "qid": "Q1153539",
   "v": 6
  },
@@ -6891,6 +7027,13 @@
   "file": "zlab-princeton.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Åbo Akademi University": {
+  "checked": "2026-12-12",
+  "file": "bo-akademi-university.png",
+  "qid": "Q917874",
+  "source": "website https://www.abo.fi",
   "v": 6
  },
  "École Normale Supérieure - PSL": {
