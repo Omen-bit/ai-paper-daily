@@ -1,311 +1,272 @@
 {
  "schema_version": 2,
  "date": "2026-12-12",
- "generated_at": "2026-12-11T18:36:30.535372+00:00",
+ "generated_at": "2026-12-12T01:31:43.094370+00:00",
  "featured": [
-  "2612.14377",
-  "2612.11463"
+  "2612.14607",
+  "2612.15097"
  ],
- "scanned": 2039,
+ "scanned": 1848,
  "new_count": 637,
  "papers": [
   {
-   "id": "2612.14377",
-   "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+   "id": "2612.14607",
+   "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
    "authors": [
-    "Zetian Song",
-    "Yijin Wang",
-    "Qize Yu",
-    "Yue Chen",
-    "Minghua He",
-    "Wenxuan Song",
-    "Hongming Chen",
-    "Yan Qin",
-    "Lianrui Fan",
-    "Haocheng Tang",
-    "Lihui Niu",
-    "Shiyu Huang",
-    "Haoang Li",
-    "Ping Luo",
-    "Jiaqi Zhang",
-    "Siwei Ma",
-    "Wen Gao"
+    "Xukun Qin",
+    "Pingrui Zhang",
+    "Haotian Wang",
+    "Xianqiang Gao",
+    "Zhongrui You",
+    "Junli Liu",
+    "Delin Qu",
+    "Jiacheng Bao",
+    "Haoran Yang",
+    "Dong Wang",
+    "Zhigang Wang",
+    "Bin Zhao"
    ],
-   "abstract": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
-   "url": "https://arxiv.org/abs/2612.14377",
-   "pdf_url": "https://arxiv.org/pdf/2612.14377",
+   "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
+   "url": "https://arxiv.org/abs/2612.14607",
+   "pdf_url": "https://arxiv.org/pdf/2612.14607",
    "submitted": "2026-12-09",
    "arxiv_categories": [
-    "cs.RO",
-    "cs.CV"
+    "cs.LG",
+    "cs.AI"
    ],
    "categories": [
     "llms",
-    "multimodal"
+    "reasoning-agents"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 29,
+   "hf_upvotes": 13,
    "score": 62,
    "score_parts": {
     "code": 8,
-    "stars": 10.8,
-    "stars_gain": 8.1,
-    "artifacts": 2,
-    "upvotes": 14.7,
-    "lab": 5,
+    "stars": 12.3,
+    "stars_gain": 9.2,
+    "upvotes": 11.4,
+    "h_index": 4.6,
+    "lab": 2.5,
     "claims": 10,
-    "novelty": 3.0
+    "novelty": 4.3
    },
    "evidence": {
     "code": true,
-    "stars": 41,
-    "stars_gain": 41,
-    "hf_datasets": 1,
-    "upvotes": 29,
+    "stars": 69,
+    "stars_gain": 69,
+    "upvotes": 13,
     "hn_points": 0,
-    "lab": "Hugging Face",
+    "h_index": 4.0,
+    "lab": "IPEC at Shanghai AI Laboratory",
     "claims": 5,
-    "novelty": 0.855,
-    "novelty_pct": 0.604
+    "novelty": 0.881,
+    "novelty_pct": 0.856,
+    "estimated": [
+     "h_index"
+    ]
    },
    "claims": [
     {
-     "task": "",
-     "benchmark": "BEHAVIOR-1K",
-     "metric": "Q-score",
-     "result": "0.5485",
-     "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3)."
+     "benchmark": "worlds",
+     "metric": "concurrent worlds",
+     "quote": "65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators)",
+     "result": "65,535",
+     "task": "concurrency"
     },
     {
-     "task": "",
-     "benchmark": "BEHAVIOR-1K",
-     "metric": "success rate",
-     "result": "42.00%",
-     "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3)."
+     "benchmark": "FPS",
+     "metric": "frames per second",
+     "quote": "65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators)",
+     "result": "1.01M",
+     "task": "performance"
     },
     {
-     "task": "",
-     "benchmark": "RoboHarness V2",
-     "metric": "Q-score",
-     "result": "0.4572",
-     "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3)."
+     "benchmark": "complex-scene simulators",
+     "metric": "speedup factor",
+     "quote": "65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators)",
+     "result": "208x-2,466x",
+     "task": "scaling"
     },
     {
-     "task": "",
-     "benchmark": "RoboHarness V2",
-     "metric": "success rate",
-     "result": "26.00%",
-     "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3)."
+     "benchmark": "indoor venues",
+     "metric": "count",
+     "quote": "SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench.",
+     "result": "17,288",
+     "task": "dataset"
     },
     {
-     "task": "",
-     "benchmark": "RobotAgentBench",
-     "metric": "five-dimension average",
-     "result": "70.5",
-     "quote": "MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3)."
+     "benchmark": "automatic doors",
+     "metric": "count",
+     "quote": "SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench.",
+     "result": "50,202",
+     "task": "dataset"
     }
    ],
    "rank": 1,
-   "of": 198,
+   "of": 196,
    "judge": null,
    "badges": [
     "Top Pick",
     "Code released",
     "Trending on HF",
-    "Hugging Face"
+    "Interdisciplinary"
    ],
    "featured": true,
    "slot": "pick",
    "summary": {
-    "text": "You can deploy a single LLM‑based agent for diverse household mobile manipulation without per‑task training, saving engineering effort.",
+    "text": "You can train embodied agents with photorealistic visuals at scale, cutting simulation time from days to hours on standard GPU clusters.",
     "source": "groq:openai/gpt-oss-120b"
    },
    "curator": {
-    "tldr": "MobileRUA uses spatial prompts, offline priors, and two‑tier primitives to let a multimodal LLM control a household robot, achieving 0.5485 Q‑score and 42% success on 100 BEHAVIOR‑1K tasks.",
-    "whats_new": "It introduces reachability masks projected onto head view and a truncated TSDF map built online, reducing LLM queries while keeping low‑level control.",
-    "key_result": "MobileRUA (GPT‑6.2‑sol) scores 0.5485 Q‑score and 42.00% success on 100 BEHAVIOR‑1K tasks, beating RoboHarness V2 (0.4572, 26.00%).",
-    "why_it_matters": "You can deploy a single LLM‑based agent for diverse household mobile manipulation without per‑task training, saving engineering effort.",
+    "tldr": "SpatialRT decouples physics and rendering, achieving up to 2,466x faster photorealistic simulation and 65k concurrent worlds on GPUs, tested on city‑scale worlds with Matterport3D and OpenFlyV2.",
+    "whats_new": "Introduces a pure‑CUDA renderer that separates visual pipelines from physics, enabling massive concurrency and extreme speedups over existing simulators.",
+    "key_result": "SpatialRT reaches 1.01M FPS (208x‑2,466x faster) and 65,535 concurrent worlds, delivering 342x‑1,427x acceleration across multi‑GPU clusters.",
+    "why_it_matters": "You can train embodied agents with photorealistic visuals at scale, cutting simulation time from days to hours on standard GPU clusters.",
     "difficulty": "advanced",
-    "difficulty_reason": "requires SLAM, TSDF mapping, and integration of large language model inference.",
-    "check_question": "What two main components does MobileRUA add to help the LLM handle reachability and mapping?",
-    "check_answer": "It projects single‑arm reachability masks onto the head view and builds a truncated signed distance field map online via SLAM.",
-    "tldr_simple": "A new robot system lets a language model control a home robot, achieving better success on tasks than previous methods.",
-    "tldr_expert": "MobileRUA couples spatial prompts, offline priors, and two‑tier primitives with a GPT‑6.2‑sol LLM, achieving 0.5485 Q‑score and 42% success on BEHAVIOR‑1K without per‑task training.",
-    "headline": "MobileRUA boosts LLM robot success on household tasks",
+    "difficulty_reason": "Requires CUDA programming and integration with existing physics engines.",
+    "check_question": "What rendering engine does SpatialRT use to achieve its speedups?",
+    "check_answer": "SpatialRT uses a pure‑CUDA rendering engine that decouples physics from visual rendering.",
+    "tldr_simple": "A new GPU renderer makes photorealistic simulation thousands of times faster, letting you run many worlds at once.",
+    "tldr_expert": "SpatialRT, a pure‑CUDA renderer decoupling physics, yields up to 2,466× FPS and 65k concurrent worlds on GPUs, tested with Matterport3D, InternScenes, OpenFlyV2.",
+    "headline": null,
     "terms": [
      {
-      "term": "reachability masks",
-      "meaning": "Binary maps indicating which areas a robot arm can reach from a given stance."
+      "term": "pure-CUDA rendering engine",
+      "meaning": "A graphics pipeline written entirely in CUDA that runs directly on the GPU without CPU involvement."
      },
      {
-      "term": "truncated signed distance field (TSDF)",
-      "meaning": "A compact 3‑D representation that stores distance to the nearest surface, truncated for efficiency."
+      "term": "global illumination",
+      "meaning": "A rendering technique that simulates indirect lighting from surfaces to achieve realistic lighting."
      },
      {
-      "term": "two‑tier primitives",
-      "meaning": "High‑level goal commands paired with low‑level motion commands to reduce language model queries."
+      "term": "online RL",
+      "meaning": "Reinforcement learning where the agent learns while interacting with the environment in real time."
      }
     ],
     "build_ideas": [
-     "Create a home‑assistant robot that navigates rooms and fetches objects using MobileRUA.",
-     "Integrate MobileRUA with a smart‑home system to perform multi‑step chores autonomously.",
-     "Benchmark different LLMs on MobileRUA’s two‑tier primitive framework for speed vs. performance trade‑offs."
+     "Create a large‑scale RL training pipeline for indoor navigation using 10k concurrent worlds.",
+     "Develop a real‑time imitation‑learning system for drone flight in city‑scale photorealistic environments.",
+     "Build a benchmark suite that evaluates multi‑agent coordination across 50k doors and 2M objects."
     ]
    },
-   "code_url": "https://github.com/kaname-madoka18/MobileRUA",
-   "org": "Hugging Face",
-   "org_avatar": null,
+   "code_url": "https://github.com/xkqin/SpatialRT",
+   "org": "IPEC at Shanghai AI Laboratory",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66bad9725b3a757a7414fb83/m9eXMGXJj7VwhQYGJUmYb.png",
    "first_seen": "2026-12-12"
   },
   {
-   "id": "2612.11463",
-   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "id": "2612.15097",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
    "authors": [
-    "Muxi Diao",
-    "Lele Yang",
-    "Jiankang Chen",
-    "Bin Wen",
-    "Jiapeng Chen",
-    "Xiaohui Chen",
-    "Yulong Chen",
-    "Yuzhe Chen",
-    "Anran Ding",
-    "Haonan Fan",
-    "Yiyang Fan",
-    "Hongyi Fu",
-    "Xujie Han",
-    "Yufei Han",
-    "Wentao Hong",
-    "Kaiyu Jiang",
-    "Shixin Jiang",
-    "Bingyi Li",
-    "Chunyang Li",
-    "Xiaowei Li",
-    "Yingxin Li",
-    "Zihan Lin",
-    "Changyi Liu",
-    "Mingqiao Liu",
-    "Xikai Liu",
-    "Xinwei Long",
-    "Yancheng Long",
-    "Zeyi Lu",
-    "Na Nie",
-    "Yijie Nie",
-    "Qile Su",
-    "Jianxiong Wang",
-    "Xu Wang",
-    "Yunkun Wang",
-    "Zeyu Wang",
-    "Qingliu Wu",
-    "Yu Xia",
-    "Hanwei Xiao",
-    "Haoyang Xu",
-    "Wenbin Xu",
-    "Zhonghao Yan",
-    "Haoyu Zhang",
-    "Luoyuan Zhang",
-    "Qi Zhang",
-    "Tianke Zhang",
-    "Xuanyu Zheng",
-    "Lingzhi Zhou",
-    "Tingting Gao",
-    "Chengru Song"
+    "Junjie Zhou",
+    "Ke Mei",
+    "Lei Li",
+    "Tianyi Wang",
+    "Qijie Wei",
+    "Guanyou He",
+    "Jinjing Huang",
+    "Chen Ling",
+    "Rihong Qiu",
+    "Feng Lin",
+    "Fengyun Rao",
+    "Jing Lyu"
    ],
-   "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
-   "url": "https://arxiv.org/abs/2612.11463",
-   "pdf_url": "https://arxiv.org/pdf/2612.11463",
-   "submitted": "2026-12-07",
+   "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+   "url": "https://arxiv.org/abs/2612.15097",
+   "pdf_url": "https://arxiv.org/pdf/2612.15097",
+   "submitted": "2026-12-09",
    "arxiv_categories": [
-    "cs.CV"
+    "cs.CV",
+    "cs.CL",
+    "cs.IR"
    ],
    "categories": [
-    "computer-vision",
-    "multimodal"
+    "computer-vision"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 153,
-   "score": 35,
+   "hf_upvotes": 53,
+   "score": 37,
    "score_parts": {
-    "artifacts": 1,
-    "upvotes": 20,
-    "lab": 2.5,
-    "claims": 8,
-    "novelty": 3.7
+    "artifacts": 4,
+    "upvotes": 17.3,
+    "h_index": 4.6,
+    "lab": 5,
+    "claims": 4,
+    "novelty": 2.0
    },
    "evidence": {
     "code": false,
-    "hf_spaces": 1,
-    "upvotes": 153,
+    "hf_models": 16,
+    "hf_spaces": 5,
+    "upvotes": 53,
     "hn_points": 0,
-    "lab": "KlingAI Research",
-    "claims": 2,
-    "novelty": 0.867,
-    "novelty_pct": 0.736
+    "h_index": 4.0,
+    "lab": "Tencent",
+    "claims": 1,
+    "novelty": 0.831,
+    "novelty_pct": 0.4,
+    "estimated": [
+     "h_index"
+    ]
    },
    "claims": [
     {
-     "task": "image understanding",
-     "benchmark": "image understanding",
-     "metric": "average improvement",
-     "result": "+3.40",
-     "quote": "CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks"
-    },
-    {
-     "task": "LLM prefill speedup",
-     "benchmark": "LLM prefill speedup",
-     "metric": "speedup factor",
-     "result": "2.23x",
-     "quote": "PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context"
+     "benchmark": "MMEB-v3",
+     "metric": "score",
+     "quote": "Our 35B-A3B model reaches 65.4 on MMEB-v3",
+     "result": "65.4",
+     "task": "performance"
     }
    ],
    "rank": 3,
-   "of": 198,
+   "of": 196,
    "judge": null,
    "badges": [
     "Trending",
-    "Interdisciplinary"
+    "Tencent"
    ],
    "featured": true,
    "slot": "trending",
    "summary": {
-    "text": "You can process hour‑long videos or live streams with far fewer tokens and much faster language‑model integration.",
+    "text": "You can obtain high-quality embeddings for text, images, audio, and video in a single model, improving retrieval and decision tasks without separate specialists.",
     "source": "groq:openai/gpt-oss-120b"
    },
    "curator": {
-    "tldr": "CausalViT is a vision encoder millions of tokens, beating mainstream encoders on image retrieval, understanding (+3.40 avg) and long‑video tasks; PatchSelector cuts 60‑75% tokens and gives 2.23× LLM prefill speedup.",
-    "whats_new": "It introduces a 3:1 hybrid spatiotemporal backbone with Kimi Delta Attention and Mixture‑of‑Time Attention, plus a query‑independent PatchSelector and dense‑to‑sparse on‑policy distillation.",
-    "key_result": "PatchSelector removes 60%-75% of visual tokens with near‑lossless accuracy and delivers a 2.23× LLM prefill speedup at 256K context.",
-    "why_it_matters": "You can process hour‑long videos or live streams with far fewer tokens and much faster language‑model integration.",
+    "tldr": "WeMM-Embedding-Omni provides universal omnimodal embeddings from 0.9B to 35B models, achieving state-of-the-art scores on MMEB-v3, MAEB, MVEB, MIEB-lite, and MTEB.",
+    "whats_new": "Introduces a three-stage training pipeline with large-scale alignment, multi-teacher distillation, and joint decision-task training for omnimodal embeddings.",
+    "key_result": "The 35B-A3B model reaches 65.4 on MMEB-v3, surpassing all prior models.",
+    "why_it_matters": "You can obtain high-quality embeddings for text, images, audio, and video in a single model, improving retrieval and decision tasks without separate specialists.",
     "difficulty": "advanced",
-    "difficulty_reason": "Needs large‑scale pretraining and custom hardware‑efficient kernels",
-    "check_question": "What component propagates long‑range temporal context while keeping constant memory?",
-    "check_answer": "CausalViT uses Kimi Delta Attention (KDA), which propagates long‑range temporal context through a fixed‑size recurrent state.",
-    "tldr_simple": "A new vision model works on millions of image patches, handles long videos, and cuts token count by up to 75% for faster language model use.",
-    "tldr_expert": "CausalViT introduces KDA and MoTA in a 3:1 hybrid backbone, pretrained on 20B+5B image‑text and 1M‑hour video‑text, achieving +3.40 avg on image tasks and 2.23× LLM prefill speedup with PatchSelector.",
-    "headline": "CausalViT cuts visual tokens 75% and speeds LLM prefill 2.2x",
+    "difficulty_reason": "Requires large compute for training or fine‑tuning large 35B model.",
+    "check_question": "What three training stages are combined in WeMM-Embedding-Omni's pipeline?",
+    "check_answer": "The pipeline combines large-scale omnimodal alignment, curated multi-teacher distillation, and joint training that incorporates closed-set decision tasks.",
+    "tldr_simple": "A single model can turn text, pictures, sounds, and videos into useful numbers, beating other models on many tests.",
+    "tldr_expert": "WeMM-Embedding-Omni uses a three-stage alignment, multi-teacher distillation, and joint decision-task bi‑encoder training to achieve 65.4 MMEB‑v3 with 35B‑A3B model.",
+    "headline": "Universal embeddings set new state‑of‑the‑art scores",
     "terms": [
      {
-      "term": "Kimi Delta Attention",
-      "meaning": "An attention mechanism that propagates long‑range temporal context via a fixed‑size recurrent state."
+      "term": "omnimodal",
+      "meaning": "Handling multiple data types like text, images, audio, and video together."
      },
      {
-      "term": "Mixture-of-Time Attention",
-      "meaning": "An attention module that accesses bounded recent neighborhoods using continuous‑time encoding."
+      "term": "bi-encoder",
+      "meaning": "A model architecture that encodes inputs separately before comparing them."
      },
      {
-      "term": "PatchSelector",
-      "meaning": "A query‑independent sparse token selector that removes many visual tokens with minimal accuracy loss."
+      "term": "multi-teacher distillation",
+      "meaning": "Training a student model using outputs from several larger teacher models."
      }
     ],
     "build_ideas": [
-     "Build a live‑video multimodal assistant using CausalViT and PatchSelector",
-     "Create an image‑search engine powered by CausalViT embeddings",
-     "Develop a long‑video QA system that leverages the causal backbone"
+     "Create a cross-modal search engine using the embeddings for text‑image‑audio queries.",
+     "Develop a real‑time video recommendation system leveraging joint audio‑visual encoding.",
+     "Build a multilingual chatbot that uses the universal embeddings for multimodal context understanding."
     ]
    },
    "code_url": null,
-   "org": "KlingAI Research",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/60e272ca6c78a8c122b12127/ZQV1aKLUDPf2rUcxxAqj6.jpeg",
+   "org": "Tencent",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/Lp3m-XLpjQGwBItlvn69q.png",
    "first_seen": "2026-12-12"
   },
   {
@@ -352,7 +313,7 @@
    },
    "claims": null,
    "rank": 1,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -366,6 +327,60 @@
    "code_url": null,
    "org": "NUS",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/630ca0817dacb93b33506ce7/ZYUmpSMsa5Whihw3me2Bw.png",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.15631",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "authors": [
+    "Zekai Zhang",
+    "Yanran Zhang",
+    "Shengming Yin",
+    "Kun Yan",
+    "Xiao Xu",
+    "Dayiheng Liu",
+    "Bo Zheng",
+    "Chenfei Wu"
+   ],
+   "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "pdf_url": "https://arxiv.org/pdf/2612.15631",
+   "submitted": "2026-12-09",
+   "arxiv_categories": [
+    "cs.AI"
+   ],
+   "categories": [
+    "audio-speech"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 47,
+   "score": 30,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 16.8,
+    "lab": 5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 47,
+    "lab": "Alibaba Qwen"
+   },
+   "claims": null,
+   "rank": 4,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF",
+    "Alibaba Qwen"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "Alibaba Qwen",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg",
    "first_seen": "2026-12-12"
   },
   {
@@ -390,7 +405,7 @@
     "generative-ai"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 85,
+   "hf_upvotes": 86,
    "score": 30,
    "score_parts": {
     "code": 8,
@@ -399,12 +414,12 @@
    },
    "evidence": {
     "code": true,
-    "upvotes": 85,
+    "upvotes": 86,
     "lab": "GenuX"
    },
    "claims": null,
    "rank": 3,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -465,7 +480,7 @@
     "reasoning-agents"
    ],
    "source": "HuggingFace",
-   "hf_upvotes": 106,
+   "hf_upvotes": 117,
    "score": 30,
    "score_parts": {
     "code": 8,
@@ -474,12 +489,12 @@
    },
    "evidence": {
     "code": true,
-    "upvotes": 106,
+    "upvotes": 117,
     "lab": "Halley-Lab"
    },
    "claims": null,
    "rank": 2,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -493,60 +508,6 @@
    "code_url": null,
    "org": "Halley-Lab",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/636d2965a756aeb5c4af05e5/qXbxGHz8ZcHWD3n3s46T4.png",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.15631",
-   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-   "authors": [
-    "Zekai Zhang",
-    "Yanran Zhang",
-    "Shengming Yin",
-    "Kun Yan",
-    "Xiao Xu",
-    "Dayiheng Liu",
-    "Bo Zheng",
-    "Chenfei Wu"
-   ],
-   "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
-   "url": "https://arxiv.org/abs/2612.15631",
-   "pdf_url": "https://arxiv.org/pdf/2612.15631",
-   "submitted": "2026-12-09",
-   "arxiv_categories": [
-    "cs.AI"
-   ],
-   "categories": [
-    "audio-speech"
-   ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 43,
-   "score": 29,
-   "score_parts": {
-    "code": 8,
-    "upvotes": 16.4,
-    "lab": 5
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 43,
-    "lab": "Alibaba Qwen"
-   },
-   "claims": null,
-   "rank": 4,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Trending on HF",
-    "Alibaba Qwen"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "Alibaba Qwen",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg",
    "first_seen": "2026-12-12"
   },
   {
@@ -574,21 +535,21 @@
     "generative-ai"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 28,
+   "hf_upvotes": 29,
    "score": 28,
    "score_parts": {
     "code": 8,
-    "upvotes": 14.6,
+    "upvotes": 14.7,
     "lab": 5
    },
    "evidence": {
     "code": true,
-    "upvotes": 28,
+    "upvotes": 29,
     "lab": "KAIST"
    },
    "claims": null,
-   "rank": 6,
-   "of": 2038,
+   "rank": 5,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -631,21 +592,21 @@
     "other-ml"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 26,
+   "hf_upvotes": 27,
    "score": 27,
    "score_parts": {
     "code": 8,
-    "upvotes": 14.3,
+    "upvotes": 14.4,
     "lab": 5
    },
    "evidence": {
     "code": true,
-    "upvotes": 26,
+    "upvotes": 27,
     "lab": "Sony"
    },
    "claims": null,
-   "rank": 7,
-   "of": 2038,
+   "rank": 6,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -690,21 +651,21 @@
     "multimodal"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 18,
+   "hf_upvotes": 19,
    "score": 26,
    "score_parts": {
     "code": 8,
-    "upvotes": 12.7,
+    "upvotes": 13.0,
     "lab": 5
    },
    "evidence": {
     "code": true,
-    "upvotes": 18,
+    "upvotes": 19,
     "lab": "Tsinghua University"
    },
    "claims": null,
-   "rank": 9,
-   "of": 2038,
+   "rank": 8,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -740,21 +701,21 @@
     "llms"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 18,
+   "hf_upvotes": 19,
    "score": 26,
    "score_parts": {
     "code": 8,
-    "upvotes": 12.7,
+    "upvotes": 13.0,
     "lab": 5
    },
    "evidence": {
     "code": true,
-    "upvotes": 18,
+    "upvotes": 19,
     "lab": "NUS"
    },
    "claims": null,
-   "rank": 8,
-   "of": 2038,
+   "rank": 7,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -798,21 +759,21 @@
     "reasoning-agents"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 29,
+   "hf_upvotes": 30,
    "score": 25,
    "score_parts": {
     "code": 8,
-    "upvotes": 14.7,
+    "upvotes": 14.9,
     "lab": 2.5
    },
    "evidence": {
     "code": true,
-    "upvotes": 29,
+    "upvotes": 30,
     "lab": "USC Physical Superintelligence (PSI) Lab"
    },
    "claims": null,
-   "rank": 11,
-   "of": 2038,
+   "rank": 9,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -875,7 +836,7 @@
    },
    "claims": null,
    "rank": 10,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -911,21 +872,21 @@
     "computer-vision"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 14,
+   "hf_upvotes": 15,
    "score": 25,
    "score_parts": {
     "code": 8,
-    "upvotes": 11.7,
+    "upvotes": 12.0,
     "lab": 5
    },
    "evidence": {
     "code": true,
-    "upvotes": 14,
+    "upvotes": 15,
     "lab": "University of Washington"
    },
    "claims": null,
-   "rank": 12,
-   "of": 2038,
+   "rank": 11,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -967,21 +928,21 @@
     "generative-ai"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 22,
+   "hf_upvotes": 23,
    "score": 24,
    "score_parts": {
     "code": 8,
-    "upvotes": 13.6,
+    "upvotes": 13.8,
     "lab": 2.5
    },
    "evidence": {
     "code": true,
-    "upvotes": 22,
+    "upvotes": 23,
     "lab": "National Yang Ming Chiao Tung University"
    },
    "claims": null,
-   "rank": 15,
-   "of": 2038,
+   "rank": 14,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1036,8 +997,8 @@
     "upvotes": 35
    },
    "claims": null,
-   "rank": 13,
-   "of": 2038,
+   "rank": 12,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1091,8 +1052,8 @@
     "lab": "Intellindust"
    },
    "claims": null,
-   "rank": 14,
-   "of": 2038,
+   "rank": 13,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1149,8 +1110,8 @@
     "lab": "The Hong Kong University of Science and Technology"
    },
    "claims": null,
-   "rank": 16,
-   "of": 2038,
+   "rank": 15,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1190,21 +1151,21 @@
     "reasoning-agents"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 12,
+   "hf_upvotes": 13,
    "score": 22,
    "score_parts": {
     "code": 8,
-    "upvotes": 11.1,
+    "upvotes": 11.4,
     "lab": 2.5
    },
    "evidence": {
     "code": true,
-    "upvotes": 12,
+    "upvotes": 13,
     "lab": "National Yang Ming Chiao Tung University"
    },
    "claims": null,
-   "rank": 18,
-   "of": 2038,
+   "rank": 17,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1277,8 +1238,8 @@
     "lab": "KVCache.ai"
    },
    "claims": null,
-   "rank": 17,
-   "of": 2038,
+   "rank": 16,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1333,8 +1294,8 @@
     "lab": "NTU Singapore"
    },
    "claims": null,
-   "rank": 19,
-   "of": 2038,
+   "rank": 18,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1393,8 +1354,8 @@
     "lab": "SJTU VisionXLab"
    },
    "claims": null,
-   "rank": 20,
-   "of": 2038,
+   "rank": 19,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1465,7 +1426,7 @@
    },
    "claims": null,
    "rank": 21,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -1479,6 +1440,104 @@
    "code_url": null,
    "org": "JD.com",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/682a966182dc4fc3e373e3ed/9xUgXZCij6qGJpLqpR99M.png",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.15910",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "authors": [
+    "Mingrui Zhao",
+    "Pengkai Zhu",
+    "Sunil Hadap",
+    "Seungbae Bang"
+   ],
+   "abstract": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/",
+   "url": "https://arxiv.org/abs/2612.15910",
+   "pdf_url": "https://arxiv.org/pdf/2612.15910",
+   "submitted": "2026-12-09",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.GR"
+   ],
+   "categories": [
+    "other-ml"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 35,
+   "score": 20,
+   "score_parts": {
+    "upvotes": 15.5,
+    "lab": 5
+   },
+   "evidence": {
+    "code": false,
+    "upvotes": 35,
+    "lab": "Amazon"
+   },
+   "claims": null,
+   "rank": 20,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Trending on HF",
+    "Amazon"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "Amazon",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66f19ed428ae41c20c470792/8y7msN6A6W82LdQhQd85a.png",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.09618",
+   "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+   "authors": [
+    "Woonho Ko",
+    "Minjun Kim",
+    "Hyun-kyu Ko",
+    "Younghyun Kim",
+    "Woojeong Baek",
+    "Eunbyung Park"
+   ],
+   "abstract": "Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames. Existing approaches share information across agents but leave spatial correspondences between their video tokens largely implicit. We propose a multi-agent video world model with 3D Anchor Attention, which uses shared 3D anchors to guide information exchange across agents according to scene geometry. These anchors gather features from video tokens and share them across agents for consistent scene generation. We sample anchors along target camera rays and refine uncertain anchor depths along each ray during generation, aligning anchors with scene surfaces to connect video tokens corresponding to the same scene locations across agents. We collect two-agent video datasets for static and dynamic scenes and introduce SharedScene-Bench for evaluating cross-agent scene consistency. Experiments show that our model outperforms prior multi-agent video world models in scene consistency across both static and dynamic scenes, while achieving superior visual quality in static scenes.",
+   "url": "https://arxiv.org/abs/2612.09618",
+   "pdf_url": "https://arxiv.org/pdf/2612.09618",
+   "submitted": "2026-12-05",
+   "arxiv_categories": [
+    "cs.CV"
+   ],
+   "categories": [
+    "computer-vision"
+   ],
+   "source": "HuggingFace",
+   "hf_upvotes": 14,
+   "score": 20,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 11.7
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 14
+   },
+   "claims": null,
+   "rank": 22,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
    "first_seen": "2026-12-12"
   },
   {
@@ -1529,8 +1588,8 @@
     "lab": "DAGroup-PKU"
    },
    "claims": null,
-   "rank": 22,
-   "of": 2038,
+   "rank": 23,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF"
@@ -1579,8 +1638,8 @@
     "lab": "Show Lab"
    },
    "claims": null,
-   "rank": 27,
-   "of": 2038,
+   "rank": 26,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1631,7 +1690,7 @@
    },
    "claims": null,
    "rank": 25,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -1644,55 +1703,6 @@
    "code_url": null,
    "org": "Sony",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/zpgaCDJEHxA8kYNDtMKnv.jpeg",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.15910",
-   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-   "authors": [
-    "Mingrui Zhao",
-    "Pengkai Zhu",
-    "Sunil Hadap",
-    "Seungbae Bang"
-   ],
-   "abstract": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/",
-   "url": "https://arxiv.org/abs/2612.15910",
-   "pdf_url": "https://arxiv.org/pdf/2612.15910",
-   "submitted": "2026-12-09",
-   "arxiv_categories": [
-    "cs.CV",
-    "cs.GR"
-   ],
-   "categories": [
-    "other-ml"
-   ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 24,
-   "score": 19,
-   "score_parts": {
-    "upvotes": 13.9,
-    "lab": 5
-   },
-   "evidence": {
-    "code": false,
-    "upvotes": 24,
-    "lab": "Amazon"
-   },
-   "claims": null,
-   "rank": 24,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Trending on HF",
-    "Amazon"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "Amazon",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66f19ed428ae41c20c470792/8y7msN6A6W82LdQhQd85a.png",
    "first_seen": "2026-12-12"
   },
   {
@@ -1719,20 +1729,20 @@
     "generative-ai"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 25,
+   "hf_upvotes": 26,
    "score": 19,
    "score_parts": {
-    "upvotes": 14.1,
+    "upvotes": 14.3,
     "lab": 5
    },
    "evidence": {
     "code": false,
-    "upvotes": 25,
+    "upvotes": 26,
     "lab": "Adobe"
    },
    "claims": null,
-   "rank": 23,
-   "of": 2038,
+   "rank": 24,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -1745,55 +1755,6 @@
    "code_url": null,
    "org": "Adobe",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1645217431826-61e35e517ac6b6d06cfa8081.png",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.09618",
-   "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
-   "authors": [
-    "Woonho Ko",
-    "Minjun Kim",
-    "Hyun-kyu Ko",
-    "Younghyun Kim",
-    "Woojeong Baek",
-    "Eunbyung Park"
-   ],
-   "abstract": "Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames. Existing approaches share information across agents but leave spatial correspondences between their video tokens largely implicit. We propose a multi-agent video world model with 3D Anchor Attention, which uses shared 3D anchors to guide information exchange across agents according to scene geometry. These anchors gather features from video tokens and share them across agents for consistent scene generation. We sample anchors along target camera rays and refine uncertain anchor depths along each ray during generation, aligning anchors with scene surfaces to connect video tokens corresponding to the same scene locations across agents. We collect two-agent video datasets for static and dynamic scenes and introduce SharedScene-Bench for evaluating cross-agent scene consistency. Experiments show that our model outperforms prior multi-agent video world models in scene consistency across both static and dynamic scenes, while achieving superior visual quality in static scenes.",
-   "url": "https://arxiv.org/abs/2612.09618",
-   "pdf_url": "https://arxiv.org/pdf/2612.09618",
-   "submitted": "2026-12-05",
-   "arxiv_categories": [
-    "cs.CV"
-   ],
-   "categories": [
-    "computer-vision"
-   ],
-   "source": "HuggingFace",
-   "hf_upvotes": 13,
-   "score": 19,
-   "score_parts": {
-    "code": 8,
-    "upvotes": 11.4
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 13
-   },
-   "claims": null,
-   "rank": 26,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Trending on HF"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
    "first_seen": "2026-12-12"
   },
   {
@@ -1832,8 +1793,8 @@
     "lab": "Jagiellonian University"
    },
    "claims": null,
-   "rank": 32,
-   "of": 2038,
+   "rank": 31,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1889,8 +1850,8 @@
     "lab": "McAuley-Lab"
    },
    "claims": null,
-   "rank": 31,
-   "of": 2038,
+   "rank": 30,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1941,8 +1902,8 @@
     "lab": "Seoul National University"
    },
    "claims": null,
-   "rank": 29,
-   "of": 2038,
+   "rank": 28,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -1979,20 +1940,20 @@
     "reasoning-agents"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 31,
+   "hf_upvotes": 32,
    "score": 18,
    "score_parts": {
-    "upvotes": 15.0,
+    "upvotes": 15.1,
     "lab": 2.5
    },
    "evidence": {
     "code": false,
-    "upvotes": 31,
+    "upvotes": 32,
     "lab": "Kling-Keye"
    },
    "claims": null,
-   "rank": 28,
-   "of": 2038,
+   "rank": 27,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF"
@@ -2042,8 +2003,8 @@
     "lab": "Visionary-Laboratoary"
    },
    "claims": null,
-   "rank": 30,
-   "of": 2038,
+   "rank": 29,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2056,6 +2017,57 @@
    "code_url": null,
    "org": "Visionary-Laboratoary",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6938f4de790b5cd0f6df6462/e5oOSNUpzMTOQislDkn9n.png",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.08451",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "authors": [
+    "Hongjun Liu",
+    "Shuyu Chen",
+    "Kaiser Sun",
+    "Ruohao Li",
+    "Chen Zhao"
+   ],
+   "abstract": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite boundaries according to predicted decision loss and serving cost, and consolidates memory updates through shared suffix reconstruction. Across AndroTMem-Bench and MMLongBench-Doc, our fixed-batch memory controller matches or improves upon performance using the full history while reducing execution time by 61-87%, with additional savings in resident KV usage and uncached computation. Joint planning further reduces historical memory tokens by 50.2% and uncached computation by 57.1% relative to fixed-batch control, with comparable GUI completion. Our results establish that jointly optimizing memory fidelity and cache-aware execution is an effective approach to reducing the cost of long-horizon multimodal agents while preserving task performance.",
+   "url": "https://arxiv.org/abs/2612.08451",
+   "pdf_url": "https://arxiv.org/pdf/2612.08451",
+   "submitted": "2026-12-04",
+   "arxiv_categories": [
+    "cs.AI"
+   ],
+   "categories": [
+    "reasoning-agents"
+   ],
+   "source": "HuggingFace",
+   "hf_upvotes": 2,
+   "score": 18,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 4.8,
+    "lab": 5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 2,
+    "lab": "NYU"
+   },
+   "claims": null,
+   "rank": 33,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF",
+    "NYU"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "NYU",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68e396f2b5bb631e9b2fac9a/orNHmPzOQf2_F5UgXPsu5.png",
    "first_seen": "2026-12-12"
   },
   {
@@ -2097,8 +2109,8 @@
     "lab": "Peking University"
    },
    "claims": null,
-   "rank": 33,
-   "of": 2038,
+   "rank": 32,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2112,6 +2124,62 @@
    "code_url": null,
    "org": "Peking University",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/vavgrBsnkSejriUF4lXDE.png",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.16496",
+   "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+   "authors": [
+    "Jialuo Li",
+    "Chieh-Yun Chen",
+    "Jiannan Huang",
+    "Min Shi",
+    "Fengzhe Zhou",
+    "Humphrey Shi"
+   ],
+   "abstract": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead is zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM), which outperforms preference-trained and prompt-likelihood rewards without requiring larger backbones. Treating the prompt corpus as the RL environment, we construct scene-graph-controlled corpora and show that a two-stage short-to-long curriculum outperforms single-stage training and naive mixing. To improve rollout efficiency and diversity, we combine prefix-sharing tree sampling with training-free feature modulation and velocity norm regularization, cutting compute and gradient variance while raising accuracy. Collectively, applying this recipe yields Imago-2B, -4B, -6B, and -8B without sacrificing visual appeal, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. We release our code, prompt corpora, evaluation infrastructure, and model weights as an open recipe for T2I RL post-training.",
+   "url": "https://arxiv.org/abs/2612.16496",
+   "pdf_url": "https://arxiv.org/pdf/2612.16496",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "categories": [
+    "llms",
+    "generative-ai",
+    "computer-vision"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 3,
+   "score": 16,
+   "score_parts": {
+    "code": 8,
+    "upvotes": 6.0,
+    "lab": 2.5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 3,
+    "lab": "SHI Labs"
+   },
+   "claims": null,
+   "rank": 35,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF",
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "SHI Labs",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1650941798672-61e1188afc27c0f5e3641eb3.jpeg",
    "first_seen": "2026-12-12"
   },
   {
@@ -2150,20 +2218,20 @@
     "other-ml"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 12,
+   "hf_upvotes": 13,
    "score": 16,
    "score_parts": {
-    "upvotes": 11.1,
+    "upvotes": 11.4,
     "lab": 5
    },
    "evidence": {
     "code": false,
-    "upvotes": 12,
+    "upvotes": 13,
     "lab": "NVIDIA"
    },
    "claims": null,
    "rank": 34,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2214,8 +2282,8 @@
     "lab": "HKUST"
    },
    "claims": null,
-   "rank": 35,
-   "of": 2038,
+   "rank": 36,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2267,7 +2335,7 @@
    },
    "claims": null,
    "rank": 38,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2280,62 +2348,6 @@
    "code_url": null,
    "org": "Mohamed Bin Zayed University of Artificial Intelligence",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1643879908583-603ab5664a944b99e81476e8.jpeg",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.16496",
-   "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
-   "authors": [
-    "Jialuo Li",
-    "Chieh-Yun Chen",
-    "Jiannan Huang",
-    "Min Shi",
-    "Fengzhe Zhou",
-    "Humphrey Shi"
-   ],
-   "abstract": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead is zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM), which outperforms preference-trained and prompt-likelihood rewards without requiring larger backbones. Treating the prompt corpus as the RL environment, we construct scene-graph-controlled corpora and show that a two-stage short-to-long curriculum outperforms single-stage training and naive mixing. To improve rollout efficiency and diversity, we combine prefix-sharing tree sampling with training-free feature modulation and velocity norm regularization, cutting compute and gradient variance while raising accuracy. Collectively, applying this recipe yields Imago-2B, -4B, -6B, and -8B without sacrificing visual appeal, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. We release our code, prompt corpora, evaluation infrastructure, and model weights as an open recipe for T2I RL post-training.",
-   "url": "https://arxiv.org/abs/2612.16496",
-   "pdf_url": "https://arxiv.org/pdf/2612.16496",
-   "submitted": "2026-12-10",
-   "arxiv_categories": [
-    "cs.CV",
-    "cs.AI",
-    "cs.LG"
-   ],
-   "categories": [
-    "llms",
-    "generative-ai",
-    "computer-vision"
-   ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 2,
-   "score": 15,
-   "score_parts": {
-    "code": 8,
-    "upvotes": 4.8,
-    "lab": 2.5
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 2,
-    "lab": "SHI Labs"
-   },
-   "claims": null,
-   "rank": 37,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Trending on HF",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "SHI Labs",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1650941798672-61e1188afc27c0f5e3641eb3.jpeg",
    "first_seen": "2026-12-12"
   },
   {
@@ -2372,8 +2384,8 @@
     "lab": "WERR Lab"
    },
    "claims": null,
-   "rank": 36,
-   "of": 2038,
+   "rank": 37,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2433,7 +2445,7 @@
    },
    "claims": null,
    "rank": 39,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2479,8 +2491,8 @@
     "lab": "University of Toronto"
    },
    "claims": null,
-   "rank": 41,
-   "of": 2038,
+   "rank": 43,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2538,7 +2550,7 @@
    },
    "claims": null,
    "rank": 40,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2579,19 +2591,19 @@
     "computer-vision"
    ],
    "source": "arXiv + HuggingFace",
-   "hf_upvotes": 1,
-   "score": 11,
+   "hf_upvotes": 2,
+   "score": 13,
    "score_parts": {
     "code": 8,
-    "upvotes": 3.0
+    "upvotes": 4.8
    },
    "evidence": {
     "code": true,
-    "upvotes": 1
+    "upvotes": 2
    },
    "claims": null,
-   "rank": 42,
-   "of": 2038,
+   "rank": 41,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -2605,6 +2617,116 @@
    "code_url": null,
    "org": null,
    "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.09231",
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+   "authors": [
+    "Jason Toskov",
+    "Oriol Barbany",
+    "Rishubh Singh",
+    "Jinya Sakurai",
+    "Efe Tarhan",
+    "Oğuzhan Fatih Kar",
+    "Roman Bachmann",
+    "Amir Zadeh",
+    "Jesse Allardice",
+    "Chuan Li",
+    "Carme Torras",
+    "Afshin Dehghan",
+    "Amir Zamir"
+   ],
+   "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
+   "url": "https://arxiv.org/abs/2612.09231",
+   "pdf_url": "https://arxiv.org/pdf/2612.09231",
+   "submitted": "2026-12-04",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "categories": [
+    "generative-ai",
+    "llms",
+    "computer-vision"
+   ],
+   "source": "HuggingFace",
+   "hf_upvotes": 0,
+   "score": 13,
+   "score_parts": {
+    "code": 8,
+    "lab": 5
+   },
+   "evidence": {
+    "code": true,
+    "upvotes": 0,
+    "lab": "EPFL"
+   },
+   "claims": null,
+   "rank": 42,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Code released",
+    "Trending on HF",
+    "EPFL"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "EPFL",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/WoM_Px84XpJiAU3K51Vxq.png",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.15466",
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "authors": [
+    "Hongzhou Lin",
+    "Mikhail Belkin"
+   ],
+   "abstract": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which detects potential hacks by measuring their transferability across diverse tasks. It is motivated by two observations: reusing an exploit may require less intelligence than discovering it, and exploits of a shared verifier may transfer across unrelated problems. Using mathematics as a test bed, we ask weaker models to learn from a candidate proof and transfer its techniques to diverse hard problems beyond their problem-solving capabilities. Anomalous verifier acceptance suggests that an exploit, rather than mathematical insight, has transferred. A single hacked ``proof'' enables weaker models to fool the verifier on hard problems they cannot solve independently, whereas correct-proof demonstrations do not. Agent swarms further amplify this effect: a hack discovered by one agent can rapidly spread to agents working on different problems. These findings suggest a new approach to auditing superhuman intelligence: rather than asking AI judges to identify hacks, measure the consequences of their transfer. The contagious nature that makes hacks dangerous also makes them detectable.",
+   "url": "https://arxiv.org/abs/2612.15466",
+   "pdf_url": "https://arxiv.org/pdf/2612.15466",
+   "submitted": "2026-12-09",
+   "arxiv_categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "categories": [
+    "llms",
+    "reasoning-agents"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 3,
+   "score": 11,
+   "score_parts": {
+    "upvotes": 6.0,
+    "lab": 5
+   },
+   "evidence": {
+    "code": false,
+    "upvotes": 3,
+    "lab": "Amazon"
+   },
+   "claims": null,
+   "rank": 44,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Trending on HF",
+    "Amazon",
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "Amazon",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66f19ed428ae41c20c470792/8y7msN6A6W82LdQhQd85a.png",
    "first_seen": "2026-12-12"
   },
   {
@@ -2643,8 +2765,8 @@
     "lab": "Apple"
    },
    "claims": null,
-   "rank": 46,
-   "of": 2038,
+   "rank": 47,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2658,55 +2780,6 @@
    "code_url": null,
    "org": "Apple",
    "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1653390727490-5dd96eb166059660ed1ee413.jpeg",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.15466",
-   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-   "authors": [
-    "Hongzhou Lin",
-    "Mikhail Belkin"
-   ],
-   "abstract": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which detects potential hacks by measuring their transferability across diverse tasks. It is motivated by two observations: reusing an exploit may require less intelligence than discovering it, and exploits of a shared verifier may transfer across unrelated problems. Using mathematics as a test bed, we ask weaker models to learn from a candidate proof and transfer its techniques to diverse hard problems beyond their problem-solving capabilities. Anomalous verifier acceptance suggests that an exploit, rather than mathematical insight, has transferred. A single hacked ``proof'' enables weaker models to fool the verifier on hard problems they cannot solve independently, whereas correct-proof demonstrations do not. Agent swarms further amplify this effect: a hack discovered by one agent can rapidly spread to agents working on different problems. These findings suggest a new approach to auditing superhuman intelligence: rather than asking AI judges to identify hacks, measure the consequences of their transfer. The contagious nature that makes hacks dangerous also makes them detectable.",
-   "url": "https://arxiv.org/abs/2612.15466",
-   "pdf_url": "https://arxiv.org/pdf/2612.15466",
-   "submitted": "2026-12-09",
-   "arxiv_categories": [
-    "cs.AI",
-    "cs.LG"
-   ],
-   "categories": [
-    "llms",
-    "reasoning-agents"
-   ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 2,
-   "score": 10,
-   "score_parts": {
-    "upvotes": 4.8,
-    "lab": 5
-   },
-   "evidence": {
-    "code": false,
-    "upvotes": 2,
-    "lab": "Amazon"
-   },
-   "claims": null,
-   "rank": 45,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Trending on HF",
-    "Amazon",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": "Amazon",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/66f19ed428ae41c20c470792/8y7msN6A6W82LdQhQd85a.png",
    "first_seen": "2026-12-12"
   },
   {
@@ -2747,8 +2820,8 @@
     "lab": "Alibaba"
    },
    "claims": null,
-   "rank": 44,
-   "of": 2038,
+   "rank": 46,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2861,8 +2934,8 @@
     "lab": "MatrAIx"
    },
    "claims": null,
-   "rank": 43,
-   "of": 2038,
+   "rank": 45,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF",
@@ -2905,8 +2978,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 170,
-   "of": 2038,
+   "rank": 166,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -2954,8 +3027,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 169,
-   "of": 2038,
+   "rank": 165,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3004,8 +3077,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 168,
-   "of": 2038,
+   "rank": 164,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3053,8 +3126,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 167,
-   "of": 2038,
+   "rank": 163,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3099,8 +3172,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 166,
-   "of": 2038,
+   "rank": 162,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3144,8 +3217,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 165,
-   "of": 2038,
+   "rank": 161,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3192,8 +3265,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 164,
-   "of": 2038,
+   "rank": 160,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3236,8 +3309,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 163,
-   "of": 2038,
+   "rank": 159,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3284,8 +3357,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 162,
-   "of": 2038,
+   "rank": 158,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3335,8 +3408,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 161,
-   "of": 2038,
+   "rank": 157,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3386,8 +3459,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 160,
-   "of": 2038,
+   "rank": 156,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3435,8 +3508,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 159,
-   "of": 2038,
+   "rank": 155,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3484,8 +3557,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 158,
-   "of": 2038,
+   "rank": 154,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3535,8 +3608,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 157,
-   "of": 2038,
+   "rank": 153,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3585,8 +3658,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 156,
-   "of": 2038,
+   "rank": 152,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3632,8 +3705,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 155,
-   "of": 2038,
+   "rank": 151,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3686,8 +3759,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 154,
-   "of": 2038,
+   "rank": 150,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3732,8 +3805,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 153,
-   "of": 2038,
+   "rank": 149,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -3777,8 +3850,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 152,
-   "of": 2038,
+   "rank": 148,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3824,8 +3897,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 151,
-   "of": 2038,
+   "rank": 147,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3870,8 +3943,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 150,
-   "of": 2038,
+   "rank": 146,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3915,8 +3988,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 149,
-   "of": 2038,
+   "rank": 145,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -3966,8 +4039,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 148,
-   "of": 2038,
+   "rank": 144,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4012,8 +4085,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 147,
-   "of": 2038,
+   "rank": 143,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4066,8 +4139,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 146,
-   "of": 2038,
+   "rank": 142,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4118,8 +4191,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 145,
-   "of": 2038,
+   "rank": 141,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4164,8 +4237,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 144,
-   "of": 2038,
+   "rank": 140,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4212,8 +4285,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 143,
-   "of": 2038,
+   "rank": 139,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4260,8 +4333,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 142,
-   "of": 2038,
+   "rank": 138,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4310,8 +4383,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 141,
-   "of": 2038,
+   "rank": 137,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4360,8 +4433,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 140,
-   "of": 2038,
+   "rank": 136,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4413,8 +4486,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 139,
-   "of": 2038,
+   "rank": 135,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4460,8 +4533,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 138,
-   "of": 2038,
+   "rank": 134,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4506,8 +4579,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 137,
-   "of": 2038,
+   "rank": 133,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4555,8 +4628,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 136,
-   "of": 2038,
+   "rank": 132,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4603,8 +4676,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 135,
-   "of": 2038,
+   "rank": 131,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4654,8 +4727,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 134,
-   "of": 2038,
+   "rank": 130,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -4702,8 +4775,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 133,
-   "of": 2038,
+   "rank": 129,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4747,8 +4820,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 132,
-   "of": 2038,
+   "rank": 128,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4794,8 +4867,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 131,
-   "of": 2038,
+   "rank": 127,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4844,8 +4917,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 130,
-   "of": 2038,
+   "rank": 126,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4857,6 +4930,57 @@
    "code_url": null,
    "org": null,
    "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.15170",
+   "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+   "authors": [
+    "Boyuan Sun",
+    "Xin Liu",
+    "Bo-Wen Yin",
+    "Modi Jin",
+    "Derek Li",
+    "Bryan Dai",
+    "Chi Liu"
+   ],
+   "abstract": "Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near the normalization floor until a later context-mixing block. The value of the current-token gate organizes this split. A SiLU or linear gate closes as the input shrinks, blocks the historical context and amplifies the gradient, whereas a sigmoid gate stays half open and recovers at once, a pattern that holds across all four readout operators we test. Restoring the forward gate value removes up to twenty orders of magnitude of the amplification, against at most five for cutting its derivative. Because a visual feature enters the shared decoder at an image-dependent position, the same collapse also decides how the gradient returns to the visual connector and to the language decoder that reads it.",
+   "url": "https://arxiv.org/abs/2612.15170",
+   "pdf_url": "https://arxiv.org/pdf/2612.15170",
+   "submitted": "2026-12-09",
+   "arxiv_categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "categories": [
+    "llms"
+   ],
+   "source": "arXiv + HuggingFace",
+   "hf_upvotes": 3,
+   "score": 8,
+   "score_parts": {
+    "upvotes": 6.0,
+    "lab": 2.5
+   },
+   "evidence": {
+    "code": false,
+    "upvotes": 3,
+    "lab": "IQuest"
+   },
+   "claims": null,
+   "rank": 48,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Trending on HF"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": "IQuest",
+   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68c80cc3a1ca9a73c17d29f7/pjOEigZuk_UQ4dqyS482V.png",
    "first_seen": "2026-12-12"
   },
   {
@@ -4891,8 +5015,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 129,
-   "of": 2038,
+   "rank": 125,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4941,8 +5065,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 128,
-   "of": 2038,
+   "rank": 124,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -4988,8 +5112,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 127,
-   "of": 2038,
+   "rank": 123,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5030,8 +5154,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 126,
-   "of": 2038,
+   "rank": 122,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5081,8 +5205,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 125,
-   "of": 2038,
+   "rank": 121,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5129,8 +5253,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 124,
-   "of": 2038,
+   "rank": 120,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5177,8 +5301,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 123,
-   "of": 2038,
+   "rank": 119,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5225,8 +5349,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 122,
-   "of": 2038,
+   "rank": 118,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5277,8 +5401,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 121,
-   "of": 2038,
+   "rank": 117,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5327,8 +5451,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 120,
-   "of": 2038,
+   "rank": 116,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5372,8 +5496,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 119,
-   "of": 2038,
+   "rank": 115,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5421,8 +5545,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 118,
-   "of": 2038,
+   "rank": 114,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5470,8 +5594,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 117,
-   "of": 2038,
+   "rank": 113,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5523,8 +5647,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 116,
-   "of": 2038,
+   "rank": 112,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5569,8 +5693,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 115,
-   "of": 2038,
+   "rank": 111,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5613,8 +5737,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 114,
-   "of": 2038,
+   "rank": 110,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5661,8 +5785,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 113,
-   "of": 2038,
+   "rank": 109,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5713,8 +5837,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 112,
-   "of": 2038,
+   "rank": 108,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5759,8 +5883,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 111,
-   "of": 2038,
+   "rank": 107,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5811,8 +5935,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 110,
-   "of": 2038,
+   "rank": 106,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5857,8 +5981,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 109,
-   "of": 2038,
+   "rank": 105,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -5901,8 +6025,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 108,
-   "of": 2038,
+   "rank": 104,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5950,8 +6074,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 107,
-   "of": 2038,
+   "rank": 103,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -5996,8 +6120,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 106,
-   "of": 2038,
+   "rank": 102,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6044,8 +6168,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 105,
-   "of": 2038,
+   "rank": 101,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6090,8 +6214,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 104,
-   "of": 2038,
+   "rank": 100,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6140,8 +6264,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 103,
-   "of": 2038,
+   "rank": 99,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6194,8 +6318,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 102,
-   "of": 2038,
+   "rank": 98,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6242,8 +6366,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 101,
-   "of": 2038,
+   "rank": 97,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6289,8 +6413,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 100,
-   "of": 2038,
+   "rank": 96,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6336,8 +6460,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 99,
-   "of": 2038,
+   "rank": 95,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6383,8 +6507,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 98,
-   "of": 2038,
+   "rank": 94,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6432,8 +6556,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 97,
-   "of": 2038,
+   "rank": 93,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6474,8 +6598,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 96,
-   "of": 2038,
+   "rank": 92,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6528,8 +6652,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 95,
-   "of": 2038,
+   "rank": 91,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6587,8 +6711,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 94,
-   "of": 2038,
+   "rank": 90,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6632,8 +6756,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 93,
-   "of": 2038,
+   "rank": 89,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6686,8 +6810,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 92,
-   "of": 2038,
+   "rank": 88,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6731,8 +6855,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 91,
-   "of": 2038,
+   "rank": 87,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -6786,8 +6910,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 89,
-   "of": 2038,
+   "rank": 85,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6839,8 +6963,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 88,
-   "of": 2038,
+   "rank": 84,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6886,8 +7010,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 87,
-   "of": 2038,
+   "rank": 83,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6936,8 +7060,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 86,
-   "of": 2038,
+   "rank": 82,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -6985,8 +7109,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 85,
-   "of": 2038,
+   "rank": 81,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7034,8 +7158,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 84,
-   "of": 2038,
+   "rank": 80,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7083,8 +7207,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 83,
-   "of": 2038,
+   "rank": 79,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7132,8 +7256,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 82,
-   "of": 2038,
+   "rank": 78,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7182,8 +7306,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 90,
-   "of": 2038,
+   "rank": 86,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7228,8 +7352,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 81,
-   "of": 2038,
+   "rank": 77,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7277,8 +7401,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 80,
-   "of": 2038,
+   "rank": 76,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7324,8 +7448,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 79,
-   "of": 2038,
+   "rank": 75,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7375,8 +7499,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 78,
-   "of": 2038,
+   "rank": 74,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7420,8 +7544,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 77,
-   "of": 2038,
+   "rank": 73,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7468,8 +7592,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 76,
-   "of": 2038,
+   "rank": 72,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7516,8 +7640,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 75,
-   "of": 2038,
+   "rank": 71,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7566,8 +7690,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 74,
-   "of": 2038,
+   "rank": 70,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7612,8 +7736,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 73,
-   "of": 2038,
+   "rank": 69,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7659,8 +7783,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 72,
-   "of": 2038,
+   "rank": 68,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7704,8 +7828,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 71,
-   "of": 2038,
+   "rank": 67,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7749,8 +7873,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 70,
-   "of": 2038,
+   "rank": 66,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7796,8 +7920,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 69,
-   "of": 2038,
+   "rank": 65,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7846,8 +7970,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 68,
-   "of": 2038,
+   "rank": 64,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -7894,8 +8018,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 67,
-   "of": 2038,
+   "rank": 63,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7943,8 +8067,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 66,
-   "of": 2038,
+   "rank": 62,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -7987,8 +8111,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 65,
-   "of": 2038,
+   "rank": 61,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -8032,8 +8156,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 64,
-   "of": 2038,
+   "rank": 60,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -8080,8 +8204,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 63,
-   "of": 2038,
+   "rank": 59,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8131,8 +8255,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 62,
-   "of": 2038,
+   "rank": 58,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -8179,8 +8303,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 61,
-   "of": 2038,
+   "rank": 57,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -8229,8 +8353,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 60,
-   "of": 2038,
+   "rank": 56,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8281,8 +8405,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 59,
-   "of": 2038,
+   "rank": 55,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8331,8 +8455,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 58,
-   "of": 2038,
+   "rank": 54,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8377,8 +8501,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 57,
-   "of": 2038,
+   "rank": 53,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -8424,8 +8548,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 56,
-   "of": 2038,
+   "rank": 52,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released"
@@ -8475,8 +8599,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 55,
-   "of": 2038,
+   "rank": 51,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8524,8 +8648,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 54,
-   "of": 2038,
+   "rank": 50,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8572,252 +8696,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 53,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.12232",
-   "title": "Anomaly-Distilled Lightweight Transformers for Visual Anomaly Detection",
-   "authors": [
-    "Ximiao Zhang",
-    "Min Xu",
-    "Zheng Zhang",
-    "Xiuzhuang Zhou"
-   ],
-   "abstract": "Existing visual anomaly detection methods rely heavily on the strong representational capabilities of pretrained vision models. However, the high-dimensional feature representations of these models incur substantial computational overhead, hindering their practical deployment in real-world scenarios with stringent cost-efficiency constraints. In this work, we focus on compact feature representation learning for visual anomaly detection. Specifically, we propose an anomaly representation learning pipeline comprising two key components: Hierarchical Multi-Anchor Distillation and Anomaly-Aware Supervised Refinement. The proposed pipeline transfers multi-scale anomaly representations from large-scale pretrained models to low-dimensional lightweight backbones, while injecting general anomaly knowledge across multiple domains, thereby substantially improving computational efficiency while preserving powerful discriminative capability for anomaly detection. Based on this pipeline, we develop ADiT, a family of lightweight Anomaly-Distilled Transformer backbones. Each backbone in the ADiT family contains fewer than 10M parameters and achieves high-speed inference at over 100 FPS with an input resolution of 512$\\times$512. ADiT matches the anomaly detection performance of large-scale pretrained models on both industrial and medical benchmarks, and demonstrates consistent effectiveness across multi-class, single-class, and few-shot settings, making it particularly suitable for deployment in resource-constrained environments. The code is available at https://github.com/cnulab/ADiT.",
-   "url": "https://arxiv.org/abs/2612.12232",
-   "pdf_url": "https://arxiv.org/pdf/2612.12232",
-   "submitted": "2026-12-08",
-   "arxiv_categories": [
-    "cs.CV"
-   ],
-   "categories": [
-    "safety-privacy",
-    "computer-vision"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
-   "rank": 52,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.12176",
-   "title": "SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance",
-   "authors": [
-    "Hongxuan Liu",
-    "Mrunali Manjrekar",
-    "Runzhong Wang",
-    "Connor W. Coley"
-   ],
-   "abstract": "Synthetic data can reduce reliance on scarce experimental annotations but naively increasing its volume does not guarantee that it improves model performance. This is pronounced for structural elucidation from tandem mass spectra, where high-quality experimental annotation is limited and spectral simulators remain imperfect. We introduce SOUR, a framework for scaling synthetic supervision at training and/or test time by tailoring it to experimental evidence and accommodating imperfect simulations. We use forward simulation to select synthetic examples relevant to experimental spectra of interest and construct virtual refinement trajectories. In training, this supervision supports spectral encoder adaptation and teaches an autoregressive generator to interpret imperfect fingerprints and revise candidate structures. At test time, observed spectra guide query-specific adaptation, while comparisons with newly simulated spectra provide feedback for iterative correction. Our empirical study supports a general strategy for synthetic-data scaling whose benefits transfer across model architectures. On public benchmarks for mass spectrum-based structure elucidation, SOUR-full achieves state-of-the-art identification accuracy, substantially outperforming prior models. These results highlight a novel strategy for how imperfect forward simulation can find useful synthetic supervision around an unlabeled observation of interest to guide model adaptation and correction both at train and test time. SOUR code is publicly available at https://github.com/coleygroup/SOUR.",
-   "url": "https://arxiv.org/abs/2612.12176",
-   "pdf_url": "https://arxiv.org/pdf/2612.12176",
-   "submitted": "2026-12-07",
-   "arxiv_categories": [
-    "cs.LG",
-    "q-bio.QM"
-   ],
-   "categories": [
-    "llms",
-    "alignment"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
-   "rank": 51,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.12107",
-   "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
-   "authors": [
-    "Yuqing Liu",
-    "Huiyuan Chen",
-    "Jingru Cheng",
-    "Geo Zhang",
-    "Philip S. Yu"
-   ],
-   "abstract": "Scaling sequential recommenders through deeper stacks increases computational depth and parameter count together, raising the question of how much independent parameterization is needed to preserve recommendation performance. We introduce RecScale, a framework that combines recursive parameter sharing with depth-specific low-rank specialization, decoupling computational depth from the number of independent encoder blocks. We instantiate RecScale on attention-based HSTU and state-space Mamba-2 encoders, jointly training shared weights and adapters from scratch. Experiments on four Amazon datasets show that, at a matched effective depth of 16, sharing two blocks across eight loop iterations reduces encoder parameters by approximately 87.5%, with average relative performance losses of approximately 3-4%. Adding depth-specific specialization narrows HSTU's average NDCG@10 loss to 0.94% and yields a 1.50% gain for Mamba-2, while retaining encoder parameter reductions of at least 57.7% and 59.0%, respectively. Further analyses characterize how shared block count, adapter rank, computational depth, and loop strategy shape this trade-off. These findings show that stacking less and looping more offers a parameter-efficient alternative to independent depth expansion. Our code is available at https://github.com/KevinC2015/RecScale",
-   "url": "https://arxiv.org/abs/2612.12107",
-   "pdf_url": "https://arxiv.org/pdf/2612.12107",
-   "submitted": "2026-12-07",
-   "arxiv_categories": [
-    "cs.IR",
-    "cs.LG"
-   ],
-   "categories": [
-    "efficient-ai"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
-   "rank": 50,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.12003",
-   "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
-   "authors": [
-    "Elyas Heidari",
-    "Mohammad Tinati",
-    "Darui Jin",
-    "Vahid Balazadeh-Meresht",
-    "Domenico Calafato",
-    "Oliver Stegle",
-    "Moritz Gerstung"
-   ],
-   "abstract": "Biology is organized at nested spatial scales, from molecules to cells to multicellular neighborhoods. Imaging-based spatial transcriptomics (iST) captures all these scales in a single experiment, measuring up to billions of transcripts, each with its gene identity and sub-micrometer position. Existing foundation models typically pool transcripts into predefined units before learning, tying the representation to the scale of those units and obscuring the molecular organization within them. We introduce tissue embedding fields, which encode local and broader tissue context in a unit vector at each measured transcript. A region of any size or shape is represented by summing and normalizing the vectors of its transcripts. The tissue is therefore encoded once, and the spatial unit of analysis is chosen at query time. To compute such fields at billion-transcript scale, we introduce Laminar, a local-to-global encoder whose interaction cost grows linearly with transcript count. Self-supervised training combines multi-scale joint-embedding prediction with a second objective that predicts relative transcript abundances. We pretrain Laminar on 22.2 billion transcripts from 632 public iST sections (96.8 million cells). We evaluate the frozen encoder alongside 14 other methods on seven transfer tasks spanning cell, multicellular and tissue-core scales. Tissue embedding fields learned with attention blocks from three other spatial Transformer architectures are each rated above every published method by Elo, and Laminar is rated highest. Models pretrained on cells or cell neighborhoods typically perform best at their own scale, and each ranks 12th or lower on at least one task. Laminar has the best mean rank and is the only method in the top three on all seven. Code: https://github.com/gerstung-lab/laminar Weights: https://huggingface.co/Elihei/laminar-b Website: https://elihei2.github.io/laminar",
-   "url": "https://arxiv.org/abs/2612.12003",
-   "pdf_url": "https://arxiv.org/pdf/2612.12003",
-   "submitted": "2026-12-07",
-   "arxiv_categories": [
-    "cs.AI",
-    "q-bio.GN"
-   ],
-   "categories": [
-    "ai-science"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
    "rank": 49,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.11982",
-   "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-   "authors": [
-    "Huanming Shen",
-    "Mengyao Xu",
-    "Jiahao Wang",
-    "Yifan Zhang",
-    "Hongtao Chen",
-    "Chen Lin",
-    "Peilin LI",
-    "Ziwei Yuan",
-    "Yongwei Wu",
-    "Mingxing Zhang"
-   ],
-   "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
-   "url": "https://arxiv.org/abs/2612.11982",
-   "pdf_url": "https://arxiv.org/pdf/2612.11982",
-   "submitted": "2026-12-07",
-   "arxiv_categories": [
-    "cs.CL"
-   ],
-   "categories": [
-    "reasoning-agents",
-    "llms"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
-   "rank": 48,
-   "of": 2038,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Code released",
@@ -8833,98 +8713,39 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "2612.11922",
-   "title": "Harmony without Uniformity: Towards Weight-Free Multi-Reward Reinforcement Learning",
+   "id": "2612.16034",
+   "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
    "authors": [
-    "Xu Ma",
-    "Yitian Zhang",
-    "Xiaohang Zhan",
-    "Yilin Wang",
-    "Ding Liu",
-    "Yuqian Zhou",
-    "Difan Liu",
-    "Yiqun Mei",
-    "Zihan Wang",
-    "Songtao Xu",
-    "Yun Fu"
+    "Guanqun Yang",
+    "Jiangrui Zheng",
+    "Yingming Zhou",
+    "Xueqing Liu"
    ],
-   "abstract": "Rewards can harmonize without uniformity. Multi-reward Reinforcement Learning (RL) has become an essential post-training stage for frontier models. A common assumption behind current methods is that rewards can be exchanged through weights, converting a multi-reward learning problem into a single-reward one by a weighted summation of (normalized) rewards. While simple, we challenge such an assumption behind. First, rewards resist uniformity, as their entanglement complicates optimal weighting. Second, harmony is not a trade, demanding simultaneous improvement across all rewards. Third, uniformity breaks harmony, as it allows easily optimized rewards to dominate. In this work, we propose a weight-free multi-reward RL method, Harmony. Rather than combining rewards into scalar, Harmony judges each sample by the region of reward space it dominates, and trains the policy to enlarge this dominance volume. The rewards are never made uniform, yet they move in harmony. Requiring no weights, Harmony is bounded by the weakest reward, dynamically emphasizing the rewards on which each sample ranks lowest among its peers in each iteration. Furthermore, we empower Harmony with a Lagrangian constraint without hand-set weights to meet real-world scenarios that have detailed reward requirements, such as OCR in image generation. Experiments across various text-to-image tasks and RL algorithms demonstrate that Harmony outperforms strong baselines and can steer a reward toward a specified target when required. Experiments on language models further show its generalization ability. Code is available at https://github.com/ma-xu/Harmony.",
-   "url": "https://arxiv.org/abs/2612.11922",
-   "pdf_url": "https://arxiv.org/pdf/2612.11922",
-   "submitted": "2026-12-07",
-   "arxiv_categories": [
-    "cs.CV",
-    "cs.LG"
-   ],
-   "categories": [
-    "llms",
-    "generative-ai"
-   ],
-   "source": "arXiv",
-   "hf_upvotes": 0,
-   "score": 8,
-   "score_parts": {
-    "code": 8
-   },
-   "evidence": {
-    "code": true,
-    "upvotes": 0
-   },
-   "claims": null,
-   "rank": 47,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Code released",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.15170",
-   "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
-   "authors": [
-    "Boyuan Sun",
-    "Xin Liu",
-    "Bo-Wen Yin",
-    "Modi Jin",
-    "Derek Li",
-    "Bryan Dai",
-    "Chi Liu"
-   ],
-   "abstract": "Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near the normalization floor until a later context-mixing block. The value of the current-token gate organizes this split. A SiLU or linear gate closes as the input shrinks, blocks the historical context and amplifies the gradient, whereas a sigmoid gate stays half open and recovers at once, a pattern that holds across all four readout operators we test. Restoring the forward gate value removes up to twenty orders of magnitude of the amplification, against at most five for cutting its derivative. Because a visual feature enters the shared decoder at an image-dependent position, the same collapse also decides how the gradient returns to the visual connector and to the language decoder that reads it.",
-   "url": "https://arxiv.org/abs/2612.15170",
-   "pdf_url": "https://arxiv.org/pdf/2612.15170",
+   "abstract": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full history of its repositories. We present GitHubAD, a test collection that freezes the default-branch history of the 2,816 repositories of 8,401 CVEs. It releases vectors for 15,394,045 commits, keyword scores, a candidate shortlist per CVE, six archived runs, and corpus audits. With these files, methods can be compared on identical inputs without cloning a repository or encoding a commit. A human label check of 218 CVE-commit pairs estimates that 92.28% of recorded fix commits fix their CVE. On all 8,401 CVEs, the state-of-the-art PatchHolmes method ranks a recorded fix first for 64.27% of CVEs, although its first-phase shortlist holds one for 93.86%. Five of the six runs also fail more often in repositories with more than 5,000 commits, the long histories that capped collections shorten. Data and code are available at https://doi.org/10.5281/zenodo.23753278.",
+   "url": "https://arxiv.org/abs/2612.16034",
+   "pdf_url": "https://arxiv.org/pdf/2612.16034",
    "submitted": "2026-12-09",
    "arxiv_categories": [
-    "cs.AI",
-    "cs.LG"
+    "cs.CR",
+    "cs.IR",
+    "cs.SE"
    ],
    "categories": [
-    "llms"
+    "code-ai"
    ],
-   "source": "arXiv + HuggingFace",
-   "hf_upvotes": 2,
-   "score": 7,
+   "source": "HuggingFace",
+   "hf_upvotes": 3,
+   "score": 6,
    "score_parts": {
-    "upvotes": 4.8,
-    "lab": 2.5
+    "upvotes": 6.0
    },
    "evidence": {
     "code": false,
-    "upvotes": 2,
-    "lab": "IQuest"
+    "upvotes": 3
    },
    "claims": null,
-   "rank": 171,
-   "of": 2038,
+   "rank": 167,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Trending on HF"
@@ -8934,8 +8755,8 @@
    "summary": null,
    "curator": null,
    "code_url": null,
-   "org": "IQuest",
-   "org_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/68c80cc3a1ca9a73c17d29f7/pjOEigZuk_UQ4dqyS482V.png",
+   "org": null,
+   "org_avatar": null,
    "first_seen": "2026-12-12"
   },
   {
@@ -8968,8 +8789,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 192,
-   "of": 2038,
+   "rank": 186,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9022,8 +8843,8 @@
     "lab": "Google DeepMind"
    },
    "claims": null,
-   "rank": 191,
-   "of": 2038,
+   "rank": 185,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Google DeepMind"
@@ -9066,8 +8887,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 190,
-   "of": 2038,
+   "rank": 184,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9118,8 +8939,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 189,
-   "of": 2038,
+   "rank": 183,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9193,8 +9014,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 188,
-   "of": 2038,
+   "rank": 182,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9241,8 +9062,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 187,
-   "of": 2038,
+   "rank": 181,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9287,8 +9108,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 186,
-   "of": 2038,
+   "rank": 180,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9332,8 +9153,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 185,
-   "of": 2038,
+   "rank": 179,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9385,8 +9206,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 184,
-   "of": 2038,
+   "rank": 178,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9434,8 +9255,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 183,
-   "of": 2038,
+   "rank": 177,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9487,8 +9308,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 182,
-   "of": 2038,
+   "rank": 176,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9535,8 +9356,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 181,
-   "of": 2038,
+   "rank": 175,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9579,8 +9400,8 @@
     "lab": "Google"
    },
    "claims": null,
-   "rank": 179,
-   "of": 2038,
+   "rank": 173,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Google"
@@ -9628,8 +9449,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 178,
-   "of": 2038,
+   "rank": 172,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face"
@@ -9678,8 +9499,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 177,
-   "of": 2038,
+   "rank": 171,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9766,8 +9587,8 @@
     "lab": "MiniMax"
    },
    "claims": null,
-   "rank": 180,
-   "of": 2038,
+   "rank": 174,
+   "of": 1848,
    "judge": null,
    "badges": [
     "MiniMax"
@@ -9811,8 +9632,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 176,
-   "of": 2038,
+   "rank": 170,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9855,8 +9676,8 @@
     "lab": "Tsinghua University"
    },
    "claims": null,
-   "rank": 175,
-   "of": 2038,
+   "rank": 169,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Tsinghua University"
@@ -9907,8 +9728,8 @@
     "lab": "Hugging Face"
    },
    "claims": null,
-   "rank": 174,
-   "of": 2038,
+   "rank": 168,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Hugging Face",
@@ -9920,153 +9741,6 @@
    "curator": null,
    "code_url": null,
    "org": "Hugging Face",
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.16034",
-   "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
-   "authors": [
-    "Guanqun Yang",
-    "Jiangrui Zheng",
-    "Yingming Zhou",
-    "Xueqing Liu"
-   ],
-   "abstract": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full history of its repositories. We present GitHubAD, a test collection that freezes the default-branch history of the 2,816 repositories of 8,401 CVEs. It releases vectors for 15,394,045 commits, keyword scores, a candidate shortlist per CVE, six archived runs, and corpus audits. With these files, methods can be compared on identical inputs without cloning a repository or encoding a commit. A human label check of 218 CVE-commit pairs estimates that 92.28% of recorded fix commits fix their CVE. On all 8,401 CVEs, the state-of-the-art PatchHolmes method ranks a recorded fix first for 64.27% of CVEs, although its first-phase shortlist holds one for 93.86%. Five of the six runs also fail more often in repositories with more than 5,000 commits, the long histories that capped collections shorten. Data and code are available at https://doi.org/10.5281/zenodo.23753278.",
-   "url": "https://arxiv.org/abs/2612.16034",
-   "pdf_url": "https://arxiv.org/pdf/2612.16034",
-   "submitted": "2026-12-09",
-   "arxiv_categories": [
-    "cs.CR",
-    "cs.IR",
-    "cs.SE"
-   ],
-   "categories": [
-    "code-ai"
-   ],
-   "source": "HuggingFace",
-   "hf_upvotes": 2,
-   "score": 5,
-   "score_parts": {
-    "upvotes": 4.8
-   },
-   "evidence": {
-    "code": false,
-    "upvotes": 2
-   },
-   "claims": null,
-   "rank": 173,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Trending on HF"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2611.36977",
-   "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
-   "authors": [
-    "Tianle Chen",
-    "Yuwen Tan",
-    "Wenqi Wang",
-    "Lingxiao Li",
-    "Jike Zhong",
-    "Jean Huang",
-    "Pushkar Singh"
-   ],
-   "abstract": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen forensic features onto a subspace that separates registered generators and averages them into one fingerprint per set. We use outputs processed in the same way as the test set to center the fingerprint and calibrate the threshold for flagging unseen generators. On sets of 8 images, LineagePrint separates 29 unseen models from 12 registered generators with an AUROC of 0.89 across ten processing pipelines. The strongest out-of-distribution baseline reaches 0.82 with the same set averaging and centering. LineagePrint also outperforms the baselines on a second image dataset and on speech across codecs, and the false-alarm rate stays close to the target. Light descendants and weight merges are often attributed to their base model, while heavy style fine-tunes rarely are. Using the distance to a base model's fingerprint, we verify family membership for 25 documented relatives with an AUROC of 0.92. Models with the same architecture can have different fingerprints: Playground v2, trained from scratch on the SDXL architecture, is as far from SDXL as from SD1 and SD2. Changing only the decoder switches the attribution from SD1 to SD2. By contrast, SDXL, FLUX.1, and SD3.5 are still attributed to their original families when they use another family's autoencoder.",
-   "url": "https://arxiv.org/abs/2611.36977",
-   "pdf_url": "https://arxiv.org/pdf/2611.36977",
-   "submitted": "2026-11-26",
-   "arxiv_categories": [
-    "cs.CV"
-   ],
-   "categories": [
-    "generative-ai"
-   ],
-   "source": "HuggingFace",
-   "hf_upvotes": 2,
-   "score": 5,
-   "score_parts": {
-    "upvotes": 4.8
-   },
-   "evidence": {
-    "code": false,
-    "upvotes": 2
-   },
-   "claims": null,
-   "rank": 172,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Trending on HF"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
-   "org_avatar": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "2612.11580",
-   "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
-   "authors": [
-    "Shigui Li",
-    "Jian Xu",
-    "Wei Chen",
-    "Junmei Yang",
-    "Fei Wang",
-    "Daiguo Zhou",
-    "Delu Zeng"
-   ],
-   "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions. It then integrates this drift with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition, calibrating the noise scale from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with SiT-XL/2, SADrift cuts 10-NFE Euler FID from 8.35 to 3.82 and reaches 2.00 with 20-step Heun2 (vs.\\ 2.06 at 250 steps). It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
-   "url": "https://arxiv.org/abs/2612.11580",
-   "pdf_url": "https://arxiv.org/pdf/2612.11580",
-   "submitted": "2026-12-08",
-   "arxiv_categories": [
-    "cs.LG",
-    "cs.CV",
-    "stat.ML"
-   ],
-   "categories": [
-    "generative-ai",
-    "efficient-ai"
-   ],
-   "source": "HuggingFace",
-   "hf_upvotes": 1,
-   "score": 3,
-   "score_parts": {
-    "upvotes": 3.0
-   },
-   "evidence": {
-    "code": false,
-    "upvotes": 1
-   },
-   "claims": null,
-   "rank": 193,
-   "of": 2038,
-   "judge": null,
-   "badges": [
-    "Trending on HF",
-    "Interdisciplinary"
-   ],
-   "featured": false,
-   "slot": null,
-   "summary": null,
-   "curator": null,
-   "code_url": null,
-   "org": null,
    "org_avatar": null,
    "first_seen": "2026-12-12"
   },
@@ -10106,8 +9780,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 2038,
-   "of": 2038,
+   "rank": 1848,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Interdisciplinary"
@@ -10152,8 +9826,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 2037,
-   "of": 2038,
+   "rank": 1847,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Interdisciplinary"
@@ -10202,8 +9876,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 2035,
-   "of": 2038,
+   "rank": 1845,
+   "of": 1848,
    "judge": null,
    "badges": [],
    "featured": false,
@@ -10251,8 +9925,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 2036,
-   "of": 2038,
+   "rank": 1846,
+   "of": 1848,
    "judge": null,
    "badges": [
     "Interdisciplinary"
@@ -10305,8 +9979,8 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 2034,
-   "of": 2038,
+   "rank": 1844,
+   "of": 1848,
    "judge": null,
    "badges": [],
    "featured": false,
@@ -10350,8 +10024,305 @@
     "upvotes": 0
    },
    "claims": null,
-   "rank": 2033,
-   "of": 2038,
+   "rank": 1843,
+   "of": 1848,
+   "judge": null,
+   "badges": [],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.17333",
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "authors": [
+    "Jiacheng Zhu",
+    "Yuxiang Wei",
+    "Fred Zhang",
+    "Kilian Lieret",
+    "John Yang",
+    "Yichuan Wang",
+    "Zhifei Li",
+    "Andy Su",
+    "Dinghuai Zhang",
+    "Pengcheng Yin",
+    "Yi Zhang",
+    "Yining Yang",
+    "Chao Zhou",
+    "Chen Liang",
+    "JX Lin",
+    "Joseph E. Gonzalez",
+    "Matei Zaharia",
+    "Tri Dao",
+    "Naila Murray",
+    "Luke Zettlemoyer",
+    "Tianhe Yu",
+    "Zhiqing Sun",
+    "Madian Khabsa",
+    "Siqi Zuo",
+    "Rui Hou"
+   ],
+   "abstract": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+   "url": "https://arxiv.org/abs/2612.17333",
+   "pdf_url": "https://arxiv.org/pdf/2612.17333",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.AI"
+   ],
+   "categories": [
+    "llms",
+    "alignment",
+    "reasoning-agents"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 0,
+   "score_parts": null,
+   "evidence": {
+    "code": false,
+    "upvotes": 0
+   },
+   "claims": null,
+   "rank": 1842,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.17331",
+   "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+   "authors": [
+    "Clinton Enwerem",
+    "John S. Baras",
+    "Calin Belta"
+   ],
+   "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+   "url": "https://arxiv.org/abs/2612.17331",
+   "pdf_url": "https://arxiv.org/pdf/2612.17331",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.RO",
+    "eess.SY",
+    "math.OC"
+   ],
+   "categories": [
+    "other-ml"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 0,
+   "score_parts": null,
+   "evidence": {
+    "code": false,
+    "upvotes": 0
+   },
+   "claims": null,
+   "rank": 1841,
+   "of": 1848,
+   "judge": null,
+   "badges": [],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.17326",
+   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+   "authors": [
+    "Nataliya Kosmyna",
+    "Eugene Hauptmann",
+    "Diane Balallo",
+    "Pattie Maes"
+   ],
+   "abstract": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process information splintered starting with the first songs, cave paintings and all the way to the written books, calculators, websites, mobile phones, Large Language Models (LLMs), Brain-Computer Interfaces (BCIs). This work addresses the spectrum of cognitive abilities impacted by use of multitude of our current and future technologies, providing the summary for future cognitive anthropologists to dig deeper. We offer a multidimensional framework to map the impact on human cognition in temporal, attentional, augmentation, diminishment, and other dimensions. Our framework builds upon analysis of over 160 papers and provides an overview of each tool in the proposed framework and its cognitive impact on each age group. Finally, we introduce KChart interactive tool to be able to track the impact on the human cognition and differentiate between multiple tools.",
+   "url": "https://arxiv.org/abs/2612.17326",
+   "pdf_url": "https://arxiv.org/pdf/2612.17326",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.HC",
+    "cs.AI"
+   ],
+   "categories": [
+    "llms"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 0,
+   "score_parts": null,
+   "evidence": {
+    "code": false,
+    "upvotes": 0
+   },
+   "claims": null,
+   "rank": 1840,
+   "of": 1848,
+   "judge": null,
+   "badges": [],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.17324",
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+   "authors": [
+    "Jieneng Chen",
+    "Ruihong Shen",
+    "Chengxin Qian",
+    "Evans Han",
+    "Haowen Zhou",
+    "Sean Wu",
+    "Joshua B. Tenenbaum",
+    "Zhanpeng He",
+    "James Zou",
+    "Jiajun Wu"
+   ],
+   "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
+   "url": "https://arxiv.org/abs/2612.17324",
+   "pdf_url": "https://arxiv.org/pdf/2612.17324",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "categories": [
+    "reasoning-agents",
+    "safety-privacy"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 0,
+   "score_parts": null,
+   "evidence": {
+    "code": false,
+    "upvotes": 0
+   },
+   "claims": null,
+   "rank": 1839,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.17323",
+   "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+   "authors": [
+    "Deheng Zhang",
+    "Letian Shi",
+    "Sayan Deb Sarkar",
+    "Runyi Yang",
+    "Yuqian Fu",
+    "Lei Sun",
+    "Kanzhi Wu",
+    "Luc Van Gool",
+    "Ajad Chhatkuli",
+    "Danda Pani Paudel"
+   ],
+   "abstract": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for learning task-driven 3D evidence grounding and spatial question answering by reasoning on the same geometric evidence. Our approach decomposes spatial question answering into two stages. First, the vision-language model (VLM) predicts task-driven object instances as frame-wise oriented 3D bounding boxes. Using estimated camera poses, these predictions are aligned and fused into a shared reference coordinate frame. Second, the VLM answers the question based on both the video and the predicted 3D evidence. We supervise evidence grounding and evidence-conditioned spatial reasoning with stage-specific objectives. For evidence grounding, we combine structured-output supervision with a multi-view reprojection objective that enforces geometric consistency across views. For question answering, we distill geometric computation rules into the answering VLM through chain-of-thought (CoT) supervision, and generate response from the video, question, and boxes. Compared with a direct-answer-only baseline, our model improves performance by 13.1 points on ReVSI. By directly supervising the 3D evidence underlying spatial answers, Thinking with Spatial Evidence teaches models not only to predict the correct answer, but also to identify and reason from the spatial evidence. Our code, checkpoints will be publicly available. Project page: https://insait-institute.github.io/EvidenceThinker/",
+   "url": "https://arxiv.org/abs/2612.17323",
+   "pdf_url": "https://arxiv.org/pdf/2612.17323",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.CV"
+   ],
+   "categories": [
+    "multimodal",
+    "computer-vision",
+    "reasoning-agents"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 0,
+   "score_parts": null,
+   "evidence": {
+    "code": false,
+    "upvotes": 0
+   },
+   "claims": null,
+   "rank": 1838,
+   "of": 1848,
+   "judge": null,
+   "badges": [
+    "Interdisciplinary"
+   ],
+   "featured": false,
+   "slot": null,
+   "summary": null,
+   "curator": null,
+   "code_url": null,
+   "org": null,
+   "org_avatar": null,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "2612.17322",
+   "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+   "authors": [
+    "Yulun Zhang",
+    "Ren-jian Wang",
+    "Zixiang Jiang",
+    "Haopu Shang",
+    "Shishen Lin",
+    "Chao Qian"
+   ],
+   "abstract": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land. Importantly, there are trade-offs between the storage capacity and throughput, because a larger storage capacity creates more obstacles for robots, complicating the multi-robot coordination and potentially reducing throughput. In this paper, we generalize the state-of-the-art single-objective layout optimization methods based on Quality Diversity (QD) algorithms to multiple objectives, where we optimize for a Pareto front (PF) of throughput and storage capacity. We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes. We additionally present a Mixed Integer Linear Programming Solver (MILP) that enforces the optimized layout to be biconnected, which helps the downstream coordination algorithm move the robots more effectively. Our code will be publicly available upon acceptance.",
+   "url": "https://arxiv.org/abs/2612.17322",
+   "pdf_url": "https://arxiv.org/pdf/2612.17322",
+   "submitted": "2026-12-10",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.NE"
+   ],
+   "categories": [
+    "other-ml"
+   ],
+   "source": "arXiv",
+   "hf_upvotes": 0,
+   "score": 0,
+   "score_parts": null,
+   "evidence": {
+    "code": false,
+    "upvotes": 0
+   },
+   "claims": null,
+   "rank": 1837,
+   "of": 1848,
    "judge": null,
    "badges": [],
    "featured": false,

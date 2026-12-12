@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-11T18:36:18.155083+00:00",
+ "generated_at": "2026-12-12T01:31:37.564728+00:00",
  "papers": {
   "2609.27461": {
    "authors_found": null,
@@ -818,6 +818,22 @@
    "stars_gain": 69,
    "upvotes": 13
   },
+  "2612.14837": {
+   "authors_found": 5,
+   "fetched": true,
+   "h_index": 3,
+   "hf_datasets": 0,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": true,
+   "repo": "Mohammedkaif2004/Mask_guided_attention",
+   "stars": 0,
+   "stars_gain": 0,
+   "upvotes": 0
+  },
   "2612.14862": {
    "authors_found": null,
    "fetched": true,
@@ -847,6 +863,22 @@
    "license": true,
    "repo": "xll0328/NeurIPS26-ClinStb",
    "stars": 0,
+   "stars_gain": null,
+   "upvotes": 0
+  },
+  "2612.14971": {
+   "authors_found": 5,
+   "fetched": true,
+   "h_index": 5,
+   "hf_datasets": 0,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": false,
+   "repo": "liujianpu/PTFuse",
+   "stars": 1,
    "stars_gain": null,
    "upvotes": 0
   },

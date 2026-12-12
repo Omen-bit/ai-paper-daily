@@ -2447,6 +2447,53 @@
   "date": "2026-12-10",
   "proposed": 0
  },
+ "2612.10785": {
+  "claims": [
+   {
+    "benchmark": "RSI4S-Bench",
+    "metric": "number of research projects",
+    "quote": "RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains.",
+    "result": "48",
+    "task": "evaluate RSI across research projects"
+   }
+  ],
+  "date": "2026-12-12",
+  "proposed": 4
+ },
+ "2612.11116": {
+  "claims": [
+   {
+    "benchmark": "ClickWise",
+    "metric": "instruction-screenshot pairs",
+    "quote": "We introduce ClickWise, a benchmark of 3,473 instruction-screenshot pairs from 97 real applications",
+    "result": "3,473",
+    "task": "Grounding actionability"
+   },
+   {
+    "benchmark": "ClickWise",
+    "metric": "refusal rate",
+    "quote": "the GUI-specialized ones refuse up to 42% of Missing instructions",
+    "result": "42%",
+    "task": "Refusal rate on Missing instructions"
+   },
+   {
+    "benchmark": "ClickWise",
+    "metric": "refusal rate",
+    "quote": "but at most 2% of Blocked or Disabled ones",
+    "result": "2%",
+    "task": "Refusal rate on Blocked or Disabled instructions"
+   },
+   {
+    "benchmark": "ClickWise",
+    "metric": "click accuracy and mean refusal rate",
+    "quote": "raising the average of click accuracy and mean refusal rate from 56.1 to 75.7 across all 15 models",
+    "result": "56.1 to 75.7",
+    "task": "Average click accuracy and mean refusal rate across all 15 models"
+   }
+  ],
+  "date": "2026-12-12",
+  "proposed": 4
+ },
  "2612.11322": {
   "claims": [],
   "date": "2026-12-10",
