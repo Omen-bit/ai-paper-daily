@@ -490,6 +490,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Barcelona Supercomputing Center": {
+  "checked": "2026-12-13",
+  "qid": "Q1580126",
+  "v": 6
+ },
  "Bathys": {
   "checked": "2026-12-01",
   "file": "bathys.png",
@@ -797,6 +802,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "Center for Scalable Data Analytics and Artificial Intelligence": {
+  "checked": "2026-12-13",
+  "file": "center-for-scalable-data-analytics-and-artificial-intelligen.png",
+  "qid": "Q129571902",
+  "source": "website https://scads.ai",
+  "v": 6
+ },
  "Central South University": {
   "checked": "2026-12-12",
   "qid": "Q5061828",
@@ -1030,6 +1042,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Cohere": {
+  "checked": "2026-12-13",
+  "file": "cohere.png",
+  "qid": "Q110363143",
+  "source": "Lobe Icons",
+  "v": 6
  },
  "Collaborative Group": {
   "checked": "2026-12-06",
@@ -1426,6 +1445,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Ewha Womans University": {
+  "checked": "2026-12-13",
+  "file": "ewha-womans-university.png",
+  "qid": "Q41114",
+  "source": "website https://www.ewha.ac.kr/",
+  "v": 6
+ },
  "Fangcun AI": {
   "checked": "2026-11-06",
   "file": "fangcun-ai.png",
@@ -1483,6 +1509,7 @@
   "source": "website https://fo.am",
   "v": 6
  },
+ "Fondazione Bruno Kessler": {},
  "Fordham University": {
   "checked": "2026-11-07",
   "file": "fordham-university.png",
@@ -2175,7 +2202,7 @@
  },
  "Indian Institute of Technology Kharagpur": {},
  "Indian Institute of Technology Madras": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-13",
   "qid": "Q858662",
   "v": 6
  },
@@ -2382,6 +2409,13 @@
   "file": "islamic-university-of-technology.png",
   "qid": "Q660856",
   "source": "website http://www.iutoic-dhaka.edu/",
+  "v": 6
+ },
+ "Istanbul Medipol University": {
+  "checked": "2026-12-13",
+  "file": "istanbul-medipol-university.png",
+  "qid": "Q30253989",
+  "source": "website https://www.medipol.edu.tr/en/",
   "v": 6
  },
  "Italian Institute of Technology": {
@@ -2957,6 +2991,13 @@
   "file": "motif-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "MRC Cognition and Brain Sciences Unit": {
+  "checked": "2026-12-13",
+  "file": "mrc-cognition-and-brain-sciences-unit.png",
+  "qid": "Q5141152",
+  "source": "website http://www.mrc-cbu.cam.ac.uk/",
   "v": 6
  },
  "Maastricht University": {
@@ -3625,6 +3666,11 @@
   "source": "website https://www.neu.edu.cn",
   "v": 6
  },
+ "Northwestern Polytechnical University": {
+  "checked": "2026-12-13",
+  "qid": "Q832550",
+  "v": 6
+ },
  "Northwestern University": {
   "checked": "2026-11-13",
   "file": "northwestern-university.png",
@@ -4231,8 +4277,10 @@
   "v": 6
  },
  "Salesforce": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-13",
+  "file": "salesforce.png",
   "qid": "Q941127",
+  "source": "Hugging Face",
   "v": 6
  },
  "Samsung": {
@@ -5010,6 +5058,13 @@
   "source": "website https://www.txst.edu",
   "v": 6
  },
+ "Texas Tech University": {
+  "checked": "2026-12-13",
+  "file": "texas-tech-university.png",
+  "qid": "Q1423756",
+  "source": "website https://www.ttu.edu/",
+  "v": 6
+ },
  "Thales": {
   "checked": "2026-12-06",
   "qid": "",
@@ -5185,6 +5240,13 @@
   "file": "tongyilab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Toronto Metropolitan University": {
+  "checked": "2026-12-13",
+  "file": "toronto-metropolitan-university.png",
+  "qid": "Q611723",
+  "source": "website https://www.torontomu.ca",
   "v": 6
  },
  "Touchstone AI": {
@@ -6325,7 +6387,7 @@
   "v": 6
  },
  "University of Wisconsin–Madison": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-13",
   "qid": "Q838330",
   "v": 6
  },
@@ -6415,6 +6477,13 @@
   "file": "universit-laval.png",
   "qid": "Q1067935",
   "source": "website https://www.ulaval.ca",
+  "v": 6
+ },
+ "Université Paris Dauphine-PSL": {
+  "checked": "2026-12-13",
+  "file": "universit-paris-dauphine-psl.png",
+  "qid": "Q1546437",
+  "source": "website https://dauphine.psl.eu",
   "v": 6
  },
  "Université Paris Sciences et Lettres": {
