@@ -2707,6 +2707,47 @@
   "date": "2026-12-11",
   "proposed": 0
  },
+ "2612.13730": {
+  "claims": [
+   {
+    "benchmark": "prior offloading systems",
+    "metric": "times",
+    "quote": "Across frontier MoE models, KT-FT delivers 4.0 to 16.1 times the fine-tuning throughput of prior offloading systems",
+    "result": "4.0 to 16.1",
+    "task": "fine-tuning throughput"
+   },
+   {
+    "benchmark": "MoE models",
+    "metric": "token context",
+    "quote": "scales to 128K-token contexts without OOMs",
+    "result": "128K",
+    "task": "context length scalability"
+   },
+   {
+    "benchmark": "DeepSeek model",
+    "metric": "parameter count",
+    "quote": "fine-tuning of the 671B-parameter DeepSeek model with a 2K-token context in BF16 precision using merely 10 GB of GPU VRAM alongside the host CPU",
+    "result": "671B",
+    "task": "model fine-tuning"
+   },
+   {
+    "benchmark": "DeepSeek model",
+    "metric": "token context",
+    "quote": "fine-tuning of the 671B-parameter DeepSeek model with a 2K-token context in BF16 precision using merely 10 GB of GPU VRAM alongside the host CPU",
+    "result": "2K",
+    "task": "model fine-tuning"
+   },
+   {
+    "benchmark": "DeepSeek model",
+    "metric": "GPU VRAM usage",
+    "quote": "fine-tuning of the 671B-parameter DeepSeek model with a 2K-token context in BF16 precision using merely 10 GB of GPU VRAM alongside the host CPU",
+    "result": "10 GB",
+    "task": "model fine-tuning"
+   }
+  ],
+  "date": "2026-12-14",
+  "proposed": 5
+ },
  "2612.14102": {
   "claims": [],
   "date": "2026-12-12",
@@ -2816,6 +2857,26 @@
   "claims": [],
   "date": "2026-12-13",
   "proposed": 0
+ },
+ "2612.16310": {
+  "claims": [
+   {
+    "benchmark": "seven benchmarks",
+    "metric": "score",
+    "quote": "Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT.",
+    "result": "46.8",
+    "task": "overall"
+   },
+   {
+    "benchmark": "seven benchmarks",
+    "metric": "score",
+    "quote": "Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT.",
+    "result": "63.89",
+    "task": "overall"
+   }
+  ],
+  "date": "2026-12-14",
+  "proposed": 6
  },
  "2612.16424": {
   "claims": [],

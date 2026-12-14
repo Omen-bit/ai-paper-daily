@@ -546,7 +546,7 @@
   "v": 6
  },
  "Beijing Institute of Technology": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
   "qid": "Q23101",
   "v": 6
  },
@@ -913,7 +913,7 @@
  },
  "Charles Sturt University": {},
  "Charles University": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
   "qid": "Q31519",
   "v": 6
  },
@@ -1611,6 +1611,13 @@
   "qid": "",
   "v": 6
  },
+ "Fuyao University of Science and Technology": {
+  "checked": "2026-12-14",
+  "file": "fuyao-university-of-science-and-technology.png",
+  "qid": "Q114957556",
+  "source": "website https://fyust.edu.cn",
+  "v": 6
+ },
  "Fırat University": {
   "checked": "2026-12-10",
   "qid": "Q1142874",
@@ -1758,6 +1765,13 @@
   "v": 6
  },
  "Griffith University": {},
+ "Grupo de Investigação em Engenharia e Computação Inteligente para a Inovação e o Desenvolvimento": {
+  "checked": "2026-12-14",
+  "file": "grupo-de-investiga-o-em-engenharia-e-computa-o-inteligente-p.png",
+  "qid": "Q135095664",
+  "source": "website https://www.gecad.isep.ipp.pt",
+  "v": 6
+ },
  "Guangdong Institute of Intelligence Science and Technology": {
   "checked": "2026-12-08",
   "file": "guangdong-institute-of-intelligence-science-and-technology.png",
@@ -2682,8 +2696,8 @@
   "v": 6
  },
  "Korea University": {
-  "checked": "2026-11-14",
-  "qid": "Q840647",
+  "checked": "2026-12-14",
+  "qid": "Q39997",
   "v": 6
  },
  "Koç University": {},
@@ -2949,6 +2963,13 @@
   "file": "mit-computer-science-and-artificial-intelligence-laboratory.png",
   "qid": "Q1354917",
   "source": "website http://www.csail.mit.edu",
+  "v": 6
+ },
+ "MIT Lincoln Laboratory": {
+  "checked": "2026-12-14",
+  "file": "mit-lincoln-laboratory.png",
+  "qid": "Q3138607",
+  "source": "website https://www.ll.mit.edu/",
   "v": 6
  },
  "MIT Media Lab": {
@@ -3414,8 +3435,10 @@
   "v": 6
  },
  "NYU": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
+  "file": "nyu.png",
   "qid": "Q49210",
+  "source": "Hugging Face",
   "v": 6
  },
  "NYU Langone Health": {
@@ -3648,7 +3671,7 @@
   "v": 6
  },
  "North Carolina State University": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
   "qid": "Q1132346",
   "v": 6
  },
@@ -4645,7 +4668,7 @@
   "v": 6
  },
  "Southern University of Science and Technology": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
   "qid": "Q7568723",
   "v": 6
  },
@@ -4981,6 +5004,13 @@
   "file": "technische-universit-t-darmstadt.png",
   "qid": "Q310695",
   "source": "website https://www.tu-darmstadt.de",
+  "v": 6
+ },
+ "Technische Universität Dresden": {
+  "checked": "2026-12-14",
+  "file": "technische-universit-t-dresden.png",
+  "qid": "Q158158",
+  "source": "website https://tu-dresden.de",
   "v": 6
  },
  "Tecnológico de Monterrey": {
@@ -5608,6 +5638,13 @@
   "qid": "Q492467",
   "v": 6
  },
+ "University of Augsburg": {
+  "checked": "2026-12-14",
+  "file": "university-of-augsburg.png",
+  "qid": "Q616905",
+  "source": "website https://www.uni-augsburg.de",
+  "v": 6
+ },
  "University of Basel": {
   "checked": "2026-12-08",
   "qid": "Q372608",
@@ -6035,6 +6072,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "University of Milan": {
+  "checked": "2026-12-14",
+  "qid": "Q46210",
+  "v": 6
+ },
  "University of Milano-Bicocca": {
   "checked": "2026-11-26",
   "qid": "Q1073674",
@@ -6098,7 +6140,7 @@
   "v": 6
  },
  "University of North Texas": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
   "qid": "Q860527",
   "v": 6
  },
@@ -6119,6 +6161,13 @@
  "University of Nottingham": {
   "checked": "2026-11-19",
   "qid": "Q472316",
+  "v": 6
+ },
+ "University of Oklahoma": {
+  "checked": "2026-12-14",
+  "file": "university-of-oklahoma.png",
+  "qid": "Q640652",
+  "source": "website https://www.ou.edu",
   "v": 6
  },
  "University of Ottawa": {
@@ -6322,6 +6371,13 @@
   "file": "university-of-t-bingen.png",
   "qid": "Q153978",
   "source": "website https://uni-tuebingen.de/",
+  "v": 6
+ },
+ "University of Udine": {
+  "checked": "2026-12-14",
+  "file": "university-of-udine.png",
+  "qid": "Q2307935",
+  "source": "website https://www.uniud.it",
   "v": 6
  },
  "University of Utah": {
@@ -6573,6 +6629,13 @@
   "source": "GitHub",
   "v": 6
  },
+ "Vellore Institute of Technology University": {
+  "checked": "2026-12-14",
+  "file": "vellore-institute-of-technology-university.png",
+  "qid": "Q3298919",
+  "source": "website https://vit.ac.in",
+  "v": 6
+ },
  "Video & Image Sense Lab": {
   "checked": "2026-12-01",
   "file": "video-image-sense-lab.png",
@@ -6789,7 +6852,7 @@
   "v": 6
  },
  "Wuhan University of Technology": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-14",
   "qid": "Q832355",
   "v": 6
  },
