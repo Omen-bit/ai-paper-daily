@@ -2437,6 +2437,11 @@
   "date": "2026-12-10",
   "proposed": 2
  },
+ "2612.09231": {
+  "claims": [],
+  "date": "2026-12-15",
+  "proposed": 0
+ },
  "2612.09726": {
   "claims": [],
   "date": "2026-12-10",
@@ -2853,6 +2858,11 @@
   "date": "2026-12-12",
   "proposed": 1
  },
+ "2612.15464": {
+  "claims": [],
+  "date": "2026-12-15",
+  "proposed": 0
+ },
  "2612.15631": {
   "claims": [],
   "date": "2026-12-13",
@@ -2878,6 +2888,11 @@
   "date": "2026-12-14",
   "proposed": 6
  },
+ "2612.16349": {
+  "claims": [],
+  "date": "2026-12-15",
+  "proposed": 2
+ },
  "2612.16424": {
   "claims": [],
   "date": "2026-12-13",
@@ -2897,6 +2912,26 @@
   "claims": [],
   "date": "2026-12-13",
   "proposed": 1
+ },
+ "2612.17232": {
+  "claims": [
+   {
+    "benchmark": "OVO-Timing",
+    "metric": "F1",
+    "quote": "raises OVO-Timing F1 by 7.8%.",
+    "result": "7.8%",
+    "task": "Accuracy"
+   },
+   {
+    "benchmark": "iPhone 17 Pro",
+    "metric": "time to first token",
+    "quote": "with a time to first token of 0.12 s.",
+    "result": "0.12 s",
+    "task": "Latency"
+   }
+  ],
+  "date": "2026-12-15",
+  "proposed": 4
  },
  "2612.17246": {
   "claims": [],

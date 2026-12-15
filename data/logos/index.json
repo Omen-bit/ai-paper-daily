@@ -411,6 +411,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "Artificial Intelligence Institute - Barcelona Supercomputing Center": {
+  "checked": "2026-12-15",
+  "file": "artificial-intelligence-institute-barcelona-supercomputing-c.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Aston University": {
   "checked": "2026-11-27",
   "qid": "Q750066",
@@ -442,6 +449,20 @@
   "file": "be2r-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "BMW Group": {
+  "checked": "2026-12-15",
+  "file": "bmw-group.png",
+  "qid": "Q26678",
+  "source": "website https://www.bmwgroup.com/en.html",
+  "v": 6
+ },
+ "BOKU University": {
+  "checked": "2026-12-15",
+  "file": "boku-university.png",
+  "qid": "Q876520",
+  "source": "website https://boku.ac.at",
   "v": 6
  },
  "BOLD-Quant-Team": {
@@ -1182,6 +1203,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "DSO National Laboratories": {
+  "checked": "2026-12-15",
+  "file": "dso-national-laboratories.png",
+  "qid": "Q5251251",
+  "source": "website https://www.dso.org.sg/",
+  "v": 6
+ },
  "Daegu Gyeongbuk Institute of Science and Technology": {},
  "Dalhousie University": {
   "checked": "2026-11-12",
@@ -1452,6 +1480,13 @@
   "source": "website https://www.ewha.ac.kr/",
   "v": 6
  },
+ "FHNW University of Applied Sciences and Arts Northwestern Switzerland": {
+  "checked": "2026-12-15",
+  "file": "fhnw-university-of-applied-sciences-and-arts-northwestern-sw.png",
+  "qid": "Q693069",
+  "source": "website https://www.fhnw.ch",
+  "v": 6
+ },
  "Fangcun AI": {
   "checked": "2026-11-06",
   "file": "fangcun-ai.png",
@@ -1471,6 +1506,13 @@
   "file": "federal-university-of-technology-minna.png",
   "qid": "Q17105410",
   "source": "website https://www.futminna.edu.ng",
+  "v": 6
+ },
+ "Fidelity Investments": {
+  "checked": "2026-12-15",
+  "file": "fidelity-investments.png",
+  "qid": "Q1411292",
+  "source": "website https://www.fidelity.com",
   "v": 6
  },
  "Fields Institute for Research in Mathematical Sciences": {
@@ -1591,6 +1633,13 @@
   "v": 3
  },
  "Fujitsu": {},
+ "Fundación para la Lucha contra las Enfermedades Neurológicas de la Infancia": {
+  "checked": "2026-12-15",
+  "file": "fundaci-n-para-la-lucha-contra-las-enfermedades-neurol-gicas.png",
+  "qid": "Q29018308",
+  "source": "website http://www.fleni.org.ar/",
+  "v": 6
+ },
  "Fundamental AI Lab at UTN": {
   "checked": "2026-11-14",
   "file": "fundamental-ai-lab-at-utn.png",
@@ -1672,6 +1721,11 @@
   "source": "website https://www.th-nuernberg.de/",
   "v": 6
  },
+ "George Mason University": {
+  "checked": "2026-12-15",
+  "qid": "Q1411222",
+  "v": 6
+ },
  "George Washington University": {
   "checked": "2026-11-05",
   "file": "george-washington-university.png",
@@ -1698,6 +1752,7 @@
   "source": "website https://www.dkfz.de/",
   "v": 6
  },
+ "German Research Centre for Artificial Intelligence": {},
  "Ghent University": {
   "checked": "2026-11-14",
   "file": "ghent-university.png",
@@ -1791,6 +1846,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "HEC Paris": {
+  "checked": "2026-12-15",
+  "qid": "Q273535",
+  "v": 6
+ },
  "HKU": {
   "checked": "2026-11-07",
   "file": "hku.png",
@@ -1875,6 +1935,7 @@
   "source": "website https://www.hua.gr",
   "v": 6
  },
+ "Harran University": {},
  "Harvard": {
   "checked": "2026-11-07",
   "file": "harvard.png",
@@ -2065,6 +2126,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Hypervolve AI": {
+  "checked": "2026-12-15",
+  "file": "hypervolve-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "IBM": {
   "checked": "2026-11-07",
   "file": "ibm.png",
@@ -2209,6 +2277,7 @@
   "source": "website https://iith.ac.in",
   "v": 6
  },
+ "Indian Institute of Technology Jodhpur": {},
  "Indian Institute of Technology Kanpur": {
   "checked": "2026-11-28",
   "qid": "Q782682",
@@ -2304,6 +2373,11 @@
   "file": "institute-for-computer-science-artificial-intelligence-and-t.png",
   "qid": "Q135917731",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Institute for Language and Speech Processing": {
+  "checked": "2026-12-15",
+  "qid": "Q15228720",
   "v": 6
  },
  "Institute for System Programming": {
@@ -3521,6 +3595,13 @@
   "source": "website https://www.demokritos.gr",
   "v": 6
  },
+ "National Chung Cheng University": {
+  "checked": "2026-12-15",
+  "file": "national-chung-cheng-university.png",
+  "qid": "Q697299",
+  "source": "website https://www.ccu.edu.tw",
+  "v": 6
+ },
  "National Chung Hsing University": {
   "checked": "2026-11-12",
   "file": "national-chung-hsing-university.png",
@@ -3815,6 +3896,13 @@
   "v": 6
  },
  "Ostim Technical University": {},
+ "Otori AI": {
+  "checked": "2026-12-15",
+  "file": "otori-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Output Labs": {
   "checked": "2026-11-17",
   "file": "output-labs.png",
@@ -3968,6 +4056,13 @@
   "source": "website https://www.polito.it",
   "v": 6
  },
+ "Polyglot": {
+  "checked": "2026-12-15",
+  "file": "polyglot.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Polytechnique Montréal": {
   "checked": "2026-11-21",
   "qid": "Q273619",
@@ -4087,6 +4182,13 @@
   "file": "rise-research-institutes-of-sweden.png",
   "qid": "Q7315107",
   "source": "website https://www.ri.se",
+  "v": 6
+ },
+ "RLinf": {
+  "checked": "2026-12-15",
+  "file": "rlinf.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "RMIT University": {
@@ -4545,6 +4647,13 @@
   "qid": "Q2281517",
   "v": 6
  },
+ "Siemens Healthineers": {
+  "checked": "2026-12-15",
+  "file": "siemens-healthineers.png",
+  "qid": "Q472451",
+  "source": "website https://www.siemens-healthineers.com",
+  "v": 6
+ },
  "Simon Fraser University": {
   "checked": "2026-11-07",
   "file": "simon-fraser-university.png",
@@ -4564,6 +4673,13 @@
   "file": "singapore-management-university.png",
   "qid": "Q950609",
   "source": "website https://www.smu.edu.sg",
+  "v": 6
+ },
+ "Singapore University of Technology and Design": {
+  "checked": "2026-12-15",
+  "file": "singapore-university-of-technology-and-design.png",
+  "qid": "Q11081251",
+  "source": "website https://www.sutd.edu.sg",
   "v": 6
  },
  "Singapore-MIT Alliance for Research and Technology": {
@@ -4634,6 +4750,13 @@
  "Sorbonne Université": {
   "checked": "2026-12-12",
   "qid": "Q41497113",
+  "v": 6
+ },
+ "SoulAI-Lab": {
+  "checked": "2026-12-15",
+  "file": "soulai-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "South Asian University": {
@@ -4772,6 +4895,11 @@
   "v": 6
  },
  "State Key Laboratory of Chemical Engineering": {},
+ "State Key Laboratory of New Technology of Computer Software": {
+  "checked": "2026-12-15",
+  "qid": "",
+  "v": 6
+ },
  "State Key Laboratory of Tribology": {
   "checked": "2026-11-07",
   "qid": "",
@@ -4936,6 +5064,11 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Tashkent University of Information Technology": {
+  "checked": "2026-12-15",
+  "qid": "Q1348615",
+  "v": 6
  },
  "Taylor Geospatial Institute": {
   "checked": "2026-12-04",
@@ -5465,11 +5598,23 @@
   "qid": "Q1144565",
   "v": 6
  },
+ "Uni-Parser Team": {
+  "checked": "2026-12-15",
+  "file": "uni-parser-team.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Unify": {
   "checked": "2026-11-17",
   "file": "unify.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "United International University": {
+  "checked": "2026-12-15",
+  "qid": "Q7887878",
   "v": 6
  },
  "Universidad Autónoma de Madrid": {
@@ -5501,6 +5646,11 @@
  "Universidad Rey Juan Carlos": {
   "checked": "2026-11-20",
   "qid": "Q2000629",
+  "v": 6
+ },
+ "Universidad de Alcalá": {
+  "checked": "2026-12-15",
+  "qid": "Q1243904",
   "v": 6
  },
  "Universidad de Deusto": {},
@@ -5650,6 +5800,11 @@
   "qid": "Q372608",
   "v": 6
  },
+ "University of Bergamo": {
+  "checked": "2026-12-15",
+  "qid": "Q45855",
+  "v": 6
+ },
  "University of Bern": {
   "checked": "2026-11-14",
   "file": "university-of-bern.png",
@@ -5790,6 +5945,13 @@
   "file": "university-of-cologne.png",
   "qid": "Q54096",
   "source": "website https://uni-koeln.de/",
+  "v": 6
+ },
+ "University of Colorado Anschutz Medical Campus": {
+  "checked": "2026-12-15",
+  "file": "university-of-colorado-anschutz-medical-campus.png",
+  "qid": "Q4770537",
+  "source": "Hugging Face",
   "v": 6
  },
  "University of Colorado Boulder": {
@@ -6065,6 +6227,11 @@
   "source": "website https://www.umass.edu",
   "v": 6
  },
+ "University of Miami": {
+  "checked": "2026-12-15",
+  "qid": "Q738258",
+  "v": 6
+ },
  "University of Michigan": {
   "checked": "2026-11-11",
   "file": "university-of-michigan.png",
@@ -6137,6 +6304,13 @@
   "file": "university-of-north-carolina-at-chapel-hill.png",
   "qid": "Q192334",
   "source": "website https://www.unc.edu",
+  "v": 6
+ },
+ "University of North Carolina at Charlotte": {
+  "checked": "2026-12-15",
+  "file": "university-of-north-carolina-at-charlotte.png",
+  "qid": "Q1783178",
+  "source": "Hugging Face",
   "v": 6
  },
  "University of North Texas": {
@@ -7108,6 +7282,13 @@
  "logitly-ai": {
   "checked": "2026-11-11",
   "file": "logitly-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "maum-ai": {
+  "checked": "2026-12-15",
+  "file": "maum-ai.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
