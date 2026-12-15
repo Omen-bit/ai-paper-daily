@@ -2218,6 +2218,19 @@
   "date": "2026-12-04",
   "proposed": 3
  },
+ "2612.03282": {
+  "claims": [
+   {
+    "benchmark": "ImageNet 256x256",
+    "metric": "FID",
+    "quote": "Experiments on class-conditional ImageNet 256x256 demonstrate that IRD achieves a state-of-the-art FID of 1.17 among discrete diffusion methods, delivering generation quality comparable to leading continuous diffusion models.",
+    "result": "1.17",
+    "task": "image generation"
+   }
+  ],
+  "date": "2026-12-16",
+  "proposed": 1
+ },
  "2612.03679": {
   "claims": [],
   "date": "2026-12-12",
@@ -2888,6 +2901,11 @@
   "date": "2026-12-14",
   "proposed": 6
  },
+ "2612.16318": {
+  "claims": [],
+  "date": "2026-12-16",
+  "proposed": 0
+ },
  "2612.16349": {
   "claims": [],
   "date": "2026-12-15",
@@ -2942,5 +2960,68 @@
   "claims": [],
   "date": "2026-12-13",
   "proposed": 0
+ },
+ "2612.18167": {
+  "claims": [],
+  "date": "2026-12-16",
+  "proposed": 0
+ },
+ "2612.18192": {
+  "claims": [
+   {
+    "benchmark": "Minecraft",
+    "metric": "relative gains",
+    "quote": "Across long-horizon tasks on a wide spectrum of environments including Minecraft, Craftax, and RoboCasa, CoGrow achieves relative gains of 9.3%, 76.9%, and 21.4%, respectively, against the strongest baselines.",
+    "result": "9.3%",
+    "task": "long-horizon tasks"
+   },
+   {
+    "benchmark": "Craftax",
+    "metric": "relative gains",
+    "quote": "Across long-horizon tasks on a wide spectrum of environments including Minecraft, Craftax, and RoboCasa, CoGrow achieves relative gains of 9.3%, 76.9%, and 21.4%, respectively, against the strongest baselines.",
+    "result": "76.9%",
+    "task": "long-horizon tasks"
+   },
+   {
+    "benchmark": "RoboCasa",
+    "metric": "relative gains",
+    "quote": "Across long-horizon tasks on a wide spectrum of environments including Minecraft, Craftax, and RoboCasa, CoGrow achieves relative gains of 9.3%, 76.9%, and 21.4%, respectively, against the strongest baselines.",
+    "result": "21.4%",
+    "task": "long-horizon tasks"
+   }
+  ],
+  "date": "2026-12-16",
+  "proposed": 3
+ },
+ "2612.18769": {
+  "claims": [],
+  "date": "2026-12-16",
+  "proposed": 0
+ },
+ "2612.18922": {
+  "claims": [
+   {
+    "benchmark": "synthetic images and videos from recent generators",
+    "metric": "zero-shot accuracy",
+    "quote": "reaches 93.6% zero-shot accuracy on synthetic images and videos from recent generators",
+    "result": "93.6%",
+    "task": "image forgery detection"
+   }
+  ],
+  "date": "2026-12-16",
+  "proposed": 3
+ },
+ "2612.19038": {
+  "claims": [
+   {
+    "benchmark": "RoboTwin2.0",
+    "metric": "success rate",
+    "quote": "Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%",
+    "result": "4.2%",
+    "task": "instruction-guided 3D object grounding"
+   }
+  ],
+  "date": "2026-12-16",
+  "proposed": 1
  }
 }
