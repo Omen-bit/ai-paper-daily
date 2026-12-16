@@ -2993,6 +2993,38 @@
   "date": "2026-12-16",
   "proposed": 3
  },
+ "2612.18375": {
+  "claims": [
+   {
+    "benchmark": "ETH3D",
+    "metric": "AUC@1",
+    "quote": "On ETH3D, it lifts the AUC@1 of VGGT-$Ω$ from 23.1 to 86.4 (87.4 with the featuremetric stage)",
+    "result": "86.4",
+    "task": "offline pose reconstruction"
+   },
+   {
+    "benchmark": "ETH3D",
+    "metric": "AUC@1",
+    "quote": "On ETH3D, it lifts the AUC@1 of VGGT-$Ω$ from 23.1 to 86.4 (87.4 with the featuremetric stage)",
+    "result": "87.4",
+    "task": "offline pose reconstruction"
+   },
+   {
+    "benchmark": "ETH3D and DTU",
+    "metric": "AUC@1",
+    "quote": "Applied unchanged to six 3DFMs, it brings all of them above 80 AUC@1 averaged over ETH3D and DTU",
+    "result": "80",
+    "task": "offline pose reconstruction"
+   }
+  ],
+  "date": "2026-12-16",
+  "proposed": 3
+ },
+ "2612.18693": {
+  "claims": [],
+  "date": "2026-12-16",
+  "proposed": 0
+ },
  "2612.18769": {
   "claims": [],
   "date": "2026-12-16",

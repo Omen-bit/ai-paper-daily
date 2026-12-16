@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-15T22:04:28.193016+00:00",
+ "generated_at": "2026-12-16T01:31:32.277213+00:00",
  "papers": {
   "2612.03282": {
    "authors_found": null,
@@ -338,6 +338,22 @@
    "stars_gain": null,
    "upvotes": 12
   },
+  "2612.16782": {
+   "authors_found": null,
+   "fetched": true,
+   "h_index": null,
+   "hf_datasets": 0,
+   "hf_models": 1,
+   "hf_spaces": 3,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": null,
+   "repo": null,
+   "stars": null,
+   "stars_gain": null,
+   "upvotes": 1
+  },
   "2612.16826": {
    "authors_found": null,
    "fetched": true,
@@ -482,6 +498,22 @@
    "stars_gain": null,
    "upvotes": 0
   },
+  "2612.17933": {
+   "authors_found": null,
+   "fetched": true,
+   "h_index": null,
+   "hf_datasets": 1,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": false,
+   "repo": "jimmylihui/MinCPSD",
+   "stars": 2,
+   "stars_gain": null,
+   "upvotes": 1
+  },
   "2612.17981": {
    "authors_found": null,
    "fetched": true,
@@ -513,6 +545,22 @@
    "stars": null,
    "stars_gain": null,
    "upvotes": 6
+  },
+  "2612.18029": {
+   "authors_found": null,
+   "fetched": true,
+   "h_index": null,
+   "hf_datasets": 0,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": null,
+   "repo": "Kingel123/OmniSAR",
+   "stars": null,
+   "stars_gain": null,
+   "upvotes": 0
   },
   "2612.18041": {
    "authors_found": null,
@@ -655,6 +703,22 @@
    "license": true,
    "repo": "zxy239/AgentTeams4Eng",
    "stars": 2,
+   "stars_gain": null,
+   "upvotes": 0
+  },
+  "2612.18252": {
+   "authors_found": null,
+   "fetched": true,
+   "h_index": null,
+   "hf_datasets": 0,
+   "hf_models": 0,
+   "hf_spaces": 0,
+   "hn_comments": 0,
+   "hn_points": 0,
+   "hn_url": "",
+   "license": false,
+   "repo": "zzningxp/DartMoQ",
+   "stars": 5,
    "stars_gain": null,
    "upvotes": 0
   },
