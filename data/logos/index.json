@@ -6,6 +6,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "3D Language & Generation Research Group": {
+  "checked": "2026-12-17",
+  "file": "3d-language-generation-research-group.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "3Shape": {
   "checked": "2026-12-02",
   "file": "3shape.png",
@@ -1305,6 +1312,13 @@
   "source": "website https://www.dlr.de/EN/Home/home_node.html",
   "v": 6
  },
+ "DexGEM Lab": {
+  "checked": "2026-12-17",
+  "file": "dexgem-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Dhirubhai Ambani University": {
   "checked": "2026-12-08",
   "file": "dhirubhai-ambani-university.png",
@@ -1565,6 +1579,13 @@
   "file": "figma.png",
   "qid": "Q11859536",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Fish Audio": {
+  "checked": "2026-12-17",
+  "file": "fish-audio.png",
+  "qid": "",
+  "source": "Lobe Icons",
   "v": 6
  },
  "Flanders Make": {
@@ -1926,6 +1947,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Halmstad University": {
+  "checked": "2026-12-17",
+  "file": "halmstad-university.png",
+  "qid": "Q502842",
+  "source": "website https://www.hh.se",
+  "v": 6
+ },
  "Hamad bin Khalifa University": {
   "checked": "2026-11-18",
   "file": "hamad-bin-khalifa-university.png",
@@ -2098,6 +2126,11 @@
   "qid": "Q160120",
   "source": "Lobe Icons",
   "v": 5
+ },
+ "Huazhong Agricultural University": {
+  "checked": "2026-12-17",
+  "qid": "Q3429270",
+  "v": 6
  },
  "Huazhong University of Science and Technology": {
   "checked": "2026-12-07",
@@ -2384,6 +2417,13 @@
   "v": 6
  },
  "Inje University": {},
+ "InnovatorLab": {
+  "checked": "2026-12-17",
+  "file": "innovatorlab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Inserm": {
   "checked": "2026-11-25",
   "qid": "Q1474517",
@@ -3947,6 +3987,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "OpenHands": {
+  "checked": "2026-12-17",
+  "file": "openhands.png",
+  "qid": "",
+  "source": "Lobe Icons",
+  "v": 6
+ },
  "OpenRSI-Physics": {
   "checked": "2026-12-16",
   "qid": "",
@@ -4069,6 +4116,11 @@
   "file": "pennsylvania-state-university.png",
   "qid": "Q739627",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Phenikaa": {
+  "checked": "2026-12-17",
+  "qid": "",
   "v": 6
  },
  "Philipps University of Marburg": {
@@ -5640,6 +5692,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "UC Davis": {
+  "checked": "2026-12-17",
+  "file": "uc-davis.png",
+  "qid": "Q129421",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "UC Riverside": {
   "checked": "2026-11-12",
   "file": "uc-riverside.png",
@@ -5699,6 +5758,13 @@
   "file": "ustc.png",
   "qid": "Q1074103",
   "source": "website https://ustc.ac.bd",
+  "v": 6
+ },
+ "UTSA Vision and Immersive Realities Lab": {
+  "checked": "2026-12-17",
+  "file": "utsa-vision-and-immersive-realities-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "UVA Computer Vision Lab": {
@@ -6328,6 +6394,13 @@
   "qid": "Q1637117",
   "v": 6
  },
+ "University of Maine at Presque Isle": {
+  "checked": "2026-12-17",
+  "file": "university-of-maine-at-presque-isle.png",
+  "qid": "Q7895658",
+  "source": "website http://www.umpi.edu/",
+  "v": 6
+ },
  "University of Manchester": {
   "checked": "2026-12-12",
   "qid": "Q230899",
@@ -6846,7 +6919,7 @@
   "v": 6
  },
  "Universität der Bundeswehr München": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-17",
   "qid": "Q283099",
   "v": 6
  },
@@ -7138,6 +7211,13 @@
   "source": "website http://wustl.edu/",
   "v": 6
  },
+ "Weight Space Labs": {
+  "checked": "2026-12-17",
+  "file": "weight-space-labs.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Wellcome Sanger Institute": {
   "checked": "2026-11-14",
   "file": "wellcome-sanger-institute.png",
@@ -7307,6 +7387,13 @@
   "file": "york-university.png",
   "qid": "Q8055402",
   "source": "website https://york.edu",
+  "v": 6
+ },
+ "Yuan Ze University": {
+  "checked": "2026-12-17",
+  "file": "yuan-ze-university.png",
+  "qid": "Q8060057",
+  "source": "website http://www.yzu.edu.tw/index_en.html",
   "v": 6
  },
  "ZHAW Zurich University of Applied Sciences": {

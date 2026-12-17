@@ -2241,6 +2241,19 @@
   "date": "2026-12-05",
   "proposed": 3
  },
+ "2612.04027": {
+  "claims": [
+   {
+    "benchmark": "ESC-50",
+    "metric": "accuracy",
+    "quote": "trained on questions with at most 13 options, it keeps 86-90% accuracy on ESC-50 questions with 50 options, 46 of them never seen in training, where the Jev head falls to 22-24%",
+    "result": "86-90%",
+    "task": "accuracy"
+   }
+  ],
+  "date": "2026-12-17",
+  "proposed": 1
+ },
  "2612.04123": {
   "claims": [
    {
@@ -3055,5 +3068,70 @@
   ],
   "date": "2026-12-16",
   "proposed": 1
+ },
+ "2612.19433": {
+  "claims": [],
+  "date": "2026-12-17",
+  "proposed": 0
+ },
+ "2612.20089": {
+  "claims": [],
+  "date": "2026-12-17",
+  "proposed": 0
+ },
+ "2612.20116": {
+  "claims": [],
+  "date": "2026-12-17",
+  "proposed": 0
+ },
+ "2612.20156": {
+  "claims": [
+   {
+    "benchmark": "Joyo Kanji Yomi Benchmark: Parakeet Edition",
+    "metric": "accuracy",
+    "quote": "On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with.",
+    "result": "95.1%",
+    "task": "reading accuracy"
+   }
+  ],
+  "date": "2026-12-17",
+  "proposed": 1
+ },
+ "2612.21257": {
+  "claims": [],
+  "date": "2026-12-17",
+  "proposed": 0
+ },
+ "2612.22396": {
+  "claims": [
+   {
+    "benchmark": "VBench",
+    "metric": "Total Score",
+    "quote": "It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74.",
+    "result": "89.74",
+    "task": "Video generation"
+   },
+   {
+    "benchmark": "Artificial Analysis's Image-to-Video arena",
+    "metric": "Rank without audio",
+    "quote": "In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo).",
+    "result": "1131 Elo",
+    "task": "Image-to-Video arena"
+   },
+   {
+    "benchmark": "Artificial Analysis's Image-to-Video arena",
+    "metric": "Rank with audio",
+    "quote": "In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo).",
+    "result": "1129 Elo",
+    "task": "Image-to-Video arena"
+   }
+  ],
+  "date": "2026-12-17",
+  "proposed": 3
+ },
+ "2612.22951": {
+  "claims": [],
+  "date": "2026-12-17",
+  "proposed": 0
  }
 }
