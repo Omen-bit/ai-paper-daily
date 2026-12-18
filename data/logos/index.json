@@ -275,6 +275,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Algoryx Simulation": {
+  "checked": "2026-12-18",
+  "qid": "",
+  "v": 6
+ },
  "Alibaba": {
   "checked": "2026-11-07",
   "file": "alibaba.png",
@@ -435,6 +440,13 @@
  "Aston University": {
   "checked": "2026-11-27",
   "qid": "Q750066",
+  "v": 6
+ },
+ "AstraZeneca": {
+  "checked": "2026-12-18",
+  "file": "astrazeneca.png",
+  "qid": "Q731938",
+  "source": "Hugging Face",
   "v": 6
  },
  "Atal Bihari Vajpayee Indian Institute of Information Technology and Management": {
@@ -723,6 +735,13 @@
   "qid": "Q49114",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Brown Visual Computing": {
+  "checked": "2026-12-18",
+  "file": "brown-visual-computing.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "Brunel University of London": {
   "checked": "2026-11-20",
@@ -1426,6 +1445,7 @@
   "qid": "Q2034790",
   "v": 6
  },
+ "East China University of Science and Technology": {},
  "Eastern Institute of Technology, Ningbo": {
   "checked": "2026-12-16",
   "file": "eastern-institute-of-technology-ningbo.png",
@@ -1686,6 +1706,13 @@
   "source": "website https://www.fau.de/",
   "v": 6
  },
+ "Fromthesky Research Labs": {
+  "checked": "2026-12-18",
+  "file": "fromthesky-research-labs.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Fudan University": {
   "checked": "2026-11-05",
   "file": "fudan-university.png",
@@ -1802,7 +1829,7 @@
   "v": 3
  },
  "Georgia State University": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-18",
   "qid": "Q1509333",
   "v": 6
  },
@@ -1917,6 +1944,13 @@
   "file": "hku.png",
   "qid": "Q15568",
   "source": "website https://www.hku.hk",
+  "v": 6
+ },
+ "HKU-CGVU": {
+  "checked": "2026-12-18",
+  "file": "hku-cgvu.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "HKUST": {
@@ -2939,6 +2973,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "LMU Klinikum": {
+  "checked": "2026-12-18",
+  "qid": "Q598814",
+  "v": 6
+ },
  "Lab of Efficient AI and Data": {
   "checked": "2026-11-19",
   "file": "lab-of-efficient-ai-and-data.png",
@@ -3734,6 +3773,7 @@
   "source": "website https://nitsri.ac.in/",
   "v": 6
  },
+ "National Institutes of Health": {},
  "National Laboratory of the Rockies": {
   "checked": "2026-11-07",
   "file": "national-laboratory-of-the-rockies.png",
@@ -3791,6 +3831,13 @@
   "file": "national-university-of-defense-technology.png",
   "qid": "Q831227",
   "source": "website https://www.nudt.edu.cn/",
+  "v": 6
+ },
+ "National University of Science and Technology": {
+  "checked": "2026-12-18",
+  "file": "national-university-of-science-and-technology.png",
+  "qid": "Q84654205",
+  "source": "website https://nu.edu.om",
   "v": 6
  },
  "National Yang Ming Chiao Tung University": {
@@ -3857,6 +3904,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "NoizAI": {
+  "checked": "2026-12-18",
+  "file": "noizai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "North Carolina State University": {
   "checked": "2026-12-14",
   "qid": "Q1132346",
@@ -3874,6 +3928,13 @@
   "file": "northeastern-university.png",
   "qid": "Q1363559",
   "source": "website https://www.neu.edu.cn",
+  "v": 6
+ },
+ "Northwest University": {
+  "checked": "2026-12-18",
+  "file": "northwest-university.png",
+  "qid": "Q7060260",
+  "source": "website https://www.northwestu.edu/",
   "v": 6
  },
  "Northwestern Polytechnical University": {
@@ -4064,6 +4125,13 @@
  "POSTECH Computer Vision Lab": {
   "checked": "2026-11-27",
   "file": "postech-computer-vision-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "PRESAGE": {
+  "checked": "2026-12-18",
+  "file": "presage.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -5565,6 +5633,11 @@
   "qid": "Q16947",
   "v": 6
  },
+ "Tongji Unversity": {
+  "checked": "2026-12-18",
+  "qid": "",
+  "v": 6
+ },
  "Tongyi-MAI": {
   "checked": "2026-11-26",
   "file": "tongyi-mai.png",
@@ -5922,6 +5995,11 @@
   "qid": "Q2456800",
   "source": "Hugging Face",
   "v": 3
+ },
+ "University at Albany, State University of New York": {
+  "checked": "2026-12-18",
+  "qid": "Q1780816",
+  "v": 6
  },
  "University at Buffalo": {
   "checked": "2026-11-24",
@@ -6667,6 +6745,11 @@
   "qid": "Q500606",
   "v": 6
  },
+ "University of Southampton": {
+  "checked": "2026-12-18",
+  "qid": "Q76473",
+  "v": 6
+ },
  "University of Southern California": {
   "checked": "2026-11-05",
   "file": "university-of-southern-california.png",
@@ -6849,6 +6932,13 @@
   "qid": "Q838330",
   "v": 6
  },
+ "University of Wyoming": {
+  "checked": "2026-12-18",
+  "file": "university-of-wyoming.png",
+  "qid": "Q1326975",
+  "source": "website https://www.uwyo.edu",
+  "v": 6
+ },
  "University of Würzburg": {
   "checked": "2026-11-12",
   "file": "university-of-w-rzburg.png",
@@ -7004,6 +7094,13 @@
  "VAST-AI-Research": {
   "checked": "2026-12-10",
   "file": "vast-ai-research.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "VCLab": {
+  "checked": "2026-12-18",
+  "file": "vclab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -7396,6 +7493,11 @@
   "source": "website http://www.yzu.edu.tw/index_en.html",
   "v": 6
  },
+ "Yunnan University": {
+  "checked": "2026-12-18",
+  "qid": "Q649882",
+  "v": 6
+ },
  "ZHAW Zurich University of Applied Sciences": {
   "checked": "2026-11-14",
   "file": "zhaw-zurich-university-of-applied-sciences.png",
@@ -7564,6 +7666,13 @@
   "qid": "Q141595982",
   "source": "Hugging Face",
   "v": 4
+ },
+ "shanghai university": {
+  "checked": "2026-12-18",
+  "file": "shanghai-university.png",
+  "qid": "Q1343386",
+  "source": "Hugging Face",
+  "v": 6
  },
  "speridlabs": {
   "checked": "2026-11-17",

@@ -2437,6 +2437,11 @@
   "date": "2026-12-09",
   "proposed": 0
  },
+ "2612.07945": {
+  "claims": [],
+  "date": "2026-12-18",
+  "proposed": 0
+ },
  "2612.07983": {
   "claims": [
    {
@@ -2884,6 +2889,11 @@
   "date": "2026-12-12",
   "proposed": 1
  },
+ "2612.15111": {
+  "claims": [],
+  "date": "2026-12-18",
+  "proposed": 0
+ },
  "2612.15464": {
   "claims": [],
   "date": "2026-12-15",
@@ -3074,6 +3084,19 @@
   "date": "2026-12-17",
   "proposed": 0
  },
+ "2612.19799": {
+  "claims": [
+   {
+    "benchmark": "ParaHome",
+    "metric": "simulation replay success",
+    "quote": "On ParaHome, our pipeline almost triples simulation replay success, achieving 87% compared to 30% with the best baseline.",
+    "result": "87%",
+    "task": "simulation replay success"
+   }
+  ],
+  "date": "2026-12-18",
+  "proposed": 1
+ },
  "2612.20089": {
   "claims": [],
   "date": "2026-12-17",
@@ -3133,5 +3156,42 @@
   "claims": [],
   "date": "2026-12-17",
   "proposed": 0
+ },
+ "2612.24280": {
+  "claims": [],
+  "date": "2026-12-18",
+  "proposed": 0
+ },
+ "2612.24625": {
+  "claims": [],
+  "date": "2026-12-18",
+  "proposed": 0
+ },
+ "2612.24800": {
+  "claims": [
+   {
+    "benchmark": "RULER 128K",
+    "metric": "",
+    "quote": "reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+    "result": "97.8",
+    "task": ""
+   },
+   {
+    "benchmark": "MRCR v2 256K",
+    "metric": "",
+    "quote": "reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+    "result": "95.8",
+    "task": ""
+   },
+   {
+    "benchmark": "IFBench",
+    "metric": "",
+    "quote": "reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+    "result": "84.2",
+    "task": ""
+   }
+  ],
+  "date": "2026-12-18",
+  "proposed": 3
  }
 }
