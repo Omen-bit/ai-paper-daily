@@ -2589,6 +2589,26 @@
   "date": "2026-12-10",
   "proposed": 6
  },
+ "2612.11568": {
+  "claims": [
+   {
+    "benchmark": "40,375-turn real-world benchmark",
+    "metric": "size",
+    "quote": "We formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply.",
+    "result": "40,375",
+    "task": "User Attention Prediction"
+   },
+   {
+    "benchmark": "mid-response turns",
+    "metric": "top-1 hit rate",
+    "quote": "All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability.",
+    "result": "below 46%",
+    "task": "User Attention Prediction"
+   }
+  ],
+  "date": "2026-12-19",
+  "proposed": 2
+ },
  "2612.11698": {
   "claims": [],
   "date": "2026-12-10",
@@ -3125,6 +3145,11 @@
   "date": "2026-12-17",
   "proposed": 0
  },
+ "2612.21936": {
+  "claims": [],
+  "date": "2026-12-19",
+  "proposed": 5
+ },
  "2612.22396": {
   "claims": [
    {
@@ -3151,6 +3176,11 @@
   ],
   "date": "2026-12-17",
   "proposed": 3
+ },
+ "2612.22924": {
+  "claims": [],
+  "date": "2026-12-19",
+  "proposed": 0
  },
  "2612.22951": {
   "claims": [],
@@ -3193,5 +3223,60 @@
   ],
   "date": "2026-12-18",
   "proposed": 3
+ },
+ "2612.25388": {
+  "claims": [
+   {
+    "benchmark": "ImageNet-256",
+    "metric": "FID",
+    "quote": "The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256.",
+    "result": "2.12",
+    "task": "FID"
+   },
+   {
+    "benchmark": "ImageNet-256",
+    "metric": "FID",
+    "quote": "The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256.",
+    "result": "1.60",
+    "task": "FID"
+   },
+   {
+    "benchmark": "ImageNet-256",
+    "metric": "FID",
+    "quote": "The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256.",
+    "result": "1.52",
+    "task": "FID"
+   }
+  ],
+  "date": "2026-12-19",
+  "proposed": 5
+ },
+ "2612.25956": {
+  "claims": [
+   {
+    "benchmark": "SAM3D",
+    "metric": "inference speedup",
+    "quote": "Fast-SAM3Dv2 achieves up to 3.08x inference speedup while maintaining high-fidelity reconstruction and accurate spatial layouts.",
+    "result": "3.08x",
+    "task": "image-to-3D generation"
+   }
+  ],
+  "date": "2026-12-19",
+  "proposed": 1
+ },
+ "2612.25958": {
+  "claims": [],
+  "date": "2026-12-19",
+  "proposed": 4
+ },
+ "2612.26075": {
+  "claims": [],
+  "date": "2026-12-19",
+  "proposed": 0
+ },
+ "2612.27029": {
+  "claims": [],
+  "date": "2026-12-19",
+  "proposed": 0
  }
 }
