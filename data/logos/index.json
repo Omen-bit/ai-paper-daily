@@ -686,6 +686,11 @@
   "source": "website https://www.blackrock.com",
   "v": 6
  },
+ "Bloomberg": {
+  "checked": "2026-12-20",
+  "qid": "",
+  "v": 6
+ },
  "Bocconi University": {
   "checked": "2026-12-01",
   "file": "bocconi-university.png",
@@ -2539,7 +2544,7 @@
   "v": 6
  },
  "Institut national de recherche en sciences et technologies du numérique": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-20",
   "qid": "Q1146208",
   "v": 6
  },
@@ -2670,7 +2675,7 @@
   "v": 6
  },
  "Iran University of Science and Technology": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-20",
   "qid": "Q4115110",
   "v": 6
  },
@@ -4456,6 +4461,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "REAL Lab": {
+  "checked": "2026-12-20",
+  "file": "real-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "RIKEN": {
   "checked": "2026-11-26",
   "file": "riken.png",
@@ -5206,6 +5218,13 @@
   "file": "stanford-vision-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Stanley College of Engineering & Technology for Women": {
+  "checked": "2026-12-20",
+  "file": "stanley-college-of-engineering-technology-for-women.png",
+  "qid": "Q24590342",
+  "source": "website https://www.stanley.edu.in",
   "v": 6
  },
  "State Key Laboratory of Chemical Engineering": {},
@@ -5965,7 +5984,7 @@
   "v": 6
  },
  "Umeå University": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-20",
   "qid": "Q1144565",
   "v": 6
  },
@@ -6082,7 +6101,7 @@
   "v": 6
  },
  "Universidade de São Paulo": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-20",
   "qid": "Q835960",
   "v": 6
  },
@@ -6749,7 +6768,7 @@
   "v": 6
  },
  "University of Nottingham": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-20",
   "qid": "Q472316",
   "v": 6
  },
@@ -6787,7 +6806,7 @@
   "v": 6
  },
  "University of Pisa": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-20",
   "qid": "Q645663",
   "v": 6
  },
@@ -7437,6 +7456,11 @@
   "file": "weight-space-labs.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Weizmann Institute of Science": {
+  "checked": "2026-12-20",
+  "qid": "Q4182",
   "v": 6
  },
  "Wellcome Sanger Institute": {

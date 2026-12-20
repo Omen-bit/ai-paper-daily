@@ -3177,6 +3177,19 @@
   "date": "2026-12-17",
   "proposed": 3
  },
+ "2612.22854": {
+  "claims": [
+   {
+    "benchmark": "AudioGram",
+    "metric": "cases",
+    "quote": "AudioGram, a benchmark with 618 cases across 12 tasks",
+    "result": "618",
+    "task": "overall"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 1
+ },
  "2612.22924": {
   "claims": [],
   "date": "2026-12-19",
@@ -3186,6 +3199,47 @@
   "claims": [],
   "date": "2026-12-17",
   "proposed": 0
+ },
+ "2612.23279": {
+  "claims": [
+   {
+    "benchmark": "15 public test benchmarks",
+    "metric": "pooled EER",
+    "quote": "On the 15, AASIST4 reaches a pooled EER of 4.05%,",
+    "result": "4.05%",
+    "task": "Speech deepfake detection"
+   },
+   {
+    "benchmark": "15 public test benchmarks",
+    "metric": "pooled EER of best released detector",
+    "quote": "four times lower than the best released detector scored on all of them (16.3%)",
+    "result": "16.3%",
+    "task": "Speech deepfake detection"
+   },
+   {
+    "benchmark": "20 test sets",
+    "metric": "best system count",
+    "quote": "it is the best system on 16 of the 20 test sets",
+    "result": "16",
+    "task": "Speech deepfake detection"
+   },
+   {
+    "benchmark": "ten benchmarks",
+    "metric": "EER",
+    "quote": "It stays below 1% EER on ten benchmarks",
+    "result": "1%",
+    "task": "Speech deepfake detection"
+   },
+   {
+    "benchmark": "34 datasets",
+    "metric": "dataset count",
+    "quote": "an open leaderboard of 76 systems on 34 datasets",
+    "result": "34",
+    "task": "Speech Anti-Spoofing Arena"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 6
  },
  "2612.24280": {
   "claims": [],
@@ -3278,5 +3332,167 @@
   "claims": [],
   "date": "2026-12-19",
   "proposed": 0
+ },
+ "2612.28290": {
+  "claims": [
+   {
+    "benchmark": "BrowseComp-Plus",
+    "metric": "accuracy",
+    "quote": "Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus.",
+    "result": "95.5%",
+    "task": "accuracy"
+   },
+   {
+    "benchmark": "BrowseComp",
+    "metric": "accuracy",
+    "quote": "With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters.",
+    "result": "85.6%",
+    "task": "accuracy"
+   },
+   {
+    "benchmark": "text-only HLE with tools",
+    "metric": "accuracy",
+    "quote": "With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters.",
+    "result": "55.4%",
+    "task": "accuracy"
+   },
+   {
+    "benchmark": "DeepSearchQA",
+    "metric": "accuracy",
+    "quote": "With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters.",
+    "result": "88.0%",
+    "task": "accuracy"
+   },
+   {
+    "benchmark": "BrowseComp",
+    "metric": "accuracy",
+    "quote": "Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.",
+    "result": "89.1%",
+    "task": "accuracy"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 7
+ },
+ "2612.29072": {
+  "claims": [
+   {
+    "benchmark": "LIBERO",
+    "metric": "training costs",
+    "quote": "On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%.",
+    "result": "over 80%",
+    "task": "training cost reduction"
+   },
+   {
+    "benchmark": "LIBERO",
+    "metric": "inference token costs",
+    "quote": "On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%.",
+    "result": "78%",
+    "task": "inference token cost reduction"
+   },
+   {
+    "benchmark": "LIBERO",
+    "metric": "success rates",
+    "quote": "On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%.",
+    "result": "from 73.4% to 76.5%",
+    "task": "success rate improvement"
+   },
+   {
+    "benchmark": "zero-shot RoboLab benchmark",
+    "metric": "inference token costs",
+    "quote": "On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+    "result": "80%",
+    "task": "inference token cost reduction"
+   },
+   {
+    "benchmark": "zero-shot RoboLab benchmark",
+    "metric": "success rates",
+    "quote": "On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+    "result": "from 20.4% to 26.8%",
+    "task": "success rate improvement"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 5
+ },
+ "2612.29132": {
+  "claims": [
+   {
+    "benchmark": "CyberGym",
+    "metric": "%",
+    "quote": "it raises the reproduction rate on CyberGym from 28.47% to 42.87%",
+    "result": "42.87%",
+    "task": "reproduction rate"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 1
+ },
+ "2612.29160": {
+  "claims": [
+   {
+    "benchmark": "oMLX",
+    "metric": "follow-up time-to-first-token",
+    "quote": "reduces follow-up time-to-first-token from 3 s to below 0.1 s",
+    "result": "3 s to below 0.1 s",
+    "task": "Time-to-first-token"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 5
+ },
+ "2612.29238": {
+  "claims": [
+   {
+    "benchmark": "WorldAtlas",
+    "metric": "core image-conditioned world specifications",
+    "quote": "5,000 core image-conditioned world specifications",
+    "result": "5,000",
+    "task": "world generation"
+   },
+   {
+    "benchmark": "WorldAtlas",
+    "metric": "duration-specific memory inputs",
+    "quote": "960 duration-specific memory inputs",
+    "result": "960",
+    "task": "world generation"
+   },
+   {
+    "benchmark": "WorldAtlas",
+    "metric": "evaluator-side reference videos",
+    "quote": "4,961 evaluator-side reference videos",
+    "result": "4,961",
+    "task": "world generation"
+   },
+   {
+    "benchmark": "WorldAtlas",
+    "metric": "models/variants",
+    "quote": "44 models/variants",
+    "result": "44",
+    "task": "world generation"
+   },
+   {
+    "benchmark": "WorldAtlas",
+    "metric": "leaderboard runs",
+    "quote": "113 leaderboard runs",
+    "result": "113",
+    "task": "world generation"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 8
+ },
+ "2612.29408": {
+  "claims": [
+   {
+    "benchmark": "AutoCV-Bench",
+    "metric": "Number of problems",
+    "quote": "AutoCV-Bench , 46 application-level computer vision problems",
+    "result": "46",
+    "task": "Computer vision problem count"
+   }
+  ],
+  "date": "2026-12-20",
+  "proposed": 1
  }
 }

@@ -1,8 +1,16 @@
 {
  "schema_version": 2,
- "total_days": 61,
- "total_papers": 5244,
+ "total_days": 62,
+ "total_papers": 5291,
  "days": [
+  {
+   "date": "2026-12-20",
+   "paper_count": 200,
+   "featured": [
+    "2612.29072",
+    "2612.23279"
+   ]
+  },
   {
    "date": "2026-12-19",
    "paper_count": 200,
