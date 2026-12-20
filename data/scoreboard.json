@@ -1,45 +1,45 @@
 {
- "days": 14,
+ "days": 21,
  "first": "2026-10-31",
- "generated_at": "2026-12-13T09:31:00.229431+00:00",
- "last": "2026-11-13",
+ "generated_at": "2026-12-20T00:36:35.422495+00:00",
+ "last": "2026-11-20",
  "min_age": 30,
  "rankers": {
   "hf-upvotes": {
-   "days": 14,
-   "hit": 0.214,
-   "p10": 0.193,
-   "spearman": 0.093
+   "days": 21,
+   "hit": 0.286,
+   "p10": 0.19,
+   "spearman": 0.101
   },
   "live": {
-   "days": 14,
-   "hit": 0.286,
-   "p10": 0.221,
-   "spearman": 0.186
+   "days": 21,
+   "hit": 0.524,
+   "p10": 0.238,
+   "spearman": 0.196
   },
   "random": {
-   "days": 14,
-   "hit": 0.056,
-   "p10": 0.056,
+   "days": 21,
+   "hit": 0.059,
+   "p10": 0.059,
    "spearman": 0.0
   },
   "v1": {
-   "days": 14,
-   "hit": 0.214,
-   "p10": 0.214,
-   "spearman": 0.07
+   "days": 21,
+   "hit": 0.19,
+   "p10": 0.19,
+   "spearman": 0.055
   },
   "v2": {
-   "days": 14,
-   "hit": 0.5,
-   "p10": 0.3,
-   "spearman": 0.291
+   "days": 21,
+   "hit": 0.571,
+   "p10": 0.281,
+   "spearman": 0.263
   },
   "v3 on saved fields": {
-   "days": 14,
-   "hit": 0.786,
-   "p10": 0.393,
-   "spearman": 0.375
+   "days": 21,
+   "hit": 0.81,
+   "p10": 0.362,
+   "spearman": 0.36
   }
  },
  "target": "mean percentile of Semantic Scholar citations and GitHub stars, measured now",
