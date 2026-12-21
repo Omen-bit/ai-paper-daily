@@ -3333,6 +3333,11 @@
   "date": "2026-12-19",
   "proposed": 0
  },
+ "2612.28044": {
+  "claims": [],
+  "date": "2026-12-21",
+  "proposed": 0
+ },
  "2612.28290": {
   "claims": [
    {
@@ -3373,6 +3378,31 @@
   ],
   "date": "2026-12-20",
   "proposed": 7
+ },
+ "2612.28817": {
+  "claims": [
+   {
+    "benchmark": "Independent variants",
+    "metric": "Solved percentage",
+    "quote": "the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960)",
+    "result": "45.8%",
+    "task": "High-Level evaluations"
+   },
+   {
+    "benchmark": "Fixed-start task solvability",
+    "metric": "Count",
+    "quote": "privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability",
+    "result": "48/48",
+    "task": "Native track"
+   }
+  ],
+  "date": "2026-12-21",
+  "proposed": 4
+ },
+ "2612.29005": {
+  "claims": [],
+  "date": "2026-12-21",
+  "proposed": 0
  },
  "2612.29072": {
   "claims": [

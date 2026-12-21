@@ -316,6 +316,13 @@
   "v": 6
  },
  "Aligarh Muslim University": {},
+ "Allegheny Health Network": {
+  "checked": "2026-12-21",
+  "file": "allegheny-health-network.png",
+  "qid": "Q7986183",
+  "source": "website https://www.ahn.org/",
+  "v": 6
+ },
  "Amazon": {
   "checked": "2026-11-07",
   "file": "amazon.png",
@@ -663,6 +670,13 @@
   "file": "bineric-ai.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Binghamton University": {
+  "checked": "2026-12-21",
+  "file": "binghamton-university.png",
+  "qid": "Q863813",
+  "source": "website https://www.binghamton.edu",
   "v": 6
  },
  "BitmanagerAI Speech Lab": {
@@ -1318,6 +1332,13 @@
   "file": "dalian-university-of-technology.png",
   "qid": "Q1477368",
   "source": "website https://www.dlut.edu.cn",
+  "v": 6
+ },
+ "Damen Shipyards Group": {
+  "checked": "2026-12-21",
+  "file": "damen-shipyards-group.png",
+  "qid": "Q950580",
+  "source": "website http://www.damen.nl/",
   "v": 6
  },
  "Dartmouth College": {
@@ -2490,6 +2511,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "InferLink": {
+  "checked": "2026-12-21",
+  "qid": "",
+  "v": 6
+ },
  "InfiX.ai": {
   "checked": "2026-11-07",
   "file": "infix-ai.png",
@@ -3421,7 +3447,7 @@
   "v": 6
  },
  "McMaster University": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-21",
   "qid": "Q632891",
   "v": 6
  },
@@ -4010,6 +4036,13 @@
   "source": "website https://www.neu.edu.cn",
   "v": 6
  },
+ "Northumbria University": {
+  "checked": "2026-12-21",
+  "file": "northumbria-university.png",
+  "qid": "Q2503794",
+  "source": "website https://www.northumbria.ac.uk/",
+  "v": 6
+ },
  "Northwest University": {
   "checked": "2026-12-18",
   "file": "northwest-university.png",
@@ -4349,7 +4382,7 @@
   "v": 6
  },
  "Polytechnique Montréal": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-21",
   "qid": "Q273619",
   "v": 6
  },
@@ -4515,6 +4548,13 @@
   "file": "rwth-aachen-university.png",
   "qid": "Q273263",
   "source": "website https://www.rwth-aachen.de/",
+  "v": 6
+ },
+ "Radboud University Medical Center": {
+  "checked": "2026-12-21",
+  "file": "radboud-university-medical-center.png",
+  "qid": "Q2594321",
+  "source": "website https://www.radboudumc.nl",
   "v": 6
  },
  "Radboud University Nijmegen": {
@@ -5642,6 +5682,7 @@
   "source": "website https://www.osu.edu/",
   "v": 6
  },
+ "The Open University": {},
  "The Sequential Learning Group": {
   "checked": "2026-11-05",
   "file": "the-sequential-learning-group.png",
@@ -5983,6 +6024,7 @@
   "source": "website https://uit.no",
   "v": 6
  },
+ "Ukrainian Catholic University": {},
  "Umeå University": {
   "checked": "2026-12-20",
   "qid": "Q1144565",
@@ -6692,7 +6734,7 @@
   "v": 6
  },
  "University of Missouri": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-21",
   "qid": "Q579968",
   "v": 6
  },
@@ -7006,6 +7048,13 @@
   "file": "university-of-udine.png",
   "qid": "Q2307935",
   "source": "website https://www.uniud.it",
+  "v": 6
+ },
+ "University of Urbino": {
+  "checked": "2026-12-21",
+  "file": "university-of-urbino.png",
+  "qid": "Q2119752",
+  "source": "website https://www.uniurb.it",
   "v": 6
  },
  "University of Utah": {
