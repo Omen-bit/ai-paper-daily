@@ -3305,6 +3305,33 @@
   "date": "2026-12-19",
   "proposed": 5
  },
+ "2612.25628": {
+  "claims": [
+   {
+    "benchmark": "FEAL",
+    "metric": "pass rate",
+    "quote": "GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate.",
+    "result": "15/90",
+    "task": "task pass rate"
+   },
+   {
+    "benchmark": "FEAL",
+    "metric": "percentage of failures misreading measurements",
+    "quote": "Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence.",
+    "result": "50.1%",
+    "task": "failure type distribution"
+   },
+   {
+    "benchmark": "FEAL",
+    "metric": "percentage of runs with safety violations",
+    "quote": "In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents.",
+    "result": "6.4%",
+    "task": "safety violations"
+   }
+  ],
+  "date": "2026-12-22",
+  "proposed": 3
+ },
  "2612.25956": {
   "claims": [
    {
@@ -3337,6 +3364,31 @@
   "claims": [],
   "date": "2026-12-21",
   "proposed": 0
+ },
+ "2612.28106": {
+  "claims": [],
+  "date": "2026-12-22",
+  "proposed": 0
+ },
+ "2612.28220": {
+  "claims": [
+   {
+    "benchmark": "MATH-500",
+    "metric": "percentage points",
+    "quote": "On MATH-500 at 4,096 tokens, an independent baseline anchor identifies 110 problems where Ouro-2.6B gains 18.64 percentage points;",
+    "result": "18.64",
+    "task": "accuracy gain"
+   },
+   {
+    "benchmark": "MATH-500",
+    "metric": "tokens saved",
+    "quote": "the other 390 provide 72% of tokens saved with a -0.13-point accuracy change.",
+    "result": "72%",
+    "task": "token savings"
+   }
+  ],
+  "date": "2026-12-22",
+  "proposed": 5
  },
  "2612.28290": {
   "claims": [
@@ -3398,6 +3450,52 @@
   ],
   "date": "2026-12-21",
   "proposed": 4
+ },
+ "2612.28870": {
+  "claims": [],
+  "date": "2026-12-22",
+  "proposed": 0
+ },
+ "2612.28911": {
+  "claims": [
+   {
+    "benchmark": "Full-Duplex-Bench (FDB v1-v3)",
+    "metric": "score",
+    "quote": "ALICE-Live achieves the highest reported scores on interruption response (90.5%)",
+    "result": "90.5%",
+    "task": "interruption response"
+   },
+   {
+    "benchmark": "Full-Duplex-Bench (FDB v1-v3)",
+    "metric": "pass@1",
+    "quote": "disfluent tool pass@1 (72.0%)",
+    "result": "72.0%",
+    "task": "disfluent tool pass@1"
+   },
+   {
+    "benchmark": "Full-Duplex-Bench (FDB v1-v3)",
+    "metric": "score",
+    "quote": "live dialogue (4.212/5, official Gemini-2.5-Flash judge)",
+    "result": "4.212/5",
+    "task": "live dialogue"
+   },
+   {
+    "benchmark": "Full-Duplex-Bench (FDB v1-v3)",
+    "metric": "p50 latency",
+    "quote": "0.589 s p50 first audio on answered turns",
+    "result": "0.589 s",
+    "task": "first audio on answered turns"
+   },
+   {
+    "benchmark": "Big-Bench Audio",
+    "metric": "score",
+    "quote": "scores 96.4% on Big-Bench Audio",
+    "result": "96.4%",
+    "task": "Big-Bench Audio"
+   }
+  ],
+  "date": "2026-12-22",
+  "proposed": 12
  },
  "2612.29005": {
   "claims": [],
@@ -3512,6 +3610,40 @@
   "date": "2026-12-20",
   "proposed": 8
  },
+ "2612.29393": {
+  "claims": [
+   {
+    "benchmark": "Flint",
+    "metric": "size",
+    "quote": "Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
+    "result": "283",
+    "task": "physical puzzles"
+   },
+   {
+    "benchmark": "Flint",
+    "metric": "success rate",
+    "quote": "The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months.",
+    "result": "25.6%",
+    "task": "embodied fluid intelligence"
+   },
+   {
+    "benchmark": "Flint",
+    "metric": "success rate",
+    "quote": "The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months.",
+    "result": "98.1%",
+    "task": "embodied fluid intelligence"
+   },
+   {
+    "benchmark": "Flint",
+    "metric": "human success rate",
+    "quote": "In comparison, human testers solved 92.9% of Flint environments on average.",
+    "result": "92.9%",
+    "task": "embodied fluid intelligence"
+   }
+  ],
+  "date": "2026-12-22",
+  "proposed": 4
+ },
  "2612.29408": {
   "claims": [
    {
@@ -3524,5 +3656,10 @@
   ],
   "date": "2026-12-20",
   "proposed": 1
+ },
+ "2612.29437": {
+  "claims": [],
+  "date": "2026-12-22",
+  "proposed": 3
  }
 }
