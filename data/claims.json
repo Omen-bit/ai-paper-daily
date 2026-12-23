@@ -2496,6 +2496,19 @@
   "date": "2026-12-12",
   "proposed": 4
  },
+ "2612.10994": {
+  "claims": [
+   {
+    "benchmark": "Terminal-Bench 2.1",
+    "metric": "pass@1",
+    "quote": "On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64%",
+    "result": "42.70% to 62.64%",
+    "task": "Terminal-Bench 2.1"
+   }
+  ],
+  "date": "2026-12-23",
+  "proposed": 2
+ },
  "2612.11116": {
   "claims": [
    {
@@ -3117,6 +3130,11 @@
   "date": "2026-12-18",
   "proposed": 1
  },
+ "2612.19990": {
+  "claims": [],
+  "date": "2026-12-23",
+  "proposed": 0
+ },
  "2612.20089": {
   "claims": [],
   "date": "2026-12-17",
@@ -3176,6 +3194,11 @@
   ],
   "date": "2026-12-17",
   "proposed": 3
+ },
+ "2612.22483": {
+  "claims": [],
+  "date": "2026-12-23",
+  "proposed": 2
  },
  "2612.22854": {
   "claims": [
@@ -3451,6 +3474,47 @@
   "date": "2026-12-21",
   "proposed": 4
  },
+ "2612.28863": {
+  "claims": [
+   {
+    "benchmark": "End-to-End Target Pass@1",
+    "metric": "Pass@1",
+    "quote": "99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code.",
+    "result": "48.3%",
+    "task": "Baseline competence"
+   },
+   {
+    "benchmark": "strict three-run reliability",
+    "metric": "Reliability",
+    "quote": "99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code.",
+    "result": "33.6%",
+    "task": "Strict three-run reliability"
+   },
+   {
+    "benchmark": "latent accuracy",
+    "metric": "Accuracy improvement",
+    "quote": "Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution:",
+    "result": "up to 29.5 percentage points",
+    "task": "Task-agnostic pre-flight system prompts"
+   },
+   {
+    "benchmark": "blanket token overhead",
+    "metric": "Token overhead",
+    "quote": "it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing.",
+    "result": "+62% to +149%",
+    "task": "Harness-level prompting"
+   },
+   {
+    "benchmark": "full-suite mean",
+    "metric": "Mean performance",
+    "quote": "it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing.",
+    "result": "72.8%",
+    "task": "Full-suite mean"
+   }
+  ],
+  "date": "2026-12-23",
+  "proposed": 7
+ },
  "2612.28870": {
   "claims": [],
   "date": "2026-12-22",
@@ -3661,5 +3725,78 @@
   "claims": [],
   "date": "2026-12-22",
   "proposed": 3
+ },
+ "2612.29491": {
+  "claims": [
+   {
+    "benchmark": "Instruct SFT",
+    "metric": "average improvement",
+    "quote": "On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT",
+    "result": "4.7 points",
+    "task": "All eight benchmarks"
+   },
+   {
+    "benchmark": "Think SFT",
+    "metric": "average improvement",
+    "quote": "On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT",
+    "result": "9.9 points",
+    "task": "All eight benchmarks"
+   },
+   {
+    "benchmark": "Instruct SFT",
+    "metric": "increase",
+    "quote": "its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively",
+    "result": "0.4 points",
+    "task": "Five-benchmark general-capability mean"
+   },
+   {
+    "benchmark": "Think SFT",
+    "metric": "increase",
+    "quote": "its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively",
+    "result": "3.3 points",
+    "task": "Five-benchmark general-capability mean"
+   }
+  ],
+  "date": "2026-12-23",
+  "proposed": 4
+ },
+ "2612.30011": {
+  "claims": [
+   {
+    "benchmark": "Neural 3D Video",
+    "metric": "PSNR",
+    "quote": "our method improves PSNR over Uniform 4DSH by 0.86 dB",
+    "result": "0.86 dB",
+    "task": "PSNR improvement"
+   },
+   {
+    "benchmark": "Neural 3D Video",
+    "metric": "percentage of active rows",
+    "quote": "with 6.4% of non-DC coefficient rows active",
+    "result": "6.4%",
+    "task": "Active coefficient rows"
+   },
+   {
+    "benchmark": "Neural 3D Video",
+    "metric": "model size ratio",
+    "quote": "4.8x smaller models",
+    "result": "4.8x",
+    "task": "Model size reduction"
+   },
+   {
+    "benchmark": "Neural 3D Video",
+    "metric": "FPS",
+    "quote": "rendering at 1841 FPS",
+    "result": "1841 FPS",
+    "task": "Rendering speed"
+   }
+  ],
+  "date": "2026-12-23",
+  "proposed": 4
+ },
+ "2612.31362": {
+  "claims": [],
+  "date": "2026-12-23",
+  "proposed": 0
  }
 }
