@@ -41,6 +41,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "AGH University of Krakow": {
+  "checked": "2026-12-24",
+  "qid": "Q414245",
+  "v": 6
+ },
  "AIEyes Technologies (Hong Kong) Co., Limited": {
   "checked": "2026-11-12",
   "file": "aieyes-technologies-hong-kong-co-limited.png",
@@ -353,6 +358,7 @@
   "source": "website https://www.aus.edu",
   "v": 6
  },
+ "Amirkabir University of Technology": {},
  "AmphionLive": {
   "checked": "2026-12-10",
   "file": "amphionlive.png",
@@ -1384,6 +1390,13 @@
   "qid": "Q1002806",
   "v": 6
  },
+ "Dalian Minzu University": {
+  "checked": "2026-12-24",
+  "file": "dalian-minzu-university.png",
+  "qid": "Q1074308",
+  "source": "website https://www.dlnu.edu.cn",
+  "v": 6
+ },
  "Dalian University of Technology": {
   "checked": "2026-11-07",
   "file": "dalian-university-of-technology.png",
@@ -1434,6 +1447,13 @@
  "DeepCybo": {
   "checked": "2026-12-23",
   "file": "deepcybo.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "DeepLethe": {
+  "checked": "2026-12-24",
+  "file": "deeplethe.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -1503,6 +1523,13 @@
  "Drexel University": {
   "checked": "2026-12-10",
   "qid": "Q603034",
+  "v": 6
+ },
+ "Duke NLP": {
+  "checked": "2026-12-24",
+  "file": "duke-nlp.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Duke University": {
@@ -1598,6 +1625,13 @@
   "checked": "2026-12-02",
   "file": "ecole-des-ponts-paristech.png",
   "qid": "Q273523",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Ecole polytechnique": {
+  "checked": "2026-12-24",
+  "file": "ecole-polytechnique.png",
+  "qid": "",
   "source": "Hugging Face",
   "v": 6
  },
@@ -1769,7 +1803,7 @@
   "v": 6
  },
  "Flanders Make": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-24",
   "qid": "",
   "v": 6
  },
@@ -1941,6 +1975,13 @@
   "source": "website https://www.ucl.ac.uk/life-sciences/gatsby",
   "v": 6
  },
+ "GenMI, MBZUAI": {
+  "checked": "2026-12-24",
+  "file": "genmi-mbzuai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Genentech": {
   "checked": "2026-11-18",
   "file": "genentech.png",
@@ -2013,6 +2054,13 @@
   "file": "gigaai.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Goa Institute of Management": {
+  "checked": "2026-12-24",
+  "file": "goa-institute-of-management.png",
+  "qid": "Q5575078",
+  "source": "website https://gim.ac.in",
   "v": 6
  },
  "Goddard Space Flight Center": {
@@ -2624,7 +2672,13 @@
   "source": "website https://iith.ac.in",
   "v": 6
  },
- "Indian Institute of Technology Jodhpur": {},
+ "Indian Institute of Technology Jodhpur": {
+  "checked": "2026-12-24",
+  "file": "indian-institute-of-technology-jodhpur.png",
+  "qid": "Q1814816",
+  "source": "website https://iitj.ac.in",
+  "v": 6
+ },
  "Indian Institute of Technology Kanpur": {
   "checked": "2026-11-28",
   "qid": "Q782682",
@@ -3600,6 +3654,13 @@
   "qid": "Q188370",
   "v": 6
  },
+ "Massachusetts General Hospital": {
+  "checked": "2026-12-24",
+  "file": "massachusetts-general-hospital.png",
+  "qid": "Q126412",
+  "source": "website http://www.massgeneral.org/",
+  "v": 6
+ },
  "Mathis Group @ EPFL": {
   "checked": "2026-11-05",
   "file": "mathis-group-epfl.png",
@@ -3619,6 +3680,13 @@
   "file": "max-planck-institute-for-human-development.png",
   "qid": "Q772059",
   "source": "website https://www.mpib-berlin.mpg.de/en",
+  "v": 6
+ },
+ "Max Planck Institute for Informatics": {
+  "checked": "2026-12-24",
+  "file": "max-planck-institute-for-informatics.png",
+  "qid": "Q565400",
+  "source": "website https://www.mpi-inf.mpg.de/home/",
   "v": 6
  },
  "Max Planck Institute for Intelligent Systems": {
@@ -3779,6 +3847,11 @@
   "file": "mininglamp.png",
   "qid": "",
   "source": "website https://www.mininglamp.com",
+  "v": 6
+ },
+ "Minnan Normal University": {
+  "checked": "2026-12-24",
+  "qid": "Q8070488",
   "v": 6
  },
  "MirroS": {
@@ -4193,6 +4266,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Netflix": {
+  "checked": "2026-12-24",
+  "file": "netflix.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Netherlands Forensic Institute": {
   "checked": "2026-12-08",
   "file": "netherlands-forensic-institute.png",
@@ -4205,6 +4285,13 @@
   "file": "netherlands-organisation-for-applied-scientific-research.png",
   "qid": "Q1867222",
   "source": "website https://www.tno.nl",
+  "v": 6
+ },
+ "Neuramorphic": {
+  "checked": "2026-12-24",
+  "file": "neuramorphic.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "New Jersey Institute of Technology": {
@@ -4345,6 +4432,13 @@
   "file": "ocean-university-of-china.png",
   "qid": "Q1074015",
   "source": "website https://www.ouc.edu.cn",
+  "v": 6
+ },
+ "Odyssey": {
+  "checked": "2026-12-24",
+  "file": "odyssey.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Okayama Prefectural University": {
@@ -4527,6 +4621,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Personalized&Inclusive Intelligence Research": {
+  "checked": "2026-12-24",
+  "qid": "",
+  "v": 6
+ },
  "Phenikaa": {
   "checked": "2026-12-17",
   "qid": "",
@@ -4625,6 +4724,13 @@
   "file": "portuguese-air-force-academy.png",
   "qid": "Q7232604",
   "source": "website http://www.academiafa.edu.pt",
+  "v": 6
+ },
+ "Prague University of Economics and Business": {
+  "checked": "2026-12-24",
+  "file": "prague-university-of-economics-and-business.png",
+  "qid": "Q1063665",
+  "source": "Hugging Face",
   "v": 6
  },
  "Prime Intellect": {
@@ -5655,6 +5761,13 @@
   "qid": "",
   "v": 6
  },
+ "THUIR": {
+  "checked": "2026-12-24",
+  "file": "thuir.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "TMLR Group": {
   "checked": "2026-11-11",
   "file": "tmlr-group.png",
@@ -5908,6 +6021,13 @@
   "v": 6
  },
  "The Alan Turing Institute": {},
+ "The Australian National University": {
+  "checked": "2026-12-24",
+  "file": "the-australian-national-university.png",
+  "qid": "Q127990",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "The Chinese University of Hong Kong - Database Group": {
   "checked": "2026-11-12",
   "file": "the-chinese-university-of-hong-kong-database-group.png",
@@ -6154,6 +6274,11 @@
   "file": "tribhuvan-university.png",
   "qid": "Q588239",
   "source": "website https://tu.edu.np/",
+  "v": 6
+ },
+ "Trinity College Dublin": {
+  "checked": "2026-12-24",
+  "qid": "Q258464",
   "v": 6
  },
  "Trường Đại học Khoa học và Công nghệ Hà Nội": {
@@ -6853,6 +6978,13 @@
   "file": "university-of-glasgow.png",
   "qid": "Q192775",
   "source": "website https://www.gla.ac.uk/",
+  "v": 6
+ },
+ "University of Groningen": {
+  "checked": "2026-12-24",
+  "file": "university-of-groningen.png",
+  "qid": "Q850730",
+  "source": "website https://www.rug.nl",
   "v": 6
  },
  "University of Göttingen": {
@@ -7597,7 +7729,7 @@
   "v": 6
  },
  "Université Paris-Saclay": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-24",
   "qid": "Q109409389",
   "v": 6
  },
@@ -7872,6 +8004,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Weill Cornell Medicine": {
+  "checked": "2026-12-24",
+  "file": "weill-cornell-medicine.png",
+  "qid": "Q3567094",
+  "source": "website https://weill.cornell.edu",
+  "v": 6
+ },
  "Weizmann Institute of Science": {
   "checked": "2026-12-20",
   "qid": "Q4182",
@@ -7919,6 +8058,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Wuhan Univeristy": {
+  "checked": "2026-12-24",
+  "file": "wuhan-univeristy.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "Wuhan University": {
   "checked": "2026-11-18",
@@ -8026,6 +8172,13 @@
   "source": "website https://www.xju.edu.cn",
   "v": 6
  },
+ "Yale NLP Lab": {
+  "checked": "2026-12-24",
+  "file": "yale-nlp-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Yale University": {
   "checked": "2026-11-07",
   "file": "yale-university.png",
@@ -8121,6 +8274,11 @@
   "qid": "Q197543",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Zhejiang University of Science and Technology": {
+  "checked": "2026-12-24",
+  "qid": "Q1622235",
+  "v": 6
  },
  "Zhejiang University of Technology": {
   "checked": "2026-12-03",

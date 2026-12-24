@@ -3798,5 +3798,156 @@
   "claims": [],
   "date": "2026-12-23",
   "proposed": 0
+ },
+ "2612.32252": {
+  "claims": [
+   {
+    "benchmark": "miniF2F",
+    "metric": "pass@4",
+    "quote": "For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F",
+    "result": "70.49%",
+    "task": "pass@4"
+   }
+  ],
+  "date": "2026-12-24",
+  "proposed": 2
+ },
+ "2612.33171": {
+  "claims": [
+   {
+    "benchmark": "joint track",
+    "metric": "points",
+    "quote": "the strongest agents match a human baseline within single domains, but trail it by an observed 5.5 points on the joint track",
+    "result": "5.5",
+    "task": "performance comparison"
+   }
+  ],
+  "date": "2026-12-24",
+  "proposed": 1
+ },
+ "2612.34128": {
+  "claims": [],
+  "date": "2026-12-24",
+  "proposed": 0
+ },
+ "2612.34425": {
+  "claims": [
+   {
+    "benchmark": "seven question-answering benchmarks",
+    "metric": "average exact match",
+    "quote": "On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively.",
+    "result": "45.41%",
+    "task": "question-answering"
+   },
+   {
+    "benchmark": "seven question-answering benchmarks",
+    "metric": "average exact match",
+    "quote": "On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively.",
+    "result": "48.89%",
+    "task": "question-answering"
+   }
+  ],
+  "date": "2026-12-24",
+  "proposed": 2
+ },
+ "2612.34628": {
+  "claims": [
+   {
+    "benchmark": "ProgramBench",
+    "metric": "points",
+    "quote": "beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench.",
+    "result": "8.9",
+    "task": "performance comparison"
+   },
+   {
+    "benchmark": "SMT-COMP 2026",
+    "metric": "active agents",
+    "quote": "outscored all five SMT-COMP 2026 track winners with up to 147 active agents.",
+    "result": "147",
+    "task": "performance comparison"
+   }
+  ],
+  "date": "2026-12-24",
+  "proposed": 2
+ },
+ "2612.35187": {
+  "claims": [
+   {
+    "benchmark": "GSM8K",
+    "metric": "accuracy",
+    "quote": "for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by just 2 points, compared to 8 points for reasoning.",
+    "result": "2 points",
+    "task": "non-thinking accuracy"
+   },
+   {
+    "benchmark": "GSM8K",
+    "metric": "accuracy",
+    "quote": "for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by just 2 points, compared to 8 points for reasoning.",
+    "result": "8 points",
+    "task": "reasoning accuracy"
+   },
+   {
+    "benchmark": "GSM8K",
+    "metric": "gap closure",
+    "quote": "SAND closes 87-104% of the accuracy gap between the two modes",
+    "result": "87-104%",
+    "task": "accuracy gap closure"
+   },
+   {
+    "benchmark": "MATH-500",
+    "metric": "gap closure",
+    "quote": "SAND closes 87-104% of the accuracy gap between the two modes",
+    "result": "87-104%",
+    "task": "accuracy gap closure"
+   },
+   {
+    "benchmark": "GSM8K",
+    "metric": "token savings",
+    "quote": "generating up to 41% fewer tokens than reasoning",
+    "result": "41%",
+    "task": "token generation"
+   }
+  ],
+  "date": "2026-12-24",
+  "proposed": 8
+ },
+ "2612.35410": {
+  "claims": [
+   {
+    "benchmark": "basic verification",
+    "metric": "pass rate",
+    "quote": "frontier models pass basic verification on 86.7%--100% of circuits",
+    "result": "86.7%--100%",
+    "task": "basic verification"
+   },
+   {
+    "benchmark": "held-out stress evaluation",
+    "metric": "fall behind human experts",
+    "quote": "Under held-out stress evaluation, however, 94.5% of passing agent layouts fall behind human experts on at least one stress test",
+    "result": "94.5%",
+    "task": "stress evaluation"
+   },
+   {
+    "benchmark": "other four physical stress tests",
+    "metric": "trail on at least one test",
+    "quote": "even beyond vias, 45.9% still trail on at least one of the other four physical stress tests",
+    "result": "45.9%",
+    "task": "physical stress tests"
+   },
+   {
+    "benchmark": "Stress-Win%",
+    "metric": "lead over strongest agent",
+    "quote": "Overall, human experts lead the strongest agent by a significant 15.0 percentage points on Stress-Win%",
+    "result": "15.0 percentage points",
+    "task": "Stress-Win%"
+   }
+  ],
+  "date": "2026-12-24",
+  "proposed": 4
+ },
+ "2612.35523": {
+  "claims": [],
+  "date": "2026-12-24",
+  "proposed": 0
  }
 }
