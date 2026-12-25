@@ -3870,6 +3870,40 @@
   "date": "2026-12-24",
   "proposed": 2
  },
+ "2612.34691": {
+  "claims": [
+   {
+    "benchmark": "LiveGeneBench",
+    "metric": "task completion rate",
+    "quote": "passes only 53.8% of tasks end-to-end",
+    "result": "53.8%",
+    "task": "end-to-end"
+   },
+   {
+    "benchmark": "LiveGeneBench",
+    "metric": "task completion rate",
+    "quote": "passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding",
+    "result": "52.5%",
+    "task": "positive-variant mechanistic grounding"
+   },
+   {
+    "benchmark": "LiveGeneBench",
+    "metric": "task completion rate",
+    "quote": "0.390 on genome-wide discovery vs. 0.642 on variant prioritization",
+    "result": "0.390",
+    "task": "genome-wide discovery"
+   },
+   {
+    "benchmark": "LiveGeneBench",
+    "metric": "task completion rate",
+    "quote": "0.390 on genome-wide discovery vs. 0.642 on variant prioritization",
+    "result": "0.642",
+    "task": "variant prioritization"
+   }
+  ],
+  "date": "2026-12-25",
+  "proposed": 4
+ },
  "2612.35187": {
   "claims": [
    {
@@ -3945,9 +3979,70 @@
   "date": "2026-12-24",
   "proposed": 4
  },
+ "2612.35478": {
+  "claims": [],
+  "date": "2026-12-25",
+  "proposed": 1
+ },
  "2612.35523": {
   "claims": [],
   "date": "2026-12-24",
+  "proposed": 0
+ },
+ "2612.36232": {
+  "claims": [],
+  "date": "2026-12-25",
+  "proposed": 2
+ },
+ "2612.36899": {
+  "claims": [
+   {
+    "benchmark": "nine simulated multi-turn conversations",
+    "metric": "cloud token consumption reduction",
+    "quote": "Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44.",
+    "result": "42.61%",
+    "task": "Hybrid vs cloud-only inference"
+   },
+   {
+    "benchmark": "nine simulated multi-turn conversations",
+    "metric": "estimated API charges reduction",
+    "quote": "Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44.",
+    "result": "38.05%",
+    "task": "Hybrid vs cloud-only inference"
+   },
+   {
+    "benchmark": "nine simulated multi-turn conversations",
+    "metric": "mean composite score",
+    "quote": "Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44.",
+    "result": "95.53 to 86.44",
+    "task": "Hybrid vs cloud-only inference"
+   },
+   {
+    "benchmark": "LFM3-1.7B",
+    "metric": "speedup over BF16 baseline",
+    "quote": "In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines.",
+    "result": "2.83x",
+    "task": "Decoding speedup"
+   },
+   {
+    "benchmark": "MiniCPM-V-4.7-35B-A3B",
+    "metric": "speedup over BF16 baseline",
+    "quote": "In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines.",
+    "result": "3.40x",
+    "task": "Decoding speedup"
+   }
+  ],
+  "date": "2026-12-25",
+  "proposed": 5
+ },
+ "2612.37737": {
+  "claims": [],
+  "date": "2026-12-25",
+  "proposed": 0
+ },
+ "2612.37744": {
+  "claims": [],
+  "date": "2026-12-25",
   "proposed": 0
  }
 }

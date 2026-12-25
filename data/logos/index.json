@@ -46,6 +46,13 @@
   "qid": "Q414245",
   "v": 6
  },
+ "AI SEO Lab Notes": {
+  "checked": "2026-12-25",
+  "file": "ai-seo-lab-notes.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "AIEyes Technologies (Hong Kong) Co., Limited": {
   "checked": "2026-11-12",
   "file": "aieyes-technologies-hong-kong-co-limited.png",
@@ -379,7 +386,7 @@
   "v": 6
  },
  "Anhui University": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-25",
   "qid": "Q545540",
   "v": 6
  },
@@ -395,6 +402,13 @@
   "file": "anna-university-chennai.png",
   "qid": "Q165053",
   "source": "website https://www.annauniv.edu/",
+  "v": 6
+ },
+ "Ant Digital": {
+  "checked": "2026-12-25",
+  "file": "ant-digital.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Ant Group": {
@@ -512,6 +526,13 @@
  "BE2R Lab": {
   "checked": "2026-11-21",
   "file": "be2r-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "BIGDATA ANALYTICS ENGINEERING LAB, Pusan National University, Busan, Korea": {
+  "checked": "2026-12-25",
+  "file": "bigdata-analytics-engineering-lab-pusan-national-university-.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -1120,6 +1141,11 @@
   "file": "chinese-academy-of-sciences.png",
   "qid": "Q530471",
   "source": "website https://www.cas.cn",
+  "v": 6
+ },
+ "Chinese Institute for Brain Research": {
+  "checked": "2026-12-25",
+  "qid": "Q107517824",
   "v": 6
  },
  "Chinese University of Hong Kong, Shenzhen": {
@@ -3004,7 +3030,7 @@
   "v": 6
  },
  "Jilin University": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-25",
   "qid": "Q1432030",
   "v": 6
  },
@@ -3675,6 +3701,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Max Planck Institute for Human Cognitive and Brain Sciences": {
+  "checked": "2026-12-25",
+  "file": "max-planck-institute-for-human-cognitive-and-brain-sciences.png",
+  "qid": "Q257792",
+  "source": "website http://www.cbs.mpg.de/en",
+  "v": 6
+ },
  "Max Planck Institute for Human Development": {
   "checked": "2026-12-08",
   "file": "max-planck-institute-for-human-development.png",
@@ -3754,6 +3787,13 @@
  "MemTensor": {
   "checked": "2026-11-28",
   "file": "memtensor.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "MemoraX AI": {
+  "checked": "2026-12-25",
+  "file": "memorax-ai.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -4248,6 +4288,13 @@
  "Natural Language Processing Group, Institute of Computing Technology, Chinese Academy of Science": {
   "checked": "2026-12-23",
   "file": "natural-language-processing-group-institute-of-computing-tec.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Natural and Artificial Intelligence Lab": {
+  "checked": "2026-12-25",
+  "file": "natural-and-artificial-intelligence-lab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -6153,6 +6200,13 @@
   "source": "website https://www.u-tokyo.ac.jp",
   "v": 6
  },
+ "TheWariend": {
+  "checked": "2026-12-25",
+  "file": "thewariend.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Third Intelligence, Inc.": {
   "checked": "2026-11-11",
   "file": "third-intelligence-inc.png",
@@ -6473,6 +6527,11 @@
  "United International University": {
   "checked": "2026-12-15",
   "qid": "Q7887878",
+  "v": 6
+ },
+ "United States National Library of Medicine": {
+  "checked": "2026-12-25",
+  "qid": "Q611833",
   "v": 6
  },
  "Universidad Autónoma de Madrid": {
@@ -7250,7 +7309,7 @@
   "v": 6
  },
  "University of New Brunswick": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-25",
   "qid": "Q1112515",
   "v": 6
  },
@@ -7323,6 +7382,13 @@
  "University of Padua": {
   "checked": "2026-11-26",
   "qid": "Q193510",
+  "v": 6
+ },
+ "University of Parma": {
+  "checked": "2026-12-25",
+  "file": "university-of-parma.png",
+  "qid": "Q1758474",
+  "source": "website https://www.unipr.it",
   "v": 6
  },
  "University of Pennsylvania": {
@@ -7463,7 +7529,7 @@
   "v": 6
  },
  "University of Tehran": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-25",
   "qid": "Q737835",
   "v": 6
  },
