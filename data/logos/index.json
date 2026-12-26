@@ -20,6 +20,11 @@
   "source": "website https://www.3shape.com/",
   "v": 6
  },
+ "3dgameagentbench": {
+  "checked": "2026-12-26",
+  "qid": "",
+  "v": 6
+ },
  "AAIRE - Agents, AI and Retrieval Lab": {
   "checked": "2026-11-18",
   "file": "aaire-agents-ai-and-retrieval-lab.png",
@@ -906,6 +911,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "CVML Group @ Illinois": {
+  "checked": "2026-12-26",
+  "file": "cvml-group-illinois.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "California Institute of Technology": {
   "checked": "2026-11-07",
   "file": "california-institute-of-technology.png",
@@ -1247,7 +1259,13 @@
   "qid": "",
   "v": 6
  },
- "Columbia University": {},
+ "Columbia University": {
+  "checked": "2026-12-26",
+  "file": "columbia-university.png",
+  "qid": "Q49088",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Columbia University Irving Medical Center": {
   "checked": "2026-11-07",
   "file": "columbia-university-irving-medical-center.png",
@@ -2380,6 +2398,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Hiroshima University": {
+  "checked": "2026-12-26",
+  "file": "hiroshima-university.png",
+  "qid": "Q115220",
+  "source": "website http://www.hiroshima-u.ac.jp/index.html",
+  "v": 6
+ },
  "Ho Chi Minh City University of Technology": {
   "checked": "2026-12-16",
   "qid": "Q3101701",
@@ -2397,6 +2422,11 @@
   "file": "hochschule-niederrhein.png",
   "qid": "Q1318081",
   "source": "website https://www.hs-niederrhein.de",
+  "v": 6
+ },
+ "Hohai University": {
+  "checked": "2026-12-26",
+  "qid": "Q662131",
   "v": 6
  },
  "Honda Research Institute, USA": {
@@ -3342,6 +3372,13 @@
  "LLMs For All": {
   "checked": "2026-12-04",
   "file": "llms-for-all.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "LMMs-Lab": {
+  "checked": "2026-12-26",
+  "file": "lmms-lab.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -4501,6 +4538,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Omni Verses": {
+  "checked": "2026-12-26",
+  "file": "omni-verses.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Omron Sinic X Corporation": {},
  "OpenAI": {
   "checked": "2026-11-19",
@@ -5253,6 +5297,11 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "Seoul National University of Science and Technology": {
+  "checked": "2026-12-26",
+  "qid": "Q482678",
+  "v": 6
+ },
  "Seoul Women's University": {
   "checked": "2026-11-26",
   "file": "seoul-women-s-university.png",
@@ -5300,6 +5349,13 @@
   "file": "shandong-university.png",
   "qid": "Q604470",
   "source": "website https://www.sdu.edu.cn",
+  "v": 6
+ },
+ "ShangHai Moqi Intelligent Technology Co., Ltd.": {
+  "checked": "2026-12-26",
+  "file": "shanghai-moqi-intelligent-technology-co-ltd.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Shanghai AI Lab": {
@@ -5589,6 +5645,13 @@
  "Southwestern University of Finance and Economics": {
   "checked": "2026-11-14",
   "qid": "Q1107944",
+  "v": 6
+ },
+ "SpaceNeXt–Spatial Intelligence": {
+  "checked": "2026-12-26",
+  "file": "spacenext-spatial-intelligence.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "SparkShieldLab": {
@@ -7380,7 +7443,7 @@
   "v": 6
  },
  "University of Padua": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "qid": "Q193510",
   "v": 6
  },
@@ -7451,7 +7514,7 @@
   "v": 6
  },
  "University of Science and Technology Beijing": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "qid": "Q1510516",
   "v": 6
  },
@@ -8114,6 +8177,13 @@
  "World Snapshot": {
   "checked": "2026-11-20",
   "file": "world-snapshot.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "WorldEngineAI": {
+  "checked": "2026-12-26",
+  "file": "worldengineai.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
