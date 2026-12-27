@@ -3799,6 +3799,11 @@
   "date": "2026-12-23",
   "proposed": 0
  },
+ "2612.31967": {
+  "claims": [],
+  "date": "2026-12-27",
+  "proposed": 0
+ },
  "2612.32044": {
   "claims": [],
   "date": "2026-12-26",
@@ -3994,6 +3999,26 @@
   "date": "2026-12-24",
   "proposed": 0
  },
+ "2612.35524": {
+  "claims": [
+   {
+    "benchmark": "GPT-6.2-sol",
+    "metric": "accuracy",
+    "quote": "With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+    "result": "98.1%",
+    "task": "perception accuracy"
+   },
+   {
+    "benchmark": "Claude Opus 5",
+    "metric": "accuracy",
+    "quote": "With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+    "result": "12.5 points",
+    "task": "hard tasks perception"
+   }
+  ],
+  "date": "2026-12-27",
+  "proposed": 2
+ },
  "2612.36232": {
   "claims": [],
   "date": "2026-12-25",
@@ -4060,6 +4085,26 @@
   "date": "2026-12-26",
   "proposed": 0
  },
+ "2612.38897": {
+  "claims": [
+   {
+    "benchmark": "OVO-Bench",
+    "metric": "overall score",
+    "quote": "OV2.5-9B achieves an overall score of 72.0 on OVO-Bench, outperforming MOSS-VL-11B (70.2).",
+    "result": "72.0",
+    "task": "video understanding"
+   },
+   {
+    "benchmark": "RefSpatial-Bench",
+    "metric": "score",
+    "quote": "On RefSpatial-Bench, a spatial referring benchmark for robotics, OV2.5-9B surpasses Qwen3.5-9B by 21.4 points (61.4 vs. 40.0).",
+    "result": "61.4",
+    "task": "spatial referring benchmark for robotics"
+   }
+  ],
+  "date": "2026-12-27",
+  "proposed": 2
+ },
  "2612.38977": {
   "claims": [],
   "date": "2026-12-26",
@@ -4070,9 +4115,86 @@
   "date": "2026-12-26",
   "proposed": 4
  },
+ "2612.39353": {
+  "claims": [],
+  "date": "2026-12-27",
+  "proposed": 0
+ },
+ "2612.39578": {
+  "claims": [],
+  "date": "2026-12-27",
+  "proposed": 0
+ },
  "2612.39608": {
   "claims": [],
   "date": "2026-12-26",
   "proposed": 0
+ },
+ "2612.41291": {
+  "claims": [
+   {
+    "benchmark": "3DGameAgentBench",
+    "metric": "number of browser-based 3D games",
+    "quote": "3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests.",
+    "result": "65",
+    "task": "evaluate agent performance"
+   },
+   {
+    "benchmark": "3DGameAgentBench",
+    "metric": "number of user requests",
+    "quote": "3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests.",
+    "result": "529",
+    "task": "evaluate agent performance"
+   },
+   {
+    "benchmark": "3DGameAgentBench",
+    "metric": "number of agent configurations",
+    "quote": "Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force.",
+    "result": "25",
+    "task": "evaluate agent configurations"
+   },
+   {
+    "benchmark": "3DGameAgentBench",
+    "metric": "number of builds evaluated",
+    "quote": "We evaluated 1,525 builds with both earlier and final-turn tests.",
+    "result": "1,525",
+    "task": "evaluate builds"
+   },
+   {
+    "benchmark": "3DGameAgentBench",
+    "metric": "number of builds that passed every final-turn test",
+    "quote": "Of the 53 that passed every final-turn test, 25 failed at least one earlier test.",
+    "result": "53",
+    "task": "evaluate final-turn test pass rate"
+   }
+  ],
+  "date": "2026-12-27",
+  "proposed": 9
+ },
+ "2612.41443": {
+  "claims": [
+   {
+    "benchmark": "FPS",
+    "metric": "frames per second",
+    "quote": "reaches real time at 25.65 FPS.",
+    "result": "25.65",
+    "task": "real-time rendering"
+   }
+  ],
+  "date": "2026-12-27",
+  "proposed": 1
+ },
+ "2612.41450": {
+  "claims": [
+   {
+    "benchmark": "Terminal, Environment Learning, Software Engineering, and Science",
+    "metric": "number of tasks",
+    "quote": "We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science.",
+    "result": "100",
+    "task": "RSIBench evaluation"
+   }
+  ],
+  "date": "2026-12-27",
+  "proposed": 3
  }
 }

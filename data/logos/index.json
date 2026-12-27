@@ -858,7 +858,7 @@
   "v": 6
  },
  "Budapest University of Technology and Economics": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-27",
   "qid": "Q1186843",
   "v": 6
  },
@@ -1542,6 +1542,13 @@
   "file": "diffuspace.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Digital Futures": {
+  "checked": "2026-12-27",
+  "file": "digital-futures.png",
+  "qid": "Q123062252",
+  "source": "website https://www.digitalfutures.kth.se",
   "v": 6
  },
  "Docling": {
@@ -2696,7 +2703,7 @@
   "v": 6
  },
  "Indian Institute of Technology Bombay": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-27",
   "qid": "Q1661242",
   "v": 6
  },
@@ -3946,7 +3953,7 @@
   "v": 6
  },
  "Mississippi State University": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-27",
   "qid": "Q1939211",
   "v": 6
  },
@@ -4071,7 +4078,7 @@
   "v": 6
  },
  "NEC": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-27",
   "qid": "Q14705363",
   "v": 6
  },
@@ -4173,7 +4180,7 @@
   "v": 6
  },
  "Nanjing University of Information Science and Technology": {
-  "checked": "2026-11-07",
+  "checked": "2026-12-27",
   "qid": "Q6963692",
   "v": 6
  },
@@ -5038,6 +5045,13 @@
   "source": "website http://www.hs-rm.de/de/",
   "v": 6
  },
+ "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau": {
+  "checked": "2026-12-27",
+  "file": "rheinland-pf-lzische-technische-universit-t-kaiserslautern-l.png",
+  "qid": "Q111020102",
+  "source": "website https://rptu.de",
+  "v": 6
+ },
  "Riemann Dynamics": {
   "checked": "2026-12-19",
   "file": "riemann-dynamics.png",
@@ -5148,6 +5162,13 @@
   "file": "sigma-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "SINTEF": {
+  "checked": "2026-12-27",
+  "file": "sintef.png",
+  "qid": "Q3041255",
+  "source": "website https://www.sintef.no",
   "v": 6
  },
  "SJTU Cross Media Language Intelligence Lab": {
@@ -6457,6 +6478,13 @@
   "source": "website https://www.telecom-paris.fr",
   "v": 6
  },
+ "Tübingen AI Center": {
+  "checked": "2026-12-27",
+  "file": "t-bingen-ai-center.png",
+  "qid": "Q129571900",
+  "source": "website https://tuebingen.ai",
+  "v": 6
+ },
  "UC Berkeley": {
   "checked": "2026-11-05",
   "file": "uc-berkeley.png",
@@ -6607,6 +6635,13 @@
  "Universidad Carlos III de Madrid": {
   "checked": "2026-11-25",
   "qid": "Q1247135",
+  "v": 6
+ },
+ "Universidad Católica de la Santísima Concepción": {
+  "checked": "2026-12-27",
+  "file": "universidad-cat-lica-de-la-sant-sima-concepci-n.png",
+  "qid": "Q1251039",
+  "source": "website https://ucsc.cl/",
   "v": 6
  },
  "Universidad Nacional Experimental del Yaracuy": {
@@ -6870,6 +6905,13 @@
   "file": "university-of-california-san-diego.png",
   "qid": "Q622664",
   "source": "website https://ucsd.edu",
+  "v": 6
+ },
+ "University of California System": {
+  "checked": "2026-12-27",
+  "file": "university-of-california-system.png",
+  "qid": "Q184478",
+  "source": "website https://www.universityofcalifornia.edu",
   "v": 6
  },
  "University of California, Davis": {
@@ -7226,6 +7268,11 @@
   "file": "university-of-ljubljana.png",
   "qid": "Q1377",
   "source": "website https://www.uni-lj.si/",
+  "v": 6
+ },
+ "University of Louisiana at Lafayette": {
+  "checked": "2026-12-27",
+  "qid": "Q116485",
   "v": 6
  },
  "University of Louisville": {
@@ -7679,7 +7726,7 @@
   "v": 6
  },
  "University of Verona": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-27",
   "qid": "Q2531629",
   "v": 6
  },
@@ -7691,6 +7738,13 @@
   "v": 6
  },
  "University of Virginia": {},
+ "University of Warsaw": {
+  "checked": "2026-12-27",
+  "file": "university-of-warsaw.png",
+  "qid": "Q144488",
+  "source": "website http://en.uw.edu.pl/",
+  "v": 6
+ },
  "University of Warwick": {
   "checked": "2026-11-28",
   "file": "university-of-warwick.png",
@@ -7794,6 +7848,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Università degli studi di Cassino e del Lazio Meridionale": {},
  "Università della Svizzera italiana": {},
  "Universität Innsbruck": {
   "checked": "2026-12-02",
@@ -7824,6 +7879,13 @@
  "Universität der Bundeswehr München": {
   "checked": "2026-12-17",
   "qid": "Q283099",
+  "v": 6
+ },
+ "Universitätsklinikum Aachen": {
+  "checked": "2026-12-27",
+  "file": "universit-tsklinikum-aachen.png",
+  "qid": "Q560144",
+  "source": "website http://www.ukaachen.de/",
   "v": 6
  },
  "Université Bourgogne Europe": {
@@ -8337,6 +8399,13 @@
   "v": 3
  },
  "Yangtze Normal University": {},
+ "Yangzhou University": {
+  "checked": "2026-12-27",
+  "file": "yangzhou-university.png",
+  "qid": "Q8048674",
+  "source": "website https://yzu.edu.cn",
+  "v": 6
+ },
  "YeyingLab": {
   "checked": "2026-12-23",
   "file": "yeyinglab.png",
