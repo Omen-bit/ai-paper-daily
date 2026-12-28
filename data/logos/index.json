@@ -614,6 +614,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Bauman Moscow State Technical University": {
+  "checked": "2026-12-28",
+  "file": "bauman-moscow-state-technical-university.png",
+  "qid": "Q1472245",
+  "source": "website https://www.bmstu.ru/",
+  "v": 6
+ },
  "Baylor College of Medicine": {
   "checked": "2026-11-12",
   "file": "baylor-college-of-medicine.png",
@@ -1537,6 +1544,13 @@
   "source": "website https://www.daiict.ac.in",
   "v": 6
  },
+ "Dianchi College": {
+  "checked": "2026-12-28",
+  "file": "dianchi-college.png",
+  "qid": "Q130537883",
+  "source": "website https://www.ynudcc.cn",
+  "v": 6
+ },
  "Diffuspace": {
   "checked": "2026-11-24",
   "file": "diffuspace.png",
@@ -1648,7 +1662,7 @@
   "v": 6
  },
  "EURECAT Centre Tecnològic de Catalunya": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-28",
   "qid": "Q66491039",
   "v": 6
  },
@@ -2743,7 +2757,7 @@
   "v": 6
  },
  "Indian Institute of Technology Kanpur": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-28",
   "qid": "Q782682",
   "v": 6
  },
@@ -2866,7 +2880,7 @@
   "v": 6
  },
  "Institute for System Programming": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-28",
   "qid": "Q4201729",
   "v": 6
  },
@@ -3992,6 +4006,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Mohamed I University": {
+  "checked": "2026-12-28",
+  "file": "mohamed-i-university.png",
+  "qid": "Q3551445",
+  "source": "website https://www.ump.ma",
+  "v": 6
+ },
  "Mohamed bin Zayed University of Artificial Intelligence": {},
  "Monash University": {},
  "Montana Technological University": {
@@ -4433,6 +4454,13 @@
   "file": "northeastern-university.png",
   "qid": "Q1363559",
   "source": "website https://www.neu.edu.cn",
+  "v": 6
+ },
+ "Northeastern University London": {
+  "checked": "2026-12-28",
+  "file": "northeastern-university-london.png",
+  "qid": "Q1982481",
+  "source": "website https://www.nulondon.ac.uk",
   "v": 6
  },
  "Northumbria University": {
@@ -5414,13 +5442,18 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "Shanghai Normal University": {
+  "checked": "2026-12-28",
+  "qid": "Q839020",
+  "v": 6
+ },
  "Shanghai Qi Zhi Institute": {
   "checked": "2026-11-18",
   "qid": "",
   "v": 6
  },
  "Shanghai University": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-28",
   "qid": "Q1343386",
   "v": 6
  },
@@ -5934,6 +5967,7 @@
   "source": "website https://tumklinikum.de",
   "v": 6
  },
+ "TUM Klinikum Rechts der Isar": {},
  "TUM.ai": {
   "checked": "2026-12-01",
   "file": "tum-ai.png",
@@ -7071,6 +7105,7 @@
   "source": "website https://www.uni-due.de",
   "v": 6
  },
+ "University of Dundee": {},
  "University of Eastern Finland": {
   "checked": "2026-12-19",
   "file": "university-of-eastern-finland.png",
@@ -7886,6 +7921,13 @@
   "file": "universit-tsklinikum-aachen.png",
   "qid": "Q560144",
   "source": "website http://www.ukaachen.de/",
+  "v": 6
+ },
+ "Universitätsklinikum Tübingen": {
+  "checked": "2026-12-28",
+  "file": "universit-tsklinikum-t-bingen.png",
+  "qid": "",
+  "source": "website https://www.medizin.uni-tuebingen.de/en/Homepage.html",
   "v": 6
  },
  "Université Bourgogne Europe": {

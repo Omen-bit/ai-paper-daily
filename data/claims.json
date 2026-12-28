@@ -4130,6 +4130,52 @@
   "date": "2026-12-26",
   "proposed": 0
  },
+ "2612.40502": {
+  "claims": [
+   {
+    "benchmark": "Qwen3-4B",
+    "metric": "token KV size",
+    "quote": "On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
+    "result": "147 KB",
+    "task": "Qwen3-4B KV cache size"
+   },
+   {
+    "benchmark": "Llama-3.1-8B",
+    "metric": "token KV size",
+    "quote": "On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
+    "result": "147 KB",
+    "task": "Llama-3.1-8B KV cache size"
+   },
+   {
+    "benchmark": "Qwen3-4B",
+    "metric": "max concurrent sequences",
+    "quote": "On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
+    "result": "4",
+    "task": "Concurrent 32k-token sequences"
+   },
+   {
+    "benchmark": "Llama-3.1-8B",
+    "metric": "max concurrent sequences",
+    "quote": "On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
+    "result": "2",
+    "task": "Concurrent 32k-token sequences"
+   },
+   {
+    "benchmark": "8-task LongBench",
+    "metric": "retention of exact bf16",
+    "quote": "our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench",
+    "result": "98.8-99.3%",
+    "task": "LongBench retention"
+   }
+  ],
+  "date": "2026-12-28",
+  "proposed": 9
+ },
+ "2612.41057": {
+  "claims": [],
+  "date": "2026-12-28",
+  "proposed": 0
+ },
  "2612.41291": {
   "claims": [
    {
@@ -4170,6 +4216,26 @@
   ],
   "date": "2026-12-27",
   "proposed": 9
+ },
+ "2612.41432": {
+  "claims": [
+   {
+    "benchmark": "Maze-Hard",
+    "metric": "accuracy",
+    "quote": "On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%.",
+    "result": "100%",
+    "task": "solve test mazes"
+   },
+   {
+    "benchmark": "Maze-Hard",
+    "metric": "accuracy",
+    "quote": "On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%.",
+    "result": "0%",
+    "task": "solve test mazes"
+   }
+  ],
+  "date": "2026-12-28",
+  "proposed": 3
  },
  "2612.41443": {
   "claims": [
