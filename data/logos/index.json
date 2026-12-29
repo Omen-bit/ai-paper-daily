@@ -671,6 +671,13 @@
   "qid": "Q957715",
   "v": 6
  },
+ "Beijing Institute for General Artificial Intelligence": {
+  "checked": "2026-12-29",
+  "file": "beijing-institute-for-general-artificial-intelligence.png",
+  "qid": "Q124845727",
+  "source": "website https://www.bigai.ai/wp-signup.php?new=bigai.ai",
+  "v": 6
+ },
  "Beijing Institute of Technology": {
   "checked": "2026-12-14",
   "qid": "Q23101",
@@ -1111,6 +1118,13 @@
   "qid": "Q31519",
   "v": 6
  },
+ "Chemnitz University of Technology": {
+  "checked": "2026-12-29",
+  "file": "chemnitz-university-of-technology.png",
+  "qid": "Q159630",
+  "source": "website https://www.tu-chemnitz.de/index.html.en",
+  "v": 6
+ },
  "Chengdu University of Information Technology": {
   "checked": "2026-11-18",
   "qid": "Q5091337",
@@ -1196,6 +1210,13 @@
  "Chongqing University of Technology": {
   "checked": "2026-12-02",
   "qid": "Q15913567",
+  "v": 6
+ },
+ "Christian-Albrechts-Universität zu Kiel": {
+  "checked": "2026-12-29",
+  "file": "christian-albrechts-universit-t-zu-kiel.png",
+  "qid": "Q156737",
+  "source": "website https://www.uni-kiel.de",
   "v": 6
  },
  "Chulalongkorn University": {
@@ -1325,6 +1346,13 @@
   "file": "copenhagen-university-hospital.png",
   "qid": "Q5168500",
   "source": "website https://universitetshospital.ku.dk/",
+  "v": 6
+ },
+ "Cornell Tech": {
+  "checked": "2026-12-29",
+  "file": "cornell-tech.png",
+  "qid": "Q5171546",
+  "source": "website https://tech.cornell.edu",
   "v": 6
  },
  "Cornell University": {
@@ -1549,6 +1577,11 @@
   "file": "dianchi-college.png",
   "qid": "Q130537883",
   "source": "website https://www.ynudcc.cn",
+  "v": 6
+ },
+ "Didi Chuxing": {
+  "checked": "2026-12-29",
+  "qid": "Q21190510",
   "v": 6
  },
  "Diffuspace": {
@@ -1872,6 +1905,14 @@
   "qid": "",
   "v": 6
  },
+ "Flatiron Institute": {
+  "checked": "2026-12-29",
+  "file": "flatiron-institute.png",
+  "qid": "Q30594395",
+  "source": "website https://www.simonsfoundation.org/flatiron/",
+  "v": 6
+ },
+ "Florida A&M University - Florida State University College of Engineering": {},
  "Florida International University": {
   "checked": "2026-11-12",
   "qid": "Q1065809",
@@ -1953,6 +1994,11 @@
   "source": "website https://www.iosb.fraunhofer.de/",
   "v": 6
  },
+ "FreedomAI": {
+  "checked": "2026-12-29",
+  "qid": "",
+  "v": 6
+ },
  "Freie Universität Berlin": {
   "checked": "2026-12-19",
   "qid": "Q153006",
@@ -2014,6 +2060,7 @@
   "source": "website https://fyust.edu.cn",
   "v": 6
  },
+ "Fuzhou University": {},
  "Fırat University": {
   "checked": "2026-12-10",
   "qid": "Q1142874",
@@ -2161,6 +2208,11 @@
   "source": "Lobe Icons",
   "v": 6
  },
+ "Gran Sasso Science Institute": {
+  "checked": "2026-12-29",
+  "qid": "Q16561696",
+  "v": 6
+ },
  "Graphcore": {
   "checked": "2026-12-05",
   "file": "graphcore.png",
@@ -2212,6 +2264,13 @@
   "qid": "Q716822",
   "v": 6
  },
+ "H-EmbodVis": {
+  "checked": "2026-12-29",
+  "file": "h-embodvis.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "HCLTech Robotics": {
   "checked": "2026-11-10",
   "file": "hcltech-robotics.png",
@@ -2257,6 +2316,13 @@
   "file": "huawei-computing-systems-lab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "HUN-REN Centre for Agricultural Research": {
+  "checked": "2026-12-29",
+  "file": "hun-ren-centre-for-agricultural-research.png",
+  "qid": "Q30284931",
+  "source": "website https://atk.hun-ren.hu",
   "v": 6
  },
  "Hacettepe University": {
@@ -2436,6 +2502,11 @@
   "file": "hochschule-bielefeld.png",
   "qid": "Q1391181",
   "source": "website https://www.hsbi.de",
+  "v": 6
+ },
+ "Hochschule Düsseldorf University of Applied Sciences": {
+  "checked": "2026-12-29",
+  "qid": "Q322886",
   "v": 6
  },
  "Hochschule Niederrhein": {
@@ -2648,6 +2719,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "ITCL Technology Centre": {
+  "checked": "2026-12-29",
+  "file": "itcl-technology-centre.png",
+  "qid": "",
+  "source": "website https://itcl.es",
+  "v": 6
+ },
  "ITMO University": {
   "checked": "2026-11-17",
   "file": "itmo-university.png",
@@ -2702,6 +2780,7 @@
   "source": "website https://iiitk.ac.in",
   "v": 6
  },
+ "Indian Institute of Information Technology Dharwad": {},
  "Indian Institute of Science Bangalore": {
   "checked": "2026-11-07",
   "file": "indian-institute-of-science-bangalore.png",
@@ -2829,7 +2908,7 @@
   "v": 6
  },
  "Inserm": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-29",
   "qid": "Q1474517",
   "v": 6
  },
@@ -2857,6 +2936,13 @@
  "Institut national de recherche en sciences et technologies du numérique": {
   "checked": "2026-12-20",
   "qid": "Q1146208",
+  "v": 6
+ },
+ "Institute for Advanced Study": {
+  "checked": "2026-12-29",
+  "file": "institute-for-advanced-study.png",
+  "qid": "Q635642",
+  "source": "website http://www.h-w-k.de/",
   "v": 6
  },
  "Institute for Computational Linguistics “A. Zampolli”": {
@@ -3233,6 +3319,13 @@
   "source": "website https://www.ku.ac.ae/",
   "v": 6
  },
+ "Khatam University": {
+  "checked": "2026-12-29",
+  "file": "khatam-university.png",
+  "qid": "Q30265208",
+  "source": "website https://khatam.ac.ir",
+  "v": 6
+ },
  "Khulna University of Engineering and Technology": {},
  "Kimia Therapeutics": {
   "checked": "2026-11-12",
@@ -3334,6 +3427,7 @@
   "source": "website http://www.kyoto-u.ac.jp/en",
   "v": 6
  },
+ "Kyungpook National University": {},
  "Kyutai": {
   "checked": "2026-11-21",
   "file": "kyutai.png",
@@ -3757,6 +3851,13 @@
   "file": "matraix.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "Max Planck Institute for Gravitational Physics": {
+  "checked": "2026-12-29",
+  "file": "max-planck-institute-for-gravitational-physics.png",
+  "qid": "Q2778415",
+  "source": "website http://www.aei.mpg.de/",
   "v": 6
  },
  "Max Planck Institute for Human Cognitive and Brain Sciences": {
@@ -4304,6 +4405,11 @@
   "source": "website https://www.hse.ru/",
   "v": 6
  },
+ "National Security Research Institute": {
+  "checked": "2026-12-29",
+  "qid": "Q12585599",
+  "v": 6
+ },
  "National Sun Yat-sen University": {},
  "National Taiwan University": {
   "checked": "2026-11-15",
@@ -4329,6 +4435,13 @@
   "file": "national-university-of-defense-technology.png",
   "qid": "Q831227",
   "source": "website https://www.nudt.edu.cn/",
+  "v": 6
+ },
+ "National University of Ireland, Maynooth": {
+  "checked": "2026-12-29",
+  "file": "national-university-of-ireland-maynooth.png",
+  "qid": "Q2601879",
+  "source": "website https://www.maynoothuniversity.ie/",
   "v": 6
  },
  "National University of Science and Technology": {
@@ -5080,6 +5193,13 @@
   "source": "website https://rptu.de",
   "v": 6
  },
+ "Rhine-AI": {
+  "checked": "2026-12-29",
+  "file": "rhine-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Riemann Dynamics": {
   "checked": "2026-12-19",
   "file": "riemann-dynamics.png",
@@ -5460,6 +5580,13 @@
  "Shanghai University of Electric Power": {
   "checked": "2026-12-12",
   "qid": "Q7488528",
+  "v": 6
+ },
+ "Shanghai University of Engineering Science": {
+  "checked": "2026-12-29",
+  "file": "shanghai-university-of-engineering-science.png",
+  "qid": "Q5928582",
+  "source": "website https://www.sues.edu.cn",
   "v": 6
  },
  "Shanghai University of Finance and Economics": {
@@ -6477,6 +6604,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "Tsinghua-IVG": {
+  "checked": "2026-12-29",
+  "file": "tsinghua-ivg.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Tsinghua-LeapLab": {
   "checked": "2026-11-24",
   "file": "tsinghua-leaplab.png",
@@ -6791,6 +6925,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "University Hospital Carl Gustav Carus": {
+  "checked": "2026-12-29",
+  "file": "university-hospital-carl-gustav-carus.png",
+  "qid": "Q1651640",
+  "source": "website https://www.uniklinikum-dresden.de/en",
+  "v": 6
+ },
  "University Medical Center Utrecht": {
   "checked": "2026-11-05",
   "file": "university-medical-center-utrecht.png",
@@ -6815,6 +6956,13 @@
   "file": "university-for-development-studies.png",
   "qid": "Q1766573",
   "source": "website https://www.uds.edu.gh",
+  "v": 6
+ },
+ "University of Aizu": {
+  "checked": "2026-12-29",
+  "file": "university-of-aizu.png",
+  "qid": "Q1007777",
+  "source": "website https://www.u-aizu.ac.jp/",
   "v": 6
  },
  "University of Alabama": {
@@ -7094,7 +7242,7 @@
   "v": 6
  },
  "University of Dhaka": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-29",
   "qid": "Q1480421",
   "v": 6
  },
@@ -7151,6 +7299,11 @@
   "file": "university-of-freiburg.png",
   "qid": "Q153987",
   "source": "website https://www.uni-freiburg.de",
+  "v": 6
+ },
+ "University of Fribourg": {
+  "checked": "2026-12-29",
+  "qid": "Q36188",
   "v": 6
  },
  "University of Geneva": {
@@ -7386,6 +7539,13 @@
   "source": "website https://www.umass.edu",
   "v": 6
  },
+ "University of Massachusetts Dartmouth": {
+  "checked": "2026-12-29",
+  "file": "university-of-massachusetts-dartmouth.png",
+  "qid": "Q4118040",
+  "source": "website https://www.umassd.edu",
+  "v": 6
+ },
  "University of Miami": {
   "checked": "2026-12-15",
   "qid": "Q738258",
@@ -7508,6 +7668,13 @@
   "file": "university-of-oklahoma.png",
   "qid": "Q640652",
   "source": "website https://www.ou.edu",
+  "v": 6
+ },
+ "University of Oslo": {
+  "checked": "2026-12-29",
+  "file": "university-of-oslo.png",
+  "qid": "Q486156",
+  "source": "website https://www.uio.no/",
   "v": 6
  },
  "University of Ottawa": {
@@ -7746,6 +7913,7 @@
   "source": "website https://www.uniud.it",
   "v": 6
  },
+ "University of Ulster": {},
  "University of Urbino": {
   "checked": "2026-12-21",
   "file": "university-of-urbino.png",
@@ -8202,6 +8370,7 @@
   "source": "website https://school.wakehealth.edu",
   "v": 6
  },
+ "Warsaw School of Computer Science": {},
  "Warsaw University of Life Sciences": {
   "checked": "2026-11-19",
   "file": "warsaw-university-of-life-sciences.png",
@@ -8724,6 +8893,7 @@
   "source": "website https://www.ens.psl.eu/",
   "v": 6
  },
+ "École Normale Supérieure de Lyon": {},
  "École Polytechnique": {
   "checked": "2026-11-07",
   "file": "cole-polytechnique.png",

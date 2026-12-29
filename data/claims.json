@@ -4217,6 +4217,24 @@
   "date": "2026-12-27",
   "proposed": 9
  },
+ "2612.41332": {
+  "claims": [
+   {
+    "benchmark": "CADFlow",
+    "metric": "score",
+    "quote": "Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50.",
+    "result": "71.93",
+    "task": "overall evaluation"
+   }
+  ],
+  "date": "2026-12-29",
+  "proposed": 1
+ },
+ "2612.41334": {
+  "claims": [],
+  "date": "2026-12-29",
+  "proposed": 0
+ },
  "2612.41432": {
   "claims": [
    {
@@ -4236,6 +4254,11 @@
   ],
   "date": "2026-12-28",
   "proposed": 3
+ },
+ "2612.41441": {
+  "claims": [],
+  "date": "2026-12-29",
+  "proposed": 0
  },
  "2612.41443": {
   "claims": [
@@ -4262,5 +4285,66 @@
   ],
   "date": "2026-12-27",
   "proposed": 3
+ },
+ "2612.41454": {
+  "claims": [
+   {
+    "benchmark": "LIBERO, RoboTwin, and RoboCasa",
+    "metric": "tasks won",
+    "quote": "W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks.",
+    "result": "62 of 114 tasks",
+    "task": "task comparison"
+   },
+   {
+    "benchmark": "LIBERO-Plus",
+    "metric": "tasks won",
+    "quote": "Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively.",
+    "result": "29 of 40 tasks",
+    "task": "task comparison"
+   },
+   {
+    "benchmark": "LIBERO-Pro",
+    "metric": "tasks won",
+    "quote": "Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively.",
+    "result": "32 of 40 tasks",
+    "task": "task comparison"
+   },
+   {
+    "benchmark": "LIBERO",
+    "metric": "percentage points",
+    "quote": "Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively.",
+    "result": "1.05",
+    "task": "overall success"
+   },
+   {
+    "benchmark": "LIBERO-Plus",
+    "metric": "percentage points",
+    "quote": "Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively.",
+    "result": "6.43",
+    "task": "overall success"
+   }
+  ],
+  "date": "2026-12-29",
+  "proposed": 15
+ },
+ "2612.41456": {
+  "claims": [
+   {
+    "benchmark": "VSI-Bench",
+    "metric": "score",
+    "quote": "the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs.",
+    "result": "74.2",
+    "task": "spatial reasoning"
+   },
+   {
+    "benchmark": "Stream3D-Bench",
+    "metric": "accuracy",
+    "quote": "It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench",
+    "result": "96.1%",
+    "task": "answer-timing accuracy"
+   }
+  ],
+  "date": "2026-12-29",
+  "proposed": 2
  }
 }
