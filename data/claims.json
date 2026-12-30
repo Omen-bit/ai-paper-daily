@@ -3383,6 +3383,19 @@
   "date": "2026-12-19",
   "proposed": 0
  },
+ "2612.27098": {
+  "claims": [
+   {
+    "benchmark": "LIBERO",
+    "metric": "error",
+    "quote": "15.0% lower LIBERO error",
+    "result": "15.0%",
+    "task": "error rate"
+   }
+  ],
+  "date": "2026-12-30",
+  "proposed": 1
+ },
  "2612.28044": {
   "claims": [],
   "date": "2026-12-21",
@@ -4070,6 +4083,33 @@
   "date": "2026-12-26",
   "proposed": 6
  },
+ "2612.37545": {
+  "claims": [
+   {
+    "benchmark": "four reasoning benchmarks",
+    "metric": "compute",
+    "quote": "On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute",
+    "result": "55 to 185 times more compute",
+    "task": "reasoning"
+   },
+   {
+    "benchmark": "one H200",
+    "metric": "tokens per second",
+    "quote": "it generates about 900 tokens per second on one H200 at its best accuracy",
+    "result": "about 900 tokens per second",
+    "task": "generation"
+   },
+   {
+    "benchmark": "one H200",
+    "metric": "tokens per second",
+    "quote": "and more than 1,400 in FP8",
+    "result": "more than 1,400",
+    "task": "generation"
+   }
+  ],
+  "date": "2026-12-30",
+  "proposed": 3
+ },
  "2612.37737": {
   "claims": [],
   "date": "2026-12-25",
@@ -4079,6 +4119,26 @@
   "claims": [],
   "date": "2026-12-25",
   "proposed": 0
+ },
+ "2612.37753": {
+  "claims": [
+   {
+    "benchmark": "Seedance 2.5 examples",
+    "metric": "brief criteria",
+    "quote": "In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16.",
+    "result": "16 of 16",
+    "task": "brief criteria satisfaction"
+   },
+   {
+    "benchmark": "Seedance 2.5 examples",
+    "metric": "brief criteria",
+    "quote": "In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16.",
+    "result": "11 of 16",
+    "task": "brief criteria satisfaction"
+   }
+  ],
+  "date": "2026-12-30",
+  "proposed": 2
  },
  "2612.38888": {
   "claims": [],
@@ -4170,6 +4230,47 @@
   ],
   "date": "2026-12-28",
   "proposed": 9
+ },
+ "2612.40532": {
+  "claims": [
+   {
+    "benchmark": "WEDex",
+    "metric": "success rate",
+    "quote": "With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials",
+    "result": "45.2%",
+    "task": "WEDex full-harness success rate"
+   },
+   {
+    "benchmark": "WEDex",
+    "metric": "success rate",
+    "quote": "and the weakest in 4.8%",
+    "result": "4.8%",
+    "task": "WEDex full-harness success rate"
+   },
+   {
+    "benchmark": "WEDex",
+    "metric": "tasks solved at least once",
+    "quote": "the best model solves 22 tasks at least once",
+    "result": "22",
+    "task": "WEDex task coverage"
+   },
+   {
+    "benchmark": "WEDex",
+    "metric": "tasks solved in all ten trials",
+    "quote": "but only 5 in all ten",
+    "result": "5",
+    "task": "WEDex task coverage"
+   },
+   {
+    "benchmark": "WEDex",
+    "metric": "percentage of trials completing no rubric step",
+    "quote": "Over 40% of full-harness trials complete no rubric step",
+    "result": "40%",
+    "task": "WEDex rubric completion"
+   }
+  ],
+  "date": "2026-12-30",
+  "proposed": 10
  },
  "2612.41057": {
   "claims": [],

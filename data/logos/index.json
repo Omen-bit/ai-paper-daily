@@ -356,6 +356,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Amazon Frontier AI & Robotics": {
+  "checked": "2026-12-30",
+  "file": "amazon-frontier-ai-robotics.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "American University of Armenia": {
   "checked": "2026-12-05",
   "file": "american-university-of-armenia.png",
@@ -2025,6 +2032,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "Fujian Normal University": {
+  "checked": "2026-12-30",
+  "file": "fujian-normal-university.png",
+  "qid": "Q4570168",
+  "source": "website https://www.fjnu.edu.cn",
+  "v": 6
+ },
  "Fujitsu": {},
  "Fundación para la Lucha contra las Enfermedades Neurológicas de la Infancia": {
   "checked": "2026-12-15",
@@ -2079,6 +2093,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 3
+ },
+ "Gamma Robotics": {
+  "checked": "2026-12-30",
+  "file": "gamma-robotics.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "Gatsby Computational Neuroscience Unit": {
   "checked": "2026-12-01",
@@ -2281,6 +2302,13 @@
  "HEC Paris": {
   "checked": "2026-12-15",
   "qid": "Q273535",
+  "v": 6
+ },
+ "HKBU Knowledge Computation Lab": {
+  "checked": "2026-12-30",
+  "file": "hkbu-knowledge-computation-lab.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "HKU": {
@@ -2780,7 +2808,13 @@
   "source": "website https://iiitk.ac.in",
   "v": 6
  },
- "Indian Institute of Information Technology Dharwad": {},
+ "Indian Institute of Information Technology Dharwad": {
+  "checked": "2026-12-30",
+  "file": "indian-institute-of-information-technology-dharwad.png",
+  "qid": "Q21190683",
+  "source": "website https://www.iiitdwd.ac.in",
+  "v": 6
+ },
  "Indian Institute of Science Bangalore": {
   "checked": "2026-11-07",
   "file": "indian-institute-of-science-bangalore.png",
@@ -2844,6 +2878,13 @@
  "Indian Institute of Technology Madras": {
   "checked": "2026-12-13",
   "qid": "Q858662",
+  "v": 6
+ },
+ "Indian Institute of Technology Roorkee": {
+  "checked": "2026-12-30",
+  "file": "indian-institute-of-technology-roorkee.png",
+  "qid": "Q3366382",
+  "source": "website https://www.iitr.ac.in/",
   "v": 6
  },
  "Indian Institute of Technology, Kanpur": {
@@ -3140,6 +3181,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Jadavpur University": {},
  "Jagiellonian University": {
   "checked": "2026-12-03",
   "file": "jagiellonian-university.png",
@@ -3671,6 +3713,11 @@
   "source": "Lobe Icons",
   "v": 6
  },
+ "Ludong University": {
+  "checked": "2026-12-30",
+  "qid": "Q11172979",
+  "v": 6
+ },
  "Ludwig-Maximilians-Universität München": {
   "checked": "2026-12-08",
   "file": "ludwig-maximilians-universit-t-m-nchen.png",
@@ -3977,6 +4024,13 @@
   "qid": "Q380",
   "source": "Lobe Icons",
   "v": 5
+ },
+ "Meta Inc.": {
+  "checked": "2026-12-30",
+  "file": "meta-inc.png",
+  "qid": "",
+  "source": "Lobe Icons",
+  "v": 6
  },
  "Michigan State University": {
   "checked": "2026-11-14",
@@ -5686,6 +5740,7 @@
   "source": "website https://www.smu.edu.sg",
   "v": 6
  },
+ "Singapore University of Social Sciences": {},
  "Singapore University of Technology and Design": {
   "checked": "2026-12-15",
   "file": "singapore-university-of-technology-and-design.png",
@@ -5927,6 +5982,11 @@
   "v": 6
  },
  "State Key Laboratory of Chemical Engineering": {},
+ "State Key Laboratory of Fire Science": {
+  "checked": "2026-12-30",
+  "qid": "",
+  "v": 6
+ },
  "State Key Laboratory of New Technology of Computer Software": {
   "checked": "2026-12-15",
   "qid": "",
@@ -6972,6 +7032,13 @@
   "source": "website https://www.ua.edu/",
   "v": 6
  },
+ "University of Alabama at Birmingham": {
+  "checked": "2026-12-30",
+  "file": "university-of-alabama-at-birmingham.png",
+  "qid": "Q1472663",
+  "source": "website https://www.uab.edu",
+  "v": 6
+ },
  "University of Alberta": {},
  "University of Alicante": {
   "checked": "2026-12-12",
@@ -7071,8 +7138,10 @@
   "v": 4
  },
  "University of Bucharest": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-30",
+  "file": "university-of-bucharest.png",
   "qid": "Q608338",
+  "source": "website https://unibuc.ro",
   "v": 6
  },
  "University of Calgary": {
@@ -7149,6 +7218,7 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "University of Castilla-La Mancha": {},
  "University of Central Florida": {
   "checked": "2026-11-10",
   "file": "university-of-central-florida.png",
@@ -8117,6 +8187,13 @@
   "source": "website https://www.ulaval.ca",
   "v": 6
  },
+ "Université Paris Cité": {
+  "checked": "2026-12-30",
+  "file": "universit-paris-cit.png",
+  "qid": "Q55849612",
+  "source": "website https://u-paris.fr",
+  "v": 6
+ },
  "Université Paris Dauphine-PSL": {
   "checked": "2026-12-13",
   "file": "universit-paris-dauphine-psl.png",
@@ -8132,6 +8209,11 @@
  "Université Paris-Saclay": {
   "checked": "2026-12-24",
   "qid": "Q109409389",
+  "v": 6
+ },
+ "Université Sorbonne Paris Nord": {
+  "checked": "2026-12-30",
+  "qid": "Q1780212",
   "v": 6
  },
  "Université d'Orléans": {
@@ -8307,6 +8389,13 @@
   "qid": "",
   "v": 6
  },
+ "Vision and AI Lab, IISc Bangalore": {
+  "checked": "2026-12-30",
+  "file": "vision-and-ai-lab-iisc-bangalore.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Visionary-Laboratoary": {
   "checked": "2026-12-03",
   "file": "visionary-laboratoary.png",
@@ -8431,6 +8520,11 @@
   "file": "western-university.png",
   "qid": "Q30294451",
   "source": "website http://westernuniversity.edu.kh/",
+  "v": 6
+ },
+ "Westfälische Hochschule": {
+  "checked": "2026-12-30",
+  "qid": "Q113800531",
   "v": 6
  },
  "Westlake University": {
@@ -8708,6 +8802,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Zhipu AI": {
+  "checked": "2026-12-30",
+  "file": "zhipu-ai.png",
+  "qid": "Q129572031",
+  "source": "Lobe Icons",
+  "v": 6
+ },
  "Zyphra": {
   "checked": "2026-12-05",
   "file": "zyphra.png",
@@ -8920,6 +9021,13 @@
   "file": "zye-in-university.png",
   "qid": "Q8079161",
   "source": "website https://www.ozyegin.edu.tr/",
+  "v": 6
+ },
+ "上海交通大学": {
+  "checked": "2026-12-30",
+  "file": "lab.png",
+  "qid": "Q525169",
+  "source": "Hugging Face",
   "v": 6
  },
  "昇腾": {
