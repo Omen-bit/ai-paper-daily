@@ -4447,5 +4447,205 @@
   ],
   "date": "2026-12-29",
   "proposed": 2
+ },
+ "2612.41484": {
+  "claims": [
+   {
+    "benchmark": "OIDN 2.5",
+    "metric": "PSNR",
+    "quote": "beats OIDN 2.5 and OptiX 9.1 on PSNR at every sample count from 1 to 512 on 39 scenes from an unseen renderer (Mitsuba 3)",
+    "result": "every sample count from 1 to 512",
+    "task": "denoising"
+   },
+   {
+    "benchmark": "OptiX 9.1",
+    "metric": "PSNR",
+    "quote": "beats OIDN 2.5 and OptiX 9.1 on PSNR at every sample count from 1 to 512 on 39 scenes from an unseen renderer (Mitsuba 3)",
+    "result": "every sample count from 1 to 512",
+    "task": "denoising"
+   },
+   {
+    "benchmark": "DEYES",
+    "metric": "training steps",
+    "quote": "Fine-tuned for 7,500 steps (about 8.9 A40-hours)",
+    "result": "7,500 steps",
+    "task": "training"
+   },
+   {
+    "benchmark": "DEYES",
+    "metric": "A40-hours",
+    "quote": "Fine-tuned for 7,500 steps (about 8.9 A40-hours)",
+    "result": "8.9 A40-hours",
+    "task": "training"
+   },
+   {
+    "benchmark": "DEYES",
+    "metric": "render-plus-denoise time savings",
+    "quote": "DEYES saves over half of the total render-plus-denoise time needed to reach the best baseline's L1 and LPIPS (50-81%)",
+    "result": "50-81%",
+    "task": "performance"
+   }
+  ],
+  "date": "2026-12-31",
+  "proposed": 8
+ },
+ "2612.42483": {
+  "claims": [],
+  "date": "2026-12-31",
+  "proposed": 0
+ },
+ "2612.42781": {
+  "claims": [],
+  "date": "2026-12-31",
+  "proposed": 0
+ },
+ "2612.44071": {
+  "claims": [
+   {
+    "benchmark": "EgoTouch",
+    "metric": "overlap score",
+    "quote": "on EgoTouch, one constant map per hand earns 66% of the best model's overlap score.",
+    "result": "66%",
+    "task": "predict pressure from egocentric video"
+   },
+   {
+    "benchmark": "TouchOrPose",
+    "metric": "correct pairs",
+    "quote": "HOPE and TouchAnything rank 70% and 75% of pairs correctly, against 55% for pose alone, and both lose accuracy without images.",
+    "result": "70%",
+    "task": "predict pressure from egocentric video"
+   },
+   {
+    "benchmark": "TouchOrPose",
+    "metric": "correct pairs",
+    "quote": "HOPE and TouchAnything rank 70% and 75% of pairs correctly, against 55% for pose alone, and both lose accuracy without images.",
+    "result": "75%",
+    "task": "predict pressure from egocentric video"
+   },
+   {
+    "benchmark": "TouchOrPose",
+    "metric": "correct pairs",
+    "quote": "HOPE and TouchAnything rank 70% and 75% of pairs correctly, against 55% for pose alone, and both lose accuracy without images.",
+    "result": "55%",
+    "task": "predict pressure from egocentric video"
+   }
+  ],
+  "date": "2026-12-31",
+  "proposed": 4
+ },
+ "2612.44518": {
+  "claims": [
+   {
+    "benchmark": "all 33 environments",
+    "metric": "success rate",
+    "quote": "success across all 33 environments from 31.8% to 47.7%",
+    "result": "31.8%",
+    "task": "success across all environments"
+   },
+   {
+    "benchmark": "all 33 environments",
+    "metric": "success rate",
+    "quote": "success across all 33 environments from 31.8% to 47.7%",
+    "result": "47.7%",
+    "task": "success across all environments"
+   },
+   {
+    "benchmark": "test set",
+    "metric": "success rate",
+    "quote": "reaches 64.0% on the test set",
+    "result": "64.0%",
+    "task": "test set performance"
+   },
+   {
+    "benchmark": "nine unseen tasks",
+    "metric": "success rate",
+    "quote": "88.5% on nine unseen tasks",
+    "result": "88.5%",
+    "task": "unseen tasks performance"
+   }
+  ],
+  "date": "2026-12-31",
+  "proposed": 6
+ },
+ "2612.44721": {
+  "claims": [
+   {
+    "benchmark": "Artificial Analysis Intelligence Index Conversational Dynamics benchmark",
+    "metric": "score",
+    "quote": "LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+    "result": "94.3",
+    "task": ""
+   },
+   {
+    "benchmark": "Full-Duplex-Bench v3",
+    "metric": "score",
+    "quote": "LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+    "result": "53",
+    "task": ""
+   }
+  ],
+  "date": "2026-12-31",
+  "proposed": 2
+ },
+ "2612.45079": {
+  "claims": [
+   {
+    "benchmark": "long-input sets",
+    "metric": "tokens accepted per step",
+    "quote": "averages 4.91 tokens accepted per step over 20 long-input sets from 32K to 1M tokens",
+    "result": "4.91",
+    "task": "token acceptance rate"
+   },
+   {
+    "benchmark": "long-input sets",
+    "metric": "tokens accepted per step",
+    "quote": "against 1.87 for DSpark",
+    "result": "1.87",
+    "task": "token acceptance rate"
+   },
+   {
+    "benchmark": "long-input sets",
+    "metric": "tokens accepted per step",
+    "quote": "and 3.73 with long-context training",
+    "result": "3.73",
+    "task": "token acceptance rate"
+   },
+   {
+    "benchmark": "1M tokens",
+    "metric": "tokens accepted per step",
+    "quote": "at about 1M, it still gets 3.97-4.31",
+    "result": "3.97-4.31",
+    "task": "token acceptance rate"
+   },
+   {
+    "benchmark": "1M tokens",
+    "metric": "tokens accepted per step",
+    "quote": "against 1.18-1.62 for DSpark",
+    "result": "1.18-1.62",
+    "task": "token acceptance rate"
+   }
+  ],
+  "date": "2026-12-31",
+  "proposed": 6
+ },
+ "2612.45348": {
+  "claims": [
+   {
+    "benchmark": "CodeWorld-Bench",
+    "metric": "mean task score",
+    "quote": "the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100",
+    "result": "25.17 points out of 100",
+    "task": "task satisfaction"
+   },
+   {
+    "benchmark": "CodeWorld-Bench",
+    "metric": "detection rate",
+    "quote": "Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls",
+    "result": "31 of 40 videos from edited guides and in none of the 40 controls",
+    "task": "violation detection"
+   }
+  ],
+  "date": "2026-12-31",
+  "proposed": 2
  }
 }

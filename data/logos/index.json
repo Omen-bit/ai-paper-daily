@@ -706,6 +706,11 @@
   "v": 6
  },
  "Beijing Technology and Business University": {},
+ "Beijing University of Chemical Technology": {
+  "checked": "2026-12-31",
+  "qid": "Q2496210",
+  "v": 6
+ },
  "Beijing University of Posts and Telecommunications": {},
  "Beijing University of Technology": {
   "checked": "2026-11-25",
@@ -790,6 +795,20 @@
   "file": "bocconi-university.png",
   "qid": "Q959524",
   "source": "website https://www.unibocconi.it",
+  "v": 6
+ },
+ "Bosch US": {
+  "checked": "2026-12-31",
+  "file": "bosch-us.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Boston College": {
+  "checked": "2026-12-31",
+  "file": "boston-college.png",
+  "qid": "Q49118",
+  "source": "website https://www.bc.edu",
   "v": 6
  },
  "Boston University": {
@@ -924,6 +943,13 @@
   "qid": "Q15570",
   "source": "Hugging Face",
   "v": 4
+ },
+ "CUHK SphereLab": {
+  "checked": "2026-12-31",
+  "file": "cuhk-spherelab.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
  },
  "CVL-UESTC": {
   "checked": "2026-12-22",
@@ -1428,6 +1454,13 @@
   "source": "Hugging Face",
   "v": 4
  },
+ "DAVIAN Robotics": {
+  "checked": "2026-12-31",
+  "file": "davian-robotics.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "DEEP Group at Jilin University": {
   "checked": "2026-11-06",
   "file": "deep-group-at-jilin-university.png",
@@ -1533,6 +1566,13 @@
  "DeepCybo": {
   "checked": "2026-12-23",
   "file": "deepcybo.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "DeepLense": {
+  "checked": "2026-12-31",
+  "file": "deeplense.png",
   "qid": "",
   "source": "Hugging Face",
   "v": 6
@@ -2499,6 +2539,11 @@
   "source": "website https://www.hzdr.de/",
   "v": 6
  },
+ "Henry Ford Health": {
+  "checked": "2026-12-31",
+  "qid": "Q5721418",
+  "v": 6
+ },
  "Heriot-Watt University": {
   "checked": "2026-11-22",
   "file": "heriot-watt-university.png",
@@ -2547,6 +2592,13 @@
  "Hohai University": {
   "checked": "2026-12-26",
   "qid": "Q662131",
+  "v": 6
+ },
+ "Hohai University @ AIMGroup": {
+  "checked": "2026-12-31",
+  "file": "hohai-university-aimgroup.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "Honda Research Institute, USA": {
@@ -2829,6 +2881,13 @@
   "source": "website https://www.iiserb.ac.in",
   "v": 6
  },
+ "Indian Institute of Technology Bhubaneswar": {
+  "checked": "2026-12-31",
+  "file": "indian-institute-of-technology-bhubaneswar.png",
+  "qid": "Q1814765",
+  "source": "website https://www.iitbbs.ac.in",
+  "v": 6
+ },
  "Indian Institute of Technology Bombay": {
   "checked": "2026-12-27",
   "qid": "Q1661242",
@@ -3025,6 +3084,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Institute of Electrical and Electronics Engineers": {},
  "Institute of Foundation Models": {
   "checked": "2026-11-18",
   "file": "institute-of-foundation-models.png",
@@ -4088,6 +4148,13 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "Minerva University": {
+  "checked": "2026-12-31",
+  "file": "minerva-university.png",
+  "qid": "Q6864512",
+  "source": "website https://www.minerva.edu",
+  "v": 6
+ },
  "MiniMax": {
   "checked": "2026-12-08",
   "file": "minimax.png",
@@ -4153,6 +4220,13 @@
   "qid": "",
   "source": "Hugging Face",
   "v": 4
+ },
+ "Mogan AI": {
+  "checked": "2026-12-31",
+  "file": "mogan-ai.png",
+  "qid": "Q142733141",
+  "source": "Hugging Face",
+  "v": 6
  },
  "Mohamed Bin Zayed University of Artificial Intelligence": {
   "checked": "2026-11-19",
@@ -4480,7 +4554,7 @@
   "v": 6
  },
  "National University of Computer and Emerging Sciences": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-31",
   "qid": "Q6979241",
   "v": 6
  },
@@ -4769,6 +4843,11 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "OpenGWM": {
+  "checked": "2026-12-31",
+  "qid": "",
+  "v": 6
+ },
  "OpenHands": {
   "checked": "2026-12-17",
   "file": "openhands.png",
@@ -4848,6 +4927,11 @@
   "file": "plan-lab-university-of-illinois-urbana-champaign.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "POSCO DX": {
+  "checked": "2026-12-31",
+  "qid": "",
   "v": 6
  },
  "POSTECH Computer Vision Lab": {
@@ -5791,7 +5875,13 @@
   "source": "website https://www.sonycsl.co.jp/",
   "v": 6
  },
- "Soochow University": {},
+ "Soochow University": {
+  "checked": "2026-12-31",
+  "file": "soochow-university.png",
+  "qid": "Q495911",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "Sookmyung Women's University": {
   "checked": "2026-11-07",
   "file": "sookmyung-women-s-university.png",
@@ -5874,7 +5964,7 @@
   "v": 6
  },
  "Southwest University": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-31",
   "qid": "Q840443",
   "v": 6
  },
@@ -6952,7 +7042,7 @@
   "v": 6
  },
  "Universidade do Porto": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-31",
   "qid": "Q1422903",
   "v": 6
  },
@@ -7651,7 +7741,7 @@
   "v": 6
  },
  "University of Missouri–Kansas City": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-31",
   "qid": "Q940690",
   "v": 6
  },
@@ -7880,6 +7970,13 @@
   "file": "university-of-southern-denmark.png",
   "qid": "Q2166335",
   "source": "website https://www.sdu.dk",
+  "v": 6
+ },
+ "University of Sri Jayewardenepura": {
+  "checked": "2026-12-31",
+  "file": "university-of-sri-jayewardenepura.png",
+  "qid": "Q720958",
+  "source": "website https://www.sjp.ac.lk",
   "v": 6
  },
  "University of Stuttgart": {
