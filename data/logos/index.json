@@ -696,7 +696,7 @@
   "v": 6
  },
  "Beijing National Research Center for Information Science and Technology": {
-  "checked": "2026-11-07",
+  "checked": "2027-01-01",
   "qid": "",
   "v": 6
  },
@@ -2549,6 +2549,13 @@
   "file": "heriot-watt-university.png",
   "qid": "Q1610024",
   "source": "website https://www.hw.ac.uk/",
+  "v": 6
+ },
+ "HexaFuture": {
+  "checked": "2027-01-01",
+  "file": "hexafuture.png",
+  "qid": "",
+  "source": "Hugging Face",
   "v": 6
  },
  "HiDream.ai": {
@@ -5103,6 +5110,13 @@
   "source": "website http://www.academiafa.edu.pt",
   "v": 6
  },
+ "Posts and Telecommunications Institute of Technology": {
+  "checked": "2027-01-01",
+  "file": "posts-and-telecommunications-institute-of-technology.png",
+  "qid": "",
+  "source": "website https://ptit.edu.vn",
+  "v": 6
+ },
  "Prague University of Economics and Business": {
   "checked": "2026-12-24",
   "file": "prague-university-of-economics-and-business.png",
@@ -5114,6 +5128,13 @@
   "checked": "2026-12-23",
   "file": "prime-intellect.png",
   "qid": "Q137409007",
+  "source": "Hugging Face",
+  "v": 6
+ },
+ "Primotion": {
+  "checked": "2027-01-01",
+  "file": "primotion.png",
+  "qid": "",
   "source": "Hugging Face",
   "v": 6
  },
@@ -5378,6 +5399,11 @@
   "file": "roboagentlab.png",
   "qid": "",
   "source": "Hugging Face",
+  "v": 6
+ },
+ "RoboVIF": {
+  "checked": "2027-01-01",
+  "qid": "",
   "v": 6
  },
  "Rochester Institute of Technology": {
@@ -6866,6 +6892,13 @@
   "source": "website https://www.unsw.edu.au/",
   "v": 6
  },
+ "UPN Veteran Jawa Timur": {
+  "checked": "2027-01-01",
+  "file": "upn-veteran-jawa-timur.png",
+  "qid": "Q7896072",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "USC Institute for Creative Technologies": {
   "checked": "2026-12-02",
   "qid": "Q6039265",
@@ -7101,6 +7134,7 @@
   "source": "Hugging Face",
   "v": 6
  },
+ "University at Buffalo, State University of New York": {},
  "University for Development Studies": {
   "checked": "2026-11-07",
   "file": "university-for-development-studies.png",
@@ -7499,6 +7533,13 @@
   "source": "website https://www.rug.nl",
   "v": 6
  },
+ "University of Guelph": {
+  "checked": "2027-01-01",
+  "file": "university-of-guelph.png",
+  "qid": "Q795988",
+  "source": "website https://www.uoguelph.ca",
+  "v": 6
+ },
  "University of Göttingen": {
   "checked": "2026-11-14",
   "file": "university-of-g-ttingen.png",
@@ -7576,6 +7617,13 @@
  "University of Jordan": {
   "checked": "2026-12-22",
   "qid": "Q610253",
+  "v": 6
+ },
+ "University of Kent": {
+  "checked": "2027-01-01",
+  "file": "university-of-kent.png",
+  "qid": "Q1516684",
+  "source": "website https://www.kent.ac.uk",
   "v": 6
  },
  "University of Klagenfurt": {
@@ -8612,6 +8660,7 @@
   "v": 6
  },
  "Wenzhou University": {},
+ "West Virginia University": {},
  "Western University": {
   "checked": "2026-11-29",
   "file": "western-university.png",
@@ -9051,6 +9100,13 @@
   "source": "Hugging Face",
   "v": 3
  },
+ "worv-ai": {
+  "checked": "2027-01-01",
+  "file": "worv-ai.png",
+  "qid": "",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "xAI": {
   "checked": "2026-11-11",
   "file": "xai.png",
@@ -9091,7 +9147,11 @@
   "source": "website https://www.ens.psl.eu/",
   "v": 6
  },
- "École Normale Supérieure de Lyon": {},
+ "École Normale Supérieure de Lyon": {
+  "checked": "2027-01-01",
+  "qid": "Q10159",
+  "v": 6
+ },
  "École Polytechnique": {
   "checked": "2026-11-07",
   "file": "cole-polytechnique.png",

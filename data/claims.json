@@ -3835,6 +3835,11 @@
   "date": "2026-12-24",
   "proposed": 2
  },
+ "2612.32781": {
+  "claims": [],
+  "date": "2027-01-01",
+  "proposed": 1
+ },
  "2612.33171": {
   "claims": [
    {
@@ -4109,6 +4114,19 @@
   ],
   "date": "2026-12-30",
   "proposed": 3
+ },
+ "2612.37570": {
+  "claims": [
+   {
+    "benchmark": "BrowseComp",
+    "metric": "accuracy",
+    "quote": "Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models.",
+    "result": "57.9%",
+    "task": "BrowseComp"
+   }
+  ],
+  "date": "2027-01-01",
+  "proposed": 1
  },
  "2612.37737": {
   "claims": [],
@@ -4499,6 +4517,40 @@
   "date": "2026-12-31",
   "proposed": 0
  },
+ "2612.43824": {
+  "claims": [
+   {
+    "benchmark": "BlenderWorks",
+    "metric": "accuracy",
+    "quote": "Benchmarking 8 frontier models shows that GPT-6.2 Sol leads at 81.4%, followed by GPT-6.1 Sol (79.6%) and Kimi K3.1 Pro (71.5%).",
+    "result": "81.4%",
+    "task": "overall model performance on BlenderWorks benchmark"
+   },
+   {
+    "benchmark": "BlenderWorks",
+    "metric": "accuracy",
+    "quote": "Benchmarking 8 frontier models shows that GPT-6.2 Sol leads at 81.4%, followed by GPT-6.1 Sol (79.6%) and Kimi K3.1 Pro (71.5%).",
+    "result": "79.6%",
+    "task": "overall model performance on BlenderWorks benchmark"
+   },
+   {
+    "benchmark": "BlenderWorks",
+    "metric": "accuracy",
+    "quote": "Benchmarking 8 frontier models shows that GPT-6.2 Sol leads at 81.4%, followed by GPT-6.1 Sol (79.6%) and Kimi K3.1 Pro (71.5%).",
+    "result": "71.5%",
+    "task": "overall model performance on BlenderWorks benchmark"
+   },
+   {
+    "benchmark": "BlenderWorks",
+    "metric": "task completion",
+    "quote": "even the strongest models solve fewer than half of the tasks completely (49.3%)",
+    "result": "49.3%",
+    "task": "overall task completion rate on BlenderWorks benchmark"
+   }
+  ],
+  "date": "2027-01-01",
+  "proposed": 4
+ },
  "2612.44071": {
   "claims": [
    {
@@ -4647,5 +4699,74 @@
   ],
   "date": "2026-12-31",
   "proposed": 2
+ },
+ "2612.46430": {
+  "claims": [
+   {
+    "benchmark": "OVO-Bench",
+    "metric": "gain",
+    "quote": "improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench)",
+    "result": "16.89%",
+    "task": "accuracy"
+   },
+   {
+    "benchmark": "HumDial-FDBench",
+    "metric": "average points",
+    "quote": "raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages",
+    "result": "11.00 points",
+    "task": "overall score"
+   }
+  ],
+  "date": "2027-01-01",
+  "proposed": 2
+ },
+ "2612.47118": {
+  "claims": [],
+  "date": "2027-01-01",
+  "proposed": 0
+ },
+ "2612.47164": {
+  "claims": [
+   {
+    "benchmark": "RoboMME",
+    "metric": "success",
+    "quote": "On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate.",
+    "result": "92.1%",
+    "task": "zero-shot success"
+   },
+   {
+    "benchmark": "RoboMME",
+    "metric": "success",
+    "quote": "After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME",
+    "result": "93.1%",
+    "task": "supervised training success"
+   },
+   {
+    "benchmark": "Mind2Act World Clean validation split",
+    "metric": "score",
+    "quote": "scores 33.8 on the Mind2Act World Clean validation split",
+    "result": "33.8",
+    "task": "validation score"
+   },
+   {
+    "benchmark": "LIBERO-PRO",
+    "metric": "success",
+    "quote": "reaches 71.5% success on LIBERO-PRO",
+    "result": "71.5%",
+    "task": "success"
+   }
+  ],
+  "date": "2027-01-01",
+  "proposed": 4
+ },
+ "2612.47186": {
+  "claims": [],
+  "date": "2027-01-01",
+  "proposed": 0
+ },
+ "2612.47191": {
+  "claims": [],
+  "date": "2027-01-01",
+  "proposed": 0
  }
 }
