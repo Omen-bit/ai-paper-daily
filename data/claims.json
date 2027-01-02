@@ -4466,6 +4466,11 @@
   "date": "2026-12-29",
   "proposed": 2
  },
+ "2612.41457": {
+  "claims": [],
+  "date": "2027-01-02",
+  "proposed": 0
+ },
  "2612.41484": {
   "claims": [
    {
@@ -4585,6 +4590,47 @@
   "date": "2026-12-31",
   "proposed": 4
  },
+ "2612.44304": {
+  "claims": [
+   {
+    "benchmark": "HandsOn Core-50",
+    "metric": "success",
+    "quote": "Paidex achieves 50.3% success on HandsOn Core-50 versus 43.0% for TouchWAM.",
+    "result": "50.3%",
+    "task": "HandsOn Core-50"
+   },
+   {
+    "benchmark": "HandsOn Core-50",
+    "metric": "success",
+    "quote": "Paidex achieves 50.3% success on HandsOn Core-50 versus 43.0% for TouchWAM.",
+    "result": "43.0%",
+    "task": "HandsOn Core-50"
+   },
+   {
+    "benchmark": "DexJoCo-X Training v1",
+    "metric": "success",
+    "quote": "On DexJoCo-X Training v1, Paidex averages 70.67% success across seven hands versus 41.62% for Being-H0.5 with FAAS.",
+    "result": "70.67%",
+    "task": "DexJoCo-X Training v1"
+   },
+   {
+    "benchmark": "DexJoCo-X Training v1",
+    "metric": "success",
+    "quote": "On DexJoCo-X Training v1, Paidex averages 70.67% success across seven hands versus 41.62% for Being-H0.5 with FAAS.",
+    "result": "41.62%",
+    "task": "DexJoCo-X Training v1"
+   },
+   {
+    "benchmark": "Bench2Dex",
+    "metric": "composite score",
+    "quote": "On Bench2Dex, Paidex earns a composite score of 72.32 and achieves 61.62% success in the Full setting, comparable to the 61.54% reported for GPT-6 Astra with in-context learning and a $10\\times$ execution budget.",
+    "result": "72.32",
+    "task": "Bench2Dex"
+   }
+  ],
+  "date": "2027-01-02",
+  "proposed": 10
+ },
  "2612.44518": {
   "claims": [
    {
@@ -4700,6 +4746,46 @@
   "date": "2026-12-31",
   "proposed": 2
  },
+ "2612.46057": {
+  "claims": [
+   {
+    "benchmark": "10 audio and audio-video understanding benchmarks",
+    "metric": "average points",
+    "quote": "NEO-Omni-9B outperforms the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video understanding benchmarks by an average of 9.58 points.",
+    "result": "9.58",
+    "task": "audio and audio-video understanding"
+   },
+   {
+    "benchmark": "8 of 10 benchmarks",
+    "metric": "number of benchmarks",
+    "quote": "Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks.",
+    "result": "8",
+    "task": "audio and audio-video understanding"
+   },
+   {
+    "benchmark": "6 audio-video benchmarks",
+    "metric": "number of benchmarks",
+    "quote": "Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks.",
+    "result": "6",
+    "task": "audio-video benchmarks"
+   }
+  ],
+  "date": "2027-01-02",
+  "proposed": 3
+ },
+ "2612.46094": {
+  "claims": [
+   {
+    "benchmark": "WeightBench",
+    "metric": "mean score",
+    "quote": "On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming frontier LLM baselines, while matching or exceeding prior baselines across six control and game benchmarks.",
+    "result": "0.962",
+    "task": "WeightBench"
+   }
+  ],
+  "date": "2027-01-02",
+  "proposed": 1
+ },
  "2612.46430": {
   "claims": [
    {
@@ -4767,6 +4853,70 @@
  "2612.47191": {
   "claims": [],
   "date": "2027-01-01",
+  "proposed": 0
+ },
+ "2612.47762": {
+  "claims": [
+   {
+    "benchmark": "single Ascend 910B4",
+    "metric": "resolution",
+    "quote": "On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute.",
+    "result": "832x480",
+    "task": "video generation"
+   },
+   {
+    "benchmark": "single Ascend 910B4",
+    "metric": "FPS",
+    "quote": "On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute.",
+    "result": "24",
+    "task": "video generation"
+   },
+   {
+    "benchmark": "single Ascend 910B4",
+    "metric": "real-time factor",
+    "quote": "On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute.",
+    "result": "0.85",
+    "task": "video generation"
+   },
+   {
+    "benchmark": "single Ascend 910B4",
+    "metric": "cost per minute",
+    "quote": "On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute.",
+    "result": "$0.005",
+    "task": "video generation"
+   },
+   {
+    "benchmark": "evaluated real-time configurations",
+    "metric": "cost reduction",
+    "quote": "This cost is 6-34 times lower than those of the evaluated real-time configurations.",
+    "result": "6-34 times lower",
+    "task": "cost comparison"
+   }
+  ],
+  "date": "2027-01-02",
+  "proposed": 5
+ },
+ "2612.48479": {
+  "claims": [
+   {
+    "benchmark": "GenEval",
+    "metric": "GenEval",
+    "quote": "scaling recursion within a single multimodal Transformer block improves GenEval from 13.46 to 81.12.",
+    "result": "81.12",
+    "task": "Text-to-image generation"
+   }
+  ],
+  "date": "2027-01-02",
+  "proposed": 2
+ },
+ "2612.48799": {
+  "claims": [],
+  "date": "2027-01-02",
+  "proposed": 0
+ },
+ "2612.48821": {
+  "claims": [],
+  "date": "2027-01-02",
   "proposed": 0
  }
 }

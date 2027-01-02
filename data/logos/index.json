@@ -1176,7 +1176,7 @@
   "v": 6
  },
  "China Mobile": {
-  "checked": "2026-12-03",
+  "checked": "2027-01-02",
   "qid": "Q741618",
   "v": 6
  },
@@ -1817,7 +1817,7 @@
   "v": 6
  },
  "Electronics and Telecommunications Research Institute": {
-  "checked": "2026-12-03",
+  "checked": "2027-01-02",
   "qid": "Q623863",
   "v": 6
  },
@@ -2442,6 +2442,11 @@
   "source": "website https://www.hdu.edu.cn",
   "v": 6
  },
+ "Hanoi University of Science and Technology": {
+  "checked": "2027-01-02",
+  "qid": "Q3075696",
+  "v": 6
+ },
  "Hanyang University": {
   "checked": "2026-12-08",
   "file": "hanyang-university.png",
@@ -2470,7 +2475,13 @@
   "source": "website https://www.hua.gr",
   "v": 6
  },
- "Harran University": {},
+ "Harran University": {
+  "checked": "2027-01-02",
+  "file": "harran-university.png",
+  "qid": "Q5663864",
+  "source": "website https://harran.edu.tr",
+  "v": 6
+ },
  "Harrisburg University of Science and Technology": {
   "checked": "2026-12-22",
   "file": "harrisburg-university-of-science-and-technology.png",
@@ -2637,6 +2648,7 @@
   "source": "website http://www.hosei.ac.jp/english/index.html",
   "v": 6
  },
+ "Huaihua University": {},
  "Huaqiao University": {
   "checked": "2026-12-22",
   "qid": "Q985755",
@@ -3384,7 +3396,7 @@
   "v": 6
  },
  "Kansas State University": {
-  "checked": "2026-11-07",
+  "checked": "2027-01-02",
   "qid": "Q31249",
   "v": 6
  },
@@ -4198,6 +4210,13 @@
  "Mississippi State University": {
   "checked": "2026-12-27",
   "qid": "Q1939211",
+  "v": 6
+ },
+ "Missouri State University": {
+  "checked": "2027-01-02",
+  "file": "missouri-state-university.png",
+  "qid": "Q1249251",
+  "source": "website https://www.missouristate.edu/",
   "v": 6
  },
  "Missouri University of Science and Technology": {
@@ -6574,6 +6593,13 @@
   "source": "website https://www.osaka-u.ac.jp",
   "v": 6
  },
+ "The University of Queensland": {
+  "checked": "2027-01-02",
+  "file": "the-university-of-queensland.png",
+  "qid": "Q866012",
+  "source": "Hugging Face",
+  "v": 6
+ },
  "The University of Sydney": {
   "checked": "2026-11-07",
   "file": "the-university-of-sydney.png",
@@ -6645,6 +6671,13 @@
   "file": "tianjin-university.png",
   "qid": "Q2031560",
   "source": "website https://www.tju.edu.cn/",
+  "v": 6
+ },
+ "Tianjin University of Finance and Economics": {
+  "checked": "2027-01-02",
+  "file": "tianjin-university-of-finance-and-economics.png",
+  "qid": "Q7800216",
+  "source": "website https://www.tjufe.edu.cn",
   "v": 6
  },
  "Tianjin University of Technology": {
@@ -7316,7 +7349,7 @@
   "v": 6
  },
  "University of California, Riverside": {
-  "checked": "2026-12-03",
+  "checked": "2027-01-02",
   "qid": "Q1075148",
   "v": 6
  },
@@ -8631,6 +8664,13 @@
   "file": "washington-university-in-st-louis.png",
   "qid": "Q777403",
   "source": "website http://wustl.edu/",
+  "v": 6
+ },
+ "Wayne State University": {
+  "checked": "2027-01-02",
+  "file": "wayne-state-university.png",
+  "qid": "Q349055",
+  "source": "website https://wayne.edu/",
   "v": 6
  },
  "Weight Space Labs": {
